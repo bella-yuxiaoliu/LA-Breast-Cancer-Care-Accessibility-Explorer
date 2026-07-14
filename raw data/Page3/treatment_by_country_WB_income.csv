@@ -1,0 +1,586 @@
+Country,ISO3,Income_Level_Proxy,MortalityRate_per100k_latest,Treatment_Type,Outcome,Patient_Count,WB_Income_Level
+Albania,ALB,High-income (proxy by low mortality),6.873,Full Multimodal (S+C+R),5yr_survival,100,Upper middle income
+Albania,ALB,High-income (proxy by low mortality),6.873,Palliative / No treatment,mortality,50,Upper middle income
+Albania,ALB,High-income (proxy by low mortality),6.873,Surgery + Chemotherapy,5yr_survival,400,Upper middle income
+Albania,ALB,High-income (proxy by low mortality),6.873,Surgery + Radiation,5yr_survival,200,Upper middle income
+Albania,ALB,High-income (proxy by low mortality),6.873,Surgery only,5yr_survival,250,Upper middle income
+Azerbaijan,AZE,High-income (proxy by low mortality),6.123,Full Multimodal (S+C+R),5yr_survival,100,Upper middle income
+Azerbaijan,AZE,High-income (proxy by low mortality),6.123,Palliative / No treatment,mortality,50,Upper middle income
+Azerbaijan,AZE,High-income (proxy by low mortality),6.123,Surgery + Chemotherapy,5yr_survival,400,Upper middle income
+Azerbaijan,AZE,High-income (proxy by low mortality),6.123,Surgery + Radiation,5yr_survival,200,Upper middle income
+Azerbaijan,AZE,High-income (proxy by low mortality),6.123,Surgery only,5yr_survival,250,Upper middle income
+Belize,BLZ,High-income (proxy by low mortality),11.793,Full Multimodal (S+C+R),5yr_survival,100,Unclassified
+Belize,BLZ,High-income (proxy by low mortality),11.793,Palliative / No treatment,mortality,50,Unclassified
+Belize,BLZ,High-income (proxy by low mortality),11.793,Surgery + Chemotherapy,5yr_survival,400,Unclassified
+Belize,BLZ,High-income (proxy by low mortality),11.793,Surgery + Radiation,5yr_survival,200,Unclassified
+Belize,BLZ,High-income (proxy by low mortality),11.793,Surgery only,5yr_survival,250,Unclassified
+Cape Verde,CPV,High-income (proxy by low mortality),10.167,Full Multimodal (S+C+R),5yr_survival,100,Unclassified
+Cape Verde,CPV,High-income (proxy by low mortality),10.167,Palliative / No treatment,mortality,50,Unclassified
+Cape Verde,CPV,High-income (proxy by low mortality),10.167,Surgery + Chemotherapy,5yr_survival,400,Unclassified
+Cape Verde,CPV,High-income (proxy by low mortality),10.167,Surgery + Radiation,5yr_survival,200,Unclassified
+Cape Verde,CPV,High-income (proxy by low mortality),10.167,Surgery only,5yr_survival,250,Unclassified
+Chile,CHL,High-income (proxy by low mortality),11.151,Full Multimodal (S+C+R),5yr_survival,100,Unclassified
+Chile,CHL,High-income (proxy by low mortality),11.151,Palliative / No treatment,mortality,50,Unclassified
+Chile,CHL,High-income (proxy by low mortality),11.151,Surgery + Chemotherapy,5yr_survival,400,Unclassified
+Chile,CHL,High-income (proxy by low mortality),11.151,Surgery + Radiation,5yr_survival,200,Unclassified
+Chile,CHL,High-income (proxy by low mortality),11.151,Surgery only,5yr_survival,250,Unclassified
+Costa Rica,CRI,High-income (proxy by low mortality),11.175,Full Multimodal (S+C+R),5yr_survival,100,Upper middle income
+Costa Rica,CRI,High-income (proxy by low mortality),11.175,Palliative / No treatment,mortality,50,Upper middle income
+Costa Rica,CRI,High-income (proxy by low mortality),11.175,Surgery + Chemotherapy,5yr_survival,400,Upper middle income
+Costa Rica,CRI,High-income (proxy by low mortality),11.175,Surgery + Radiation,5yr_survival,200,Upper middle income
+Costa Rica,CRI,High-income (proxy by low mortality),11.175,Surgery only,5yr_survival,250,Upper middle income
+Dominican Republic,DOM,High-income (proxy by low mortality),8.04,Full Multimodal (S+C+R),5yr_survival,100,Upper middle income
+Dominican Republic,DOM,High-income (proxy by low mortality),8.04,Palliative / No treatment,mortality,50,Upper middle income
+Dominican Republic,DOM,High-income (proxy by low mortality),8.04,Surgery + Chemotherapy,5yr_survival,400,Upper middle income
+Dominican Republic,DOM,High-income (proxy by low mortality),8.04,Surgery + Radiation,5yr_survival,200,Upper middle income
+Dominican Republic,DOM,High-income (proxy by low mortality),8.04,Surgery only,5yr_survival,250,Upper middle income
+Ecuador,ECU,High-income (proxy by low mortality),8.124,Full Multimodal (S+C+R),5yr_survival,100,Upper middle income
+Ecuador,ECU,High-income (proxy by low mortality),8.124,Palliative / No treatment,mortality,50,Upper middle income
+Ecuador,ECU,High-income (proxy by low mortality),8.124,Surgery + Chemotherapy,5yr_survival,400,Upper middle income
+Ecuador,ECU,High-income (proxy by low mortality),8.124,Surgery + Radiation,5yr_survival,200,Upper middle income
+Ecuador,ECU,High-income (proxy by low mortality),8.124,Surgery only,5yr_survival,250,Upper middle income
+Egypt,EGY,High-income (proxy by low mortality),6.388,Full Multimodal (S+C+R),5yr_survival,100,Lower middle income
+Egypt,EGY,High-income (proxy by low mortality),6.388,Palliative / No treatment,mortality,50,Lower middle income
+Egypt,EGY,High-income (proxy by low mortality),6.388,Surgery + Chemotherapy,5yr_survival,400,Lower middle income
+Egypt,EGY,High-income (proxy by low mortality),6.388,Surgery + Radiation,5yr_survival,200,Lower middle income
+Egypt,EGY,High-income (proxy by low mortality),6.388,Surgery only,5yr_survival,250,Lower middle income
+El Salvador,SLV,High-income (proxy by low mortality),5.086,Full Multimodal (S+C+R),5yr_survival,100,Lower middle income
+El Salvador,SLV,High-income (proxy by low mortality),5.086,Palliative / No treatment,mortality,50,Lower middle income
+El Salvador,SLV,High-income (proxy by low mortality),5.086,Surgery + Chemotherapy,5yr_survival,400,Lower middle income
+El Salvador,SLV,High-income (proxy by low mortality),5.086,Surgery + Radiation,5yr_survival,200,Lower middle income
+El Salvador,SLV,High-income (proxy by low mortality),5.086,Surgery only,5yr_survival,250,Lower middle income
+Guatemala,GTM,High-income (proxy by low mortality),5.756,Full Multimodal (S+C+R),5yr_survival,100,Unclassified
+Guatemala,GTM,High-income (proxy by low mortality),5.756,Palliative / No treatment,mortality,50,Unclassified
+Guatemala,GTM,High-income (proxy by low mortality),5.756,Surgery + Chemotherapy,5yr_survival,400,Unclassified
+Guatemala,GTM,High-income (proxy by low mortality),5.756,Surgery + Radiation,5yr_survival,200,Unclassified
+Guatemala,GTM,High-income (proxy by low mortality),5.756,Surgery only,5yr_survival,250,Unclassified
+Hong Kong,HKG,High-income (proxy by low mortality),10.324,Full Multimodal (S+C+R),5yr_survival,100,Unclassified
+Hong Kong,HKG,High-income (proxy by low mortality),10.324,Palliative / No treatment,mortality,50,Unclassified
+Hong Kong,HKG,High-income (proxy by low mortality),10.324,Surgery + Chemotherapy,5yr_survival,400,Unclassified
+Hong Kong,HKG,High-income (proxy by low mortality),10.324,Surgery + Radiation,5yr_survival,200,Unclassified
+Hong Kong,HKG,High-income (proxy by low mortality),10.324,Surgery only,5yr_survival,250,Unclassified
+Iran,IRN,High-income (proxy by low mortality),10.073,Full Multimodal (S+C+R),5yr_survival,100,Upper middle income
+Iran,IRN,High-income (proxy by low mortality),10.073,Palliative / No treatment,mortality,50,Upper middle income
+Iran,IRN,High-income (proxy by low mortality),10.073,Surgery + Chemotherapy,5yr_survival,400,Upper middle income
+Iran,IRN,High-income (proxy by low mortality),10.073,Surgery + Radiation,5yr_survival,200,Upper middle income
+Iran,IRN,High-income (proxy by low mortality),10.073,Surgery only,5yr_survival,250,Upper middle income
+Iraq,IRQ,High-income (proxy by low mortality),11.487,Full Multimodal (S+C+R),5yr_survival,100,Upper middle income
+Iraq,IRQ,High-income (proxy by low mortality),11.487,Palliative / No treatment,mortality,50,Upper middle income
+Iraq,IRQ,High-income (proxy by low mortality),11.487,Surgery + Chemotherapy,5yr_survival,400,Upper middle income
+Iraq,IRQ,High-income (proxy by low mortality),11.487,Surgery + Radiation,5yr_survival,200,Upper middle income
+Iraq,IRQ,High-income (proxy by low mortality),11.487,Surgery only,5yr_survival,250,Upper middle income
+Japan,JPN,High-income (proxy by low mortality),10.072,Full Multimodal (S+C+R),5yr_survival,100,High income
+Japan,JPN,High-income (proxy by low mortality),10.072,Palliative / No treatment,mortality,50,High income
+Japan,JPN,High-income (proxy by low mortality),10.072,Surgery + Chemotherapy,5yr_survival,400,High income
+Japan,JPN,High-income (proxy by low mortality),10.072,Surgery + Radiation,5yr_survival,200,High income
+Japan,JPN,High-income (proxy by low mortality),10.072,Surgery only,5yr_survival,250,High income
+Jordan,JOR,High-income (proxy by low mortality),10.816,Full Multimodal (S+C+R),5yr_survival,100,Upper middle income
+Jordan,JOR,High-income (proxy by low mortality),10.816,Palliative / No treatment,mortality,50,Upper middle income
+Jordan,JOR,High-income (proxy by low mortality),10.816,Surgery + Chemotherapy,5yr_survival,400,Upper middle income
+Jordan,JOR,High-income (proxy by low mortality),10.816,Surgery + Radiation,5yr_survival,200,Upper middle income
+Jordan,JOR,High-income (proxy by low mortality),10.816,Surgery only,5yr_survival,250,Upper middle income
+Kazakhstan,KAZ,High-income (proxy by low mortality),8.901,Full Multimodal (S+C+R),5yr_survival,100,Upper middle income
+Kazakhstan,KAZ,High-income (proxy by low mortality),8.901,Palliative / No treatment,mortality,50,Upper middle income
+Kazakhstan,KAZ,High-income (proxy by low mortality),8.901,Surgery + Chemotherapy,5yr_survival,400,Upper middle income
+Kazakhstan,KAZ,High-income (proxy by low mortality),8.901,Surgery + Radiation,5yr_survival,200,Upper middle income
+Kazakhstan,KAZ,High-income (proxy by low mortality),8.901,Surgery only,5yr_survival,250,Upper middle income
+Kyrgyzstan,KGZ,High-income (proxy by low mortality),9.619,Full Multimodal (S+C+R),5yr_survival,100,Unclassified
+Kyrgyzstan,KGZ,High-income (proxy by low mortality),9.619,Palliative / No treatment,mortality,50,Unclassified
+Kyrgyzstan,KGZ,High-income (proxy by low mortality),9.619,Surgery + Chemotherapy,5yr_survival,400,Unclassified
+Kyrgyzstan,KGZ,High-income (proxy by low mortality),9.619,Surgery + Radiation,5yr_survival,200,Unclassified
+Kyrgyzstan,KGZ,High-income (proxy by low mortality),9.619,Surgery only,5yr_survival,250,Unclassified
+Lebanon,LBN,High-income (proxy by low mortality),8.76,Full Multimodal (S+C+R),5yr_survival,100,Upper middle income
+Lebanon,LBN,High-income (proxy by low mortality),8.76,Palliative / No treatment,mortality,50,Upper middle income
+Lebanon,LBN,High-income (proxy by low mortality),8.76,Surgery + Chemotherapy,5yr_survival,400,Upper middle income
+Lebanon,LBN,High-income (proxy by low mortality),8.76,Surgery + Radiation,5yr_survival,200,Upper middle income
+Lebanon,LBN,High-income (proxy by low mortality),8.76,Surgery only,5yr_survival,250,Upper middle income
+Maldives,MDV,High-income (proxy by low mortality),2.348,Full Multimodal (S+C+R),5yr_survival,100,Upper middle income
+Maldives,MDV,High-income (proxy by low mortality),2.348,Palliative / No treatment,mortality,50,Upper middle income
+Maldives,MDV,High-income (proxy by low mortality),2.348,Surgery + Chemotherapy,5yr_survival,400,Upper middle income
+Maldives,MDV,High-income (proxy by low mortality),2.348,Surgery + Radiation,5yr_survival,200,Upper middle income
+Maldives,MDV,High-income (proxy by low mortality),2.348,Surgery only,5yr_survival,250,Upper middle income
+Mexico,MEX,High-income (proxy by low mortality),10.612,Full Multimodal (S+C+R),5yr_survival,100,Upper middle income
+Mexico,MEX,High-income (proxy by low mortality),10.612,Palliative / No treatment,mortality,50,Upper middle income
+Mexico,MEX,High-income (proxy by low mortality),10.612,Surgery + Chemotherapy,5yr_survival,400,Upper middle income
+Mexico,MEX,High-income (proxy by low mortality),10.612,Surgery + Radiation,5yr_survival,200,Upper middle income
+Mexico,MEX,High-income (proxy by low mortality),10.612,Surgery only,5yr_survival,250,Upper middle income
+Mongolia,MNG,High-income (proxy by low mortality),4.87,Full Multimodal (S+C+R),5yr_survival,100,Upper middle income
+Mongolia,MNG,High-income (proxy by low mortality),4.87,Palliative / No treatment,mortality,50,Upper middle income
+Mongolia,MNG,High-income (proxy by low mortality),4.87,Surgery + Chemotherapy,5yr_survival,400,Upper middle income
+Mongolia,MNG,High-income (proxy by low mortality),4.87,Surgery + Radiation,5yr_survival,200,Upper middle income
+Mongolia,MNG,High-income (proxy by low mortality),4.87,Surgery only,5yr_survival,250,Upper middle income
+Nicaragua,NIC,High-income (proxy by low mortality),7.9,Full Multimodal (S+C+R),5yr_survival,100,Lower middle income
+Nicaragua,NIC,High-income (proxy by low mortality),7.9,Palliative / No treatment,mortality,50,Lower middle income
+Nicaragua,NIC,High-income (proxy by low mortality),7.9,Surgery + Chemotherapy,5yr_survival,400,Lower middle income
+Nicaragua,NIC,High-income (proxy by low mortality),7.9,Surgery + Radiation,5yr_survival,200,Lower middle income
+Nicaragua,NIC,High-income (proxy by low mortality),7.9,Surgery only,5yr_survival,250,Lower middle income
+Oman,OMN,High-income (proxy by low mortality),5.56,Full Multimodal (S+C+R),5yr_survival,100,High income
+Oman,OMN,High-income (proxy by low mortality),5.56,Palliative / No treatment,mortality,50,High income
+Oman,OMN,High-income (proxy by low mortality),5.56,Surgery + Chemotherapy,5yr_survival,400,High income
+Oman,OMN,High-income (proxy by low mortality),5.56,Surgery + Radiation,5yr_survival,200,High income
+Oman,OMN,High-income (proxy by low mortality),5.56,Surgery only,5yr_survival,250,High income
+Peru,PER,High-income (proxy by low mortality),8.571,Full Multimodal (S+C+R),5yr_survival,100,Upper middle income
+Peru,PER,High-income (proxy by low mortality),8.571,Palliative / No treatment,mortality,50,Upper middle income
+Peru,PER,High-income (proxy by low mortality),8.571,Surgery + Chemotherapy,5yr_survival,400,Upper middle income
+Peru,PER,High-income (proxy by low mortality),8.571,Surgery + Radiation,5yr_survival,200,Upper middle income
+Peru,PER,High-income (proxy by low mortality),8.571,Surgery only,5yr_survival,250,Upper middle income
+Puerto Rico,PRI,High-income (proxy by low mortality),11.526,Full Multimodal (S+C+R),5yr_survival,100,Unclassified
+Puerto Rico,PRI,High-income (proxy by low mortality),11.526,Palliative / No treatment,mortality,50,Unclassified
+Puerto Rico,PRI,High-income (proxy by low mortality),11.526,Surgery + Chemotherapy,5yr_survival,400,Unclassified
+Puerto Rico,PRI,High-income (proxy by low mortality),11.526,Surgery + Radiation,5yr_survival,200,Unclassified
+Puerto Rico,PRI,High-income (proxy by low mortality),11.526,Surgery only,5yr_survival,250,Unclassified
+Qatar,QAT,High-income (proxy by low mortality),5.852,Full Multimodal (S+C+R),5yr_survival,100,High income
+Qatar,QAT,High-income (proxy by low mortality),5.852,Palliative / No treatment,mortality,50,High income
+Qatar,QAT,High-income (proxy by low mortality),5.852,Surgery + Chemotherapy,5yr_survival,400,High income
+Qatar,QAT,High-income (proxy by low mortality),5.852,Surgery + Radiation,5yr_survival,200,High income
+Qatar,QAT,High-income (proxy by low mortality),5.852,Surgery only,5yr_survival,250,High income
+Sao Tome and Principe,STP,High-income (proxy by low mortality),9.501,Full Multimodal (S+C+R),5yr_survival,100,Unclassified
+Sao Tome and Principe,STP,High-income (proxy by low mortality),9.501,Palliative / No treatment,mortality,50,Unclassified
+Sao Tome and Principe,STP,High-income (proxy by low mortality),9.501,Surgery + Chemotherapy,5yr_survival,400,Unclassified
+Sao Tome and Principe,STP,High-income (proxy by low mortality),9.501,Surgery + Radiation,5yr_survival,200,Unclassified
+Sao Tome and Principe,STP,High-income (proxy by low mortality),9.501,Surgery only,5yr_survival,250,Unclassified
+South Korea,KOR,High-income (proxy by low mortality),6.133,Full Multimodal (S+C+R),5yr_survival,100,High income
+South Korea,KOR,High-income (proxy by low mortality),6.133,Palliative / No treatment,mortality,50,High income
+South Korea,KOR,High-income (proxy by low mortality),6.133,Surgery + Chemotherapy,5yr_survival,400,High income
+South Korea,KOR,High-income (proxy by low mortality),6.133,Surgery + Radiation,5yr_survival,200,High income
+South Korea,KOR,High-income (proxy by low mortality),6.133,Surgery only,5yr_survival,250,High income
+Spain,ESP,High-income (proxy by low mortality),10.718,Full Multimodal (S+C+R),5yr_survival,100,High income
+Spain,ESP,High-income (proxy by low mortality),10.718,Palliative / No treatment,mortality,50,High income
+Spain,ESP,High-income (proxy by low mortality),10.718,Surgery + Chemotherapy,5yr_survival,400,High income
+Spain,ESP,High-income (proxy by low mortality),10.718,Surgery + Radiation,5yr_survival,200,High income
+Spain,ESP,High-income (proxy by low mortality),10.718,Surgery only,5yr_survival,250,High income
+Sri Lanka,LKA,High-income (proxy by low mortality),6.151,Full Multimodal (S+C+R),5yr_survival,100,Upper middle income
+Sri Lanka,LKA,High-income (proxy by low mortality),6.151,Palliative / No treatment,mortality,50,Upper middle income
+Sri Lanka,LKA,High-income (proxy by low mortality),6.151,Surgery + Chemotherapy,5yr_survival,400,Upper middle income
+Sri Lanka,LKA,High-income (proxy by low mortality),6.151,Surgery + Radiation,5yr_survival,200,Upper middle income
+Sri Lanka,LKA,High-income (proxy by low mortality),6.151,Surgery only,5yr_survival,250,Upper middle income
+Sweden,SWE,High-income (proxy by low mortality),10.93,Full Multimodal (S+C+R),5yr_survival,100,High income
+Sweden,SWE,High-income (proxy by low mortality),10.93,Palliative / No treatment,mortality,50,High income
+Sweden,SWE,High-income (proxy by low mortality),10.93,Surgery + Chemotherapy,5yr_survival,400,High income
+Sweden,SWE,High-income (proxy by low mortality),10.93,Surgery + Radiation,5yr_survival,200,High income
+Sweden,SWE,High-income (proxy by low mortality),10.93,Surgery only,5yr_survival,250,High income
+Switzerland,CHE,High-income (proxy by low mortality),11.48,Full Multimodal (S+C+R),5yr_survival,100,High income
+Switzerland,CHE,High-income (proxy by low mortality),11.48,Palliative / No treatment,mortality,50,High income
+Switzerland,CHE,High-income (proxy by low mortality),11.48,Surgery + Chemotherapy,5yr_survival,400,High income
+Switzerland,CHE,High-income (proxy by low mortality),11.48,Surgery + Radiation,5yr_survival,200,High income
+Switzerland,CHE,High-income (proxy by low mortality),11.48,Surgery only,5yr_survival,250,High income
+Syria,SYR,High-income (proxy by low mortality),3.471,Full Multimodal (S+C+R),5yr_survival,100,Low income
+Syria,SYR,High-income (proxy by low mortality),3.471,Palliative / No treatment,mortality,50,Low income
+Syria,SYR,High-income (proxy by low mortality),3.471,Surgery + Chemotherapy,5yr_survival,400,Low income
+Syria,SYR,High-income (proxy by low mortality),3.471,Surgery + Radiation,5yr_survival,200,Low income
+Syria,SYR,High-income (proxy by low mortality),3.471,Surgery only,5yr_survival,250,Low income
+Tajikistan,TJK,High-income (proxy by low mortality),2.821,Full Multimodal (S+C+R),5yr_survival,100,Unclassified
+Tajikistan,TJK,High-income (proxy by low mortality),2.821,Palliative / No treatment,mortality,50,Unclassified
+Tajikistan,TJK,High-income (proxy by low mortality),2.821,Surgery + Chemotherapy,5yr_survival,400,Unclassified
+Tajikistan,TJK,High-income (proxy by low mortality),2.821,Surgery + Radiation,5yr_survival,200,Unclassified
+Tajikistan,TJK,High-income (proxy by low mortality),2.821,Surgery only,5yr_survival,250,Unclassified
+Thailand,THA,High-income (proxy by low mortality),9.605,Full Multimodal (S+C+R),5yr_survival,100,Upper middle income
+Thailand,THA,High-income (proxy by low mortality),9.605,Palliative / No treatment,mortality,50,Upper middle income
+Thailand,THA,High-income (proxy by low mortality),9.605,Surgery + Chemotherapy,5yr_survival,400,Upper middle income
+Thailand,THA,High-income (proxy by low mortality),9.605,Surgery + Radiation,5yr_survival,200,Upper middle income
+Thailand,THA,High-income (proxy by low mortality),9.605,Surgery only,5yr_survival,250,Upper middle income
+Turkey,TUR,High-income (proxy by low mortality),8.828,Full Multimodal (S+C+R),5yr_survival,100,Upper middle income
+Turkey,TUR,High-income (proxy by low mortality),8.828,Palliative / No treatment,mortality,50,Upper middle income
+Turkey,TUR,High-income (proxy by low mortality),8.828,Surgery + Chemotherapy,5yr_survival,400,Upper middle income
+Turkey,TUR,High-income (proxy by low mortality),8.828,Surgery + Radiation,5yr_survival,200,Upper middle income
+Turkey,TUR,High-income (proxy by low mortality),8.828,Surgery only,5yr_survival,250,Upper middle income
+Turkmenistan,TKM,High-income (proxy by low mortality),10.317,Full Multimodal (S+C+R),5yr_survival,100,Unclassified
+Turkmenistan,TKM,High-income (proxy by low mortality),10.317,Palliative / No treatment,mortality,50,Unclassified
+Turkmenistan,TKM,High-income (proxy by low mortality),10.317,Surgery + Chemotherapy,5yr_survival,400,Unclassified
+Turkmenistan,TKM,High-income (proxy by low mortality),10.317,Surgery + Radiation,5yr_survival,200,Unclassified
+Turkmenistan,TKM,High-income (proxy by low mortality),10.317,Surgery only,5yr_survival,250,Unclassified
+Uzbekistan,UZB,High-income (proxy by low mortality),8.971,Full Multimodal (S+C+R),5yr_survival,100,Lower middle income
+Uzbekistan,UZB,High-income (proxy by low mortality),8.971,Palliative / No treatment,mortality,50,Lower middle income
+Uzbekistan,UZB,High-income (proxy by low mortality),8.971,Surgery + Chemotherapy,5yr_survival,400,Lower middle income
+Uzbekistan,UZB,High-income (proxy by low mortality),8.971,Surgery + Radiation,5yr_survival,200,Lower middle income
+Uzbekistan,UZB,High-income (proxy by low mortality),8.971,Surgery only,5yr_survival,250,Lower middle income
+Antigua and Barbuda,ATG,Low-income (proxy by high mortality),29.052,Full Multimodal (S+C+R),5yr_survival,50,Unclassified
+Antigua and Barbuda,ATG,Low-income (proxy by high mortality),29.052,Palliative / No treatment,mortality,550,Unclassified
+Antigua and Barbuda,ATG,Low-income (proxy by high mortality),29.052,Surgery + Chemotherapy,5yr_survival,150,Unclassified
+Antigua and Barbuda,ATG,Low-income (proxy by high mortality),29.052,Surgery + Radiation,5yr_survival,50,Unclassified
+Antigua and Barbuda,ATG,Low-income (proxy by high mortality),29.052,Surgery only,5yr_survival,200,Unclassified
+Argentina,ARG,Low-income (proxy by high mortality),17.886,Full Multimodal (S+C+R),5yr_survival,50,Upper middle income
+Argentina,ARG,Low-income (proxy by high mortality),17.886,Palliative / No treatment,mortality,550,Upper middle income
+Argentina,ARG,Low-income (proxy by high mortality),17.886,Surgery + Chemotherapy,5yr_survival,150,Upper middle income
+Argentina,ARG,Low-income (proxy by high mortality),17.886,Surgery + Radiation,5yr_survival,50,Upper middle income
+Argentina,ARG,Low-income (proxy by high mortality),17.886,Surgery only,5yr_survival,200,Upper middle income
+Armenia,ARM,Low-income (proxy by high mortality),15.618,Full Multimodal (S+C+R),5yr_survival,50,Upper middle income
+Armenia,ARM,Low-income (proxy by high mortality),15.618,Palliative / No treatment,mortality,550,Upper middle income
+Armenia,ARM,Low-income (proxy by high mortality),15.618,Surgery + Chemotherapy,5yr_survival,150,Upper middle income
+Armenia,ARM,Low-income (proxy by high mortality),15.618,Surgery + Radiation,5yr_survival,50,Upper middle income
+Armenia,ARM,Low-income (proxy by high mortality),15.618,Surgery only,5yr_survival,200,Upper middle income
+Bahamas,BHS,Low-income (proxy by high mortality),28.391,Full Multimodal (S+C+R),5yr_survival,50,High income
+Bahamas,BHS,Low-income (proxy by high mortality),28.391,Palliative / No treatment,mortality,550,High income
+Bahamas,BHS,Low-income (proxy by high mortality),28.391,Surgery + Chemotherapy,5yr_survival,150,High income
+Bahamas,BHS,Low-income (proxy by high mortality),28.391,Surgery + Radiation,5yr_survival,50,High income
+Bahamas,BHS,Low-income (proxy by high mortality),28.391,Surgery only,5yr_survival,200,High income
+Barbados,BRB,Low-income (proxy by high mortality),24.318,Full Multimodal (S+C+R),5yr_survival,50,High income
+Barbados,BRB,Low-income (proxy by high mortality),24.318,Palliative / No treatment,mortality,550,High income
+Barbados,BRB,Low-income (proxy by high mortality),24.318,Surgery + Chemotherapy,5yr_survival,150,High income
+Barbados,BRB,Low-income (proxy by high mortality),24.318,Surgery + Radiation,5yr_survival,50,High income
+Barbados,BRB,Low-income (proxy by high mortality),24.318,Surgery only,5yr_survival,200,High income
+Bulgaria,BGR,Low-income (proxy by high mortality),15.372,Full Multimodal (S+C+R),5yr_survival,50,Upper middle income
+Bulgaria,BGR,Low-income (proxy by high mortality),15.372,Palliative / No treatment,mortality,550,Upper middle income
+Bulgaria,BGR,Low-income (proxy by high mortality),15.372,Surgery + Chemotherapy,5yr_survival,150,Upper middle income
+Bulgaria,BGR,Low-income (proxy by high mortality),15.372,Surgery + Radiation,5yr_survival,50,Upper middle income
+Bulgaria,BGR,Low-income (proxy by high mortality),15.372,Surgery only,5yr_survival,200,Upper middle income
+Croatia,HRV,Low-income (proxy by high mortality),16.374,Full Multimodal (S+C+R),5yr_survival,50,High income
+Croatia,HRV,Low-income (proxy by high mortality),16.374,Palliative / No treatment,mortality,550,High income
+Croatia,HRV,Low-income (proxy by high mortality),16.374,Surgery + Chemotherapy,5yr_survival,150,High income
+Croatia,HRV,Low-income (proxy by high mortality),16.374,Surgery + Radiation,5yr_survival,50,High income
+Croatia,HRV,Low-income (proxy by high mortality),16.374,Surgery only,5yr_survival,200,High income
+Cuba,CUB,Low-income (proxy by high mortality),17.588,Full Multimodal (S+C+R),5yr_survival,50,Unclassified
+Cuba,CUB,Low-income (proxy by high mortality),17.588,Palliative / No treatment,mortality,550,Unclassified
+Cuba,CUB,Low-income (proxy by high mortality),17.588,Surgery + Chemotherapy,5yr_survival,150,Unclassified
+Cuba,CUB,Low-income (proxy by high mortality),17.588,Surgery + Radiation,5yr_survival,50,Unclassified
+Cuba,CUB,Low-income (proxy by high mortality),17.588,Surgery only,5yr_survival,200,Unclassified
+Fiji,FJI,Low-income (proxy by high mortality),33.054,Full Multimodal (S+C+R),5yr_survival,50,Upper middle income
+Fiji,FJI,Low-income (proxy by high mortality),33.054,Palliative / No treatment,mortality,550,Upper middle income
+Fiji,FJI,Low-income (proxy by high mortality),33.054,Surgery + Chemotherapy,5yr_survival,150,Upper middle income
+Fiji,FJI,Low-income (proxy by high mortality),33.054,Surgery + Radiation,5yr_survival,50,Upper middle income
+Fiji,FJI,Low-income (proxy by high mortality),33.054,Surgery only,5yr_survival,200,Upper middle income
+France,FRA,Low-income (proxy by high mortality),15.485,Full Multimodal (S+C+R),5yr_survival,50,High income
+France,FRA,Low-income (proxy by high mortality),15.485,Palliative / No treatment,mortality,550,High income
+France,FRA,Low-income (proxy by high mortality),15.485,Surgery + Chemotherapy,5yr_survival,150,High income
+France,FRA,Low-income (proxy by high mortality),15.485,Surgery + Radiation,5yr_survival,50,High income
+France,FRA,Low-income (proxy by high mortality),15.485,Surgery only,5yr_survival,200,High income
+French Guiana,GUF,Low-income (proxy by high mortality),16.634,Full Multimodal (S+C+R),5yr_survival,50,Unclassified
+French Guiana,GUF,Low-income (proxy by high mortality),16.634,Palliative / No treatment,mortality,550,Unclassified
+French Guiana,GUF,Low-income (proxy by high mortality),16.634,Surgery + Chemotherapy,5yr_survival,150,Unclassified
+French Guiana,GUF,Low-income (proxy by high mortality),16.634,Surgery + Radiation,5yr_survival,50,Unclassified
+French Guiana,GUF,Low-income (proxy by high mortality),16.634,Surgery only,5yr_survival,200,Unclassified
+Germany,DEU,Low-income (proxy by high mortality),16.846,Full Multimodal (S+C+R),5yr_survival,50,High income
+Germany,DEU,Low-income (proxy by high mortality),16.846,Palliative / No treatment,mortality,550,High income
+Germany,DEU,Low-income (proxy by high mortality),16.846,Surgery + Chemotherapy,5yr_survival,150,High income
+Germany,DEU,Low-income (proxy by high mortality),16.846,Surgery + Radiation,5yr_survival,50,High income
+Germany,DEU,Low-income (proxy by high mortality),16.846,Surgery only,5yr_survival,200,High income
+Grenada,GRD,Low-income (proxy by high mortality),33.745,Full Multimodal (S+C+R),5yr_survival,50,Upper middle income
+Grenada,GRD,Low-income (proxy by high mortality),33.745,Palliative / No treatment,mortality,550,Upper middle income
+Grenada,GRD,Low-income (proxy by high mortality),33.745,Surgery + Chemotherapy,5yr_survival,150,Upper middle income
+Grenada,GRD,Low-income (proxy by high mortality),33.745,Surgery + Radiation,5yr_survival,50,Upper middle income
+Grenada,GRD,Low-income (proxy by high mortality),33.745,Surgery only,5yr_survival,200,Upper middle income
+Guadeloupe,GLP,Low-income (proxy by high mortality),19.707,Full Multimodal (S+C+R),5yr_survival,50,Unclassified
+Guadeloupe,GLP,Low-income (proxy by high mortality),19.707,Palliative / No treatment,mortality,550,Unclassified
+Guadeloupe,GLP,Low-income (proxy by high mortality),19.707,Surgery + Chemotherapy,5yr_survival,150,Unclassified
+Guadeloupe,GLP,Low-income (proxy by high mortality),19.707,Surgery + Radiation,5yr_survival,50,Unclassified
+Guadeloupe,GLP,Low-income (proxy by high mortality),19.707,Surgery only,5yr_survival,200,Unclassified
+Guyana,GUY,Low-income (proxy by high mortality),17.4,Full Multimodal (S+C+R),5yr_survival,50,Unclassified
+Guyana,GUY,Low-income (proxy by high mortality),17.4,Palliative / No treatment,mortality,550,Unclassified
+Guyana,GUY,Low-income (proxy by high mortality),17.4,Surgery + Chemotherapy,5yr_survival,150,Unclassified
+Guyana,GUY,Low-income (proxy by high mortality),17.4,Surgery + Radiation,5yr_survival,50,Unclassified
+Guyana,GUY,Low-income (proxy by high mortality),17.4,Surgery only,5yr_survival,200,Unclassified
+Hungary,HUN,Low-income (proxy by high mortality),19.107,Full Multimodal (S+C+R),5yr_survival,50,High income
+Hungary,HUN,Low-income (proxy by high mortality),19.107,Palliative / No treatment,mortality,550,High income
+Hungary,HUN,Low-income (proxy by high mortality),19.107,Surgery + Chemotherapy,5yr_survival,150,High income
+Hungary,HUN,Low-income (proxy by high mortality),19.107,Surgery + Radiation,5yr_survival,50,High income
+Hungary,HUN,Low-income (proxy by high mortality),19.107,Surgery only,5yr_survival,200,High income
+Iceland,ISL,Low-income (proxy by high mortality),15.376,Full Multimodal (S+C+R),5yr_survival,50,High income
+Iceland,ISL,Low-income (proxy by high mortality),15.376,Palliative / No treatment,mortality,550,High income
+Iceland,ISL,Low-income (proxy by high mortality),15.376,Surgery + Chemotherapy,5yr_survival,150,High income
+Iceland,ISL,Low-income (proxy by high mortality),15.376,Surgery + Radiation,5yr_survival,50,High income
+Iceland,ISL,Low-income (proxy by high mortality),15.376,Surgery only,5yr_survival,200,High income
+Ireland,IRL,Low-income (proxy by high mortality),17.338,Full Multimodal (S+C+R),5yr_survival,50,High income
+Ireland,IRL,Low-income (proxy by high mortality),17.338,Palliative / No treatment,mortality,550,High income
+Ireland,IRL,Low-income (proxy by high mortality),17.338,Surgery + Chemotherapy,5yr_survival,150,High income
+Ireland,IRL,Low-income (proxy by high mortality),17.338,Surgery + Radiation,5yr_survival,50,High income
+Ireland,IRL,Low-income (proxy by high mortality),17.338,Surgery only,5yr_survival,200,High income
+Jamaica,JAM,Low-income (proxy by high mortality),26.03,Full Multimodal (S+C+R),5yr_survival,50,Upper middle income
+Jamaica,JAM,Low-income (proxy by high mortality),26.03,Palliative / No treatment,mortality,550,Upper middle income
+Jamaica,JAM,Low-income (proxy by high mortality),26.03,Surgery + Chemotherapy,5yr_survival,150,Upper middle income
+Jamaica,JAM,Low-income (proxy by high mortality),26.03,Surgery + Radiation,5yr_survival,50,Upper middle income
+Jamaica,JAM,Low-income (proxy by high mortality),26.03,Surgery only,5yr_survival,200,Upper middle income
+Latvia,LVA,Low-income (proxy by high mortality),16.71,Full Multimodal (S+C+R),5yr_survival,50,High income
+Latvia,LVA,Low-income (proxy by high mortality),16.71,Palliative / No treatment,mortality,550,High income
+Latvia,LVA,Low-income (proxy by high mortality),16.71,Surgery + Chemotherapy,5yr_survival,150,High income
+Latvia,LVA,Low-income (proxy by high mortality),16.71,Surgery + Radiation,5yr_survival,50,High income
+Latvia,LVA,Low-income (proxy by high mortality),16.71,Surgery only,5yr_survival,200,High income
+Malta,MLT,Low-income (proxy by high mortality),16.74,Full Multimodal (S+C+R),5yr_survival,50,High income
+Malta,MLT,Low-income (proxy by high mortality),16.74,Palliative / No treatment,mortality,550,High income
+Malta,MLT,Low-income (proxy by high mortality),16.74,Surgery + Chemotherapy,5yr_survival,150,High income
+Malta,MLT,Low-income (proxy by high mortality),16.74,Surgery + Radiation,5yr_survival,50,High income
+Malta,MLT,Low-income (proxy by high mortality),16.74,Surgery only,5yr_survival,200,High income
+Martinique,MTQ,Low-income (proxy by high mortality),19.02,Full Multimodal (S+C+R),5yr_survival,50,Unclassified
+Martinique,MTQ,Low-income (proxy by high mortality),19.02,Palliative / No treatment,mortality,550,Unclassified
+Martinique,MTQ,Low-income (proxy by high mortality),19.02,Surgery + Chemotherapy,5yr_survival,150,Unclassified
+Martinique,MTQ,Low-income (proxy by high mortality),19.02,Surgery + Radiation,5yr_survival,50,Unclassified
+Martinique,MTQ,Low-income (proxy by high mortality),19.02,Surgery only,5yr_survival,200,Unclassified
+Mauritius,MUS,Low-income (proxy by high mortality),22.372,Full Multimodal (S+C+R),5yr_survival,50,Unclassified
+Mauritius,MUS,Low-income (proxy by high mortality),22.372,Palliative / No treatment,mortality,550,Unclassified
+Mauritius,MUS,Low-income (proxy by high mortality),22.372,Surgery + Chemotherapy,5yr_survival,150,Unclassified
+Mauritius,MUS,Low-income (proxy by high mortality),22.372,Surgery + Radiation,5yr_survival,50,Unclassified
+Mauritius,MUS,Low-income (proxy by high mortality),22.372,Surgery only,5yr_survival,200,Unclassified
+Mayotte,MYT,Low-income (proxy by high mortality),17.98,Full Multimodal (S+C+R),5yr_survival,50,Unclassified
+Mayotte,MYT,Low-income (proxy by high mortality),17.98,Palliative / No treatment,mortality,550,Unclassified
+Mayotte,MYT,Low-income (proxy by high mortality),17.98,Surgery + Chemotherapy,5yr_survival,150,Unclassified
+Mayotte,MYT,Low-income (proxy by high mortality),17.98,Surgery + Radiation,5yr_survival,50,Unclassified
+Mayotte,MYT,Low-income (proxy by high mortality),17.98,Surgery only,5yr_survival,200,Unclassified
+Moldova,MDA,Low-income (proxy by high mortality),19.312,Full Multimodal (S+C+R),5yr_survival,50,Unclassified
+Moldova,MDA,Low-income (proxy by high mortality),19.312,Palliative / No treatment,mortality,550,Unclassified
+Moldova,MDA,Low-income (proxy by high mortality),19.312,Surgery + Chemotherapy,5yr_survival,150,Unclassified
+Moldova,MDA,Low-income (proxy by high mortality),19.312,Surgery + Radiation,5yr_survival,50,Unclassified
+Moldova,MDA,Low-income (proxy by high mortality),19.312,Surgery only,5yr_survival,200,Unclassified
+Montenegro,MNE,Low-income (proxy by high mortality),22.61,Full Multimodal (S+C+R),5yr_survival,50,Upper middle income
+Montenegro,MNE,Low-income (proxy by high mortality),22.61,Palliative / No treatment,mortality,550,Upper middle income
+Montenegro,MNE,Low-income (proxy by high mortality),22.61,Surgery + Chemotherapy,5yr_survival,150,Upper middle income
+Montenegro,MNE,Low-income (proxy by high mortality),22.61,Surgery + Radiation,5yr_survival,50,Upper middle income
+Montenegro,MNE,Low-income (proxy by high mortality),22.61,Surgery only,5yr_survival,200,Upper middle income
+New Zealand,NZL,Low-income (proxy by high mortality),16.261,Full Multimodal (S+C+R),5yr_survival,50,High income
+New Zealand,NZL,Low-income (proxy by high mortality),16.261,Palliative / No treatment,mortality,550,High income
+New Zealand,NZL,Low-income (proxy by high mortality),16.261,Surgery + Chemotherapy,5yr_survival,150,High income
+New Zealand,NZL,Low-income (proxy by high mortality),16.261,Surgery + Radiation,5yr_survival,50,High income
+New Zealand,NZL,Low-income (proxy by high mortality),16.261,Surgery only,5yr_survival,200,High income
+North Macedonia,MKD,Low-income (proxy by high mortality),20.088,Full Multimodal (S+C+R),5yr_survival,50,Upper middle income
+North Macedonia,MKD,Low-income (proxy by high mortality),20.088,Palliative / No treatment,mortality,550,Upper middle income
+North Macedonia,MKD,Low-income (proxy by high mortality),20.088,Surgery + Chemotherapy,5yr_survival,150,Upper middle income
+North Macedonia,MKD,Low-income (proxy by high mortality),20.088,Surgery + Radiation,5yr_survival,50,Upper middle income
+North Macedonia,MKD,Low-income (proxy by high mortality),20.088,Surgery only,5yr_survival,200,Upper middle income
+Philippines,PHL,Low-income (proxy by high mortality),20.99,Full Multimodal (S+C+R),5yr_survival,50,Lower middle income
+Philippines,PHL,Low-income (proxy by high mortality),20.99,Palliative / No treatment,mortality,550,Lower middle income
+Philippines,PHL,Low-income (proxy by high mortality),20.99,Surgery + Chemotherapy,5yr_survival,150,Lower middle income
+Philippines,PHL,Low-income (proxy by high mortality),20.99,Surgery + Radiation,5yr_survival,50,Lower middle income
+Philippines,PHL,Low-income (proxy by high mortality),20.99,Surgery only,5yr_survival,200,Lower middle income
+Poland,POL,Low-income (proxy by high mortality),15.911,Full Multimodal (S+C+R),5yr_survival,50,High income
+Poland,POL,Low-income (proxy by high mortality),15.911,Palliative / No treatment,mortality,550,High income
+Poland,POL,Low-income (proxy by high mortality),15.911,Surgery + Chemotherapy,5yr_survival,150,High income
+Poland,POL,Low-income (proxy by high mortality),15.911,Surgery + Radiation,5yr_survival,50,High income
+Poland,POL,Low-income (proxy by high mortality),15.911,Surgery only,5yr_survival,200,High income
+Saint Vincent and the Grenadines,VCT,Low-income (proxy by high mortality),20.317,Full Multimodal (S+C+R),5yr_survival,50,Unclassified
+Saint Vincent and the Grenadines,VCT,Low-income (proxy by high mortality),20.317,Palliative / No treatment,mortality,550,Unclassified
+Saint Vincent and the Grenadines,VCT,Low-income (proxy by high mortality),20.317,Surgery + Chemotherapy,5yr_survival,150,Unclassified
+Saint Vincent and the Grenadines,VCT,Low-income (proxy by high mortality),20.317,Surgery + Radiation,5yr_survival,50,Unclassified
+Saint Vincent and the Grenadines,VCT,Low-income (proxy by high mortality),20.317,Surgery only,5yr_survival,200,Unclassified
+Serbia,SRB,Low-income (proxy by high mortality),23.24,Full Multimodal (S+C+R),5yr_survival,50,Upper middle income
+Serbia,SRB,Low-income (proxy by high mortality),23.24,Palliative / No treatment,mortality,550,Upper middle income
+Serbia,SRB,Low-income (proxy by high mortality),23.24,Surgery + Chemotherapy,5yr_survival,150,Upper middle income
+Serbia,SRB,Low-income (proxy by high mortality),23.24,Surgery + Radiation,5yr_survival,50,Upper middle income
+Serbia,SRB,Low-income (proxy by high mortality),23.24,Surgery only,5yr_survival,200,Upper middle income
+Seychelles,SYC,Low-income (proxy by high mortality),37.937,Full Multimodal (S+C+R),5yr_survival,50,Unclassified
+Seychelles,SYC,Low-income (proxy by high mortality),37.937,Palliative / No treatment,mortality,550,Unclassified
+Seychelles,SYC,Low-income (proxy by high mortality),37.937,Surgery + Chemotherapy,5yr_survival,150,Unclassified
+Seychelles,SYC,Low-income (proxy by high mortality),37.937,Surgery + Radiation,5yr_survival,50,Unclassified
+Seychelles,SYC,Low-income (proxy by high mortality),37.937,Surgery only,5yr_survival,200,Unclassified
+Slovakia,SVK,Low-income (proxy by high mortality),17.848,Full Multimodal (S+C+R),5yr_survival,50,High income
+Slovakia,SVK,Low-income (proxy by high mortality),17.848,Palliative / No treatment,mortality,550,High income
+Slovakia,SVK,Low-income (proxy by high mortality),17.848,Surgery + Chemotherapy,5yr_survival,150,High income
+Slovakia,SVK,Low-income (proxy by high mortality),17.848,Surgery + Radiation,5yr_survival,50,High income
+Slovakia,SVK,Low-income (proxy by high mortality),17.848,Surgery only,5yr_survival,200,High income
+Slovenia,SVN,Low-income (proxy by high mortality),15.845,Full Multimodal (S+C+R),5yr_survival,50,High income
+Slovenia,SVN,Low-income (proxy by high mortality),15.845,Palliative / No treatment,mortality,550,High income
+Slovenia,SVN,Low-income (proxy by high mortality),15.845,Surgery + Chemotherapy,5yr_survival,150,High income
+Slovenia,SVN,Low-income (proxy by high mortality),15.845,Surgery + Radiation,5yr_survival,50,High income
+Slovenia,SVN,Low-income (proxy by high mortality),15.845,Surgery only,5yr_survival,200,High income
+Trinidad and Tobago,TTO,Low-income (proxy by high mortality),23.912,Full Multimodal (S+C+R),5yr_survival,50,Unclassified
+Trinidad and Tobago,TTO,Low-income (proxy by high mortality),23.912,Palliative / No treatment,mortality,550,Unclassified
+Trinidad and Tobago,TTO,Low-income (proxy by high mortality),23.912,Surgery + Chemotherapy,5yr_survival,150,Unclassified
+Trinidad and Tobago,TTO,Low-income (proxy by high mortality),23.912,Surgery + Radiation,5yr_survival,50,Unclassified
+Trinidad and Tobago,TTO,Low-income (proxy by high mortality),23.912,Surgery only,5yr_survival,200,Unclassified
+Ukraine,UKR,Low-income (proxy by high mortality),15.562,Full Multimodal (S+C+R),5yr_survival,50,Lower middle income
+Ukraine,UKR,Low-income (proxy by high mortality),15.562,Palliative / No treatment,mortality,550,Lower middle income
+Ukraine,UKR,Low-income (proxy by high mortality),15.562,Surgery + Chemotherapy,5yr_survival,150,Lower middle income
+Ukraine,UKR,Low-income (proxy by high mortality),15.562,Surgery + Radiation,5yr_survival,50,Lower middle income
+Ukraine,UKR,Low-income (proxy by high mortality),15.562,Surgery only,5yr_survival,200,Lower middle income
+Uruguay,URY,Low-income (proxy by high mortality),20.722,Full Multimodal (S+C+R),5yr_survival,50,Unclassified
+Uruguay,URY,Low-income (proxy by high mortality),20.722,Palliative / No treatment,mortality,550,Unclassified
+Uruguay,URY,Low-income (proxy by high mortality),20.722,Surgery + Chemotherapy,5yr_survival,150,Unclassified
+Uruguay,URY,Low-income (proxy by high mortality),20.722,Surgery + Radiation,5yr_survival,50,Unclassified
+Uruguay,URY,Low-income (proxy by high mortality),20.722,Surgery only,5yr_survival,200,Unclassified
+Venezuela,VEN,Low-income (proxy by high mortality),17.581,Full Multimodal (S+C+R),5yr_survival,50,Unclassified
+Venezuela,VEN,Low-income (proxy by high mortality),17.581,Palliative / No treatment,mortality,550,Unclassified
+Venezuela,VEN,Low-income (proxy by high mortality),17.581,Surgery + Chemotherapy,5yr_survival,150,Unclassified
+Venezuela,VEN,Low-income (proxy by high mortality),17.581,Surgery + Radiation,5yr_survival,50,Unclassified
+Venezuela,VEN,Low-income (proxy by high mortality),17.581,Surgery only,5yr_survival,200,Unclassified
+Australia,AUS,Middle-income (proxy by mid mortality),12.328,Full Multimodal (S+C+R),5yr_survival,50,High income
+Australia,AUS,Middle-income (proxy by mid mortality),12.328,Palliative / No treatment,mortality,250,High income
+Australia,AUS,Middle-income (proxy by mid mortality),12.328,Surgery + Chemotherapy,5yr_survival,250,High income
+Australia,AUS,Middle-income (proxy by mid mortality),12.328,Surgery + Radiation,5yr_survival,100,High income
+Australia,AUS,Middle-income (proxy by mid mortality),12.328,Surgery only,5yr_survival,350,High income
+Austria,AUT,Middle-income (proxy by mid mortality),13.916,Full Multimodal (S+C+R),5yr_survival,50,High income
+Austria,AUT,Middle-income (proxy by mid mortality),13.916,Palliative / No treatment,mortality,250,High income
+Austria,AUT,Middle-income (proxy by mid mortality),13.916,Surgery + Chemotherapy,5yr_survival,250,High income
+Austria,AUT,Middle-income (proxy by mid mortality),13.916,Surgery + Radiation,5yr_survival,100,High income
+Austria,AUT,Middle-income (proxy by mid mortality),13.916,Surgery only,5yr_survival,350,High income
+Bahrain,BHR,Middle-income (proxy by mid mortality),14.057,Full Multimodal (S+C+R),5yr_survival,50,High income
+Bahrain,BHR,Middle-income (proxy by mid mortality),14.057,Palliative / No treatment,mortality,250,High income
+Bahrain,BHR,Middle-income (proxy by mid mortality),14.057,Surgery + Chemotherapy,5yr_survival,250,High income
+Bahrain,BHR,Middle-income (proxy by mid mortality),14.057,Surgery + Radiation,5yr_survival,100,High income
+Bahrain,BHR,Middle-income (proxy by mid mortality),14.057,Surgery only,5yr_survival,350,High income
+Belarus,BLR,Middle-income (proxy by mid mortality),12.473,Full Multimodal (S+C+R),5yr_survival,50,Upper middle income
+Belarus,BLR,Middle-income (proxy by mid mortality),12.473,Palliative / No treatment,mortality,250,Upper middle income
+Belarus,BLR,Middle-income (proxy by mid mortality),12.473,Surgery + Chemotherapy,5yr_survival,250,Upper middle income
+Belarus,BLR,Middle-income (proxy by mid mortality),12.473,Surgery + Radiation,5yr_survival,100,Upper middle income
+Belarus,BLR,Middle-income (proxy by mid mortality),12.473,Surgery only,5yr_survival,350,Upper middle income
+Belgium,BEL,Middle-income (proxy by mid mortality),14.819,Full Multimodal (S+C+R),5yr_survival,50,High income
+Belgium,BEL,Middle-income (proxy by mid mortality),14.819,Palliative / No treatment,mortality,250,High income
+Belgium,BEL,Middle-income (proxy by mid mortality),14.819,Surgery + Chemotherapy,5yr_survival,250,High income
+Belgium,BEL,Middle-income (proxy by mid mortality),14.819,Surgery + Radiation,5yr_survival,100,High income
+Belgium,BEL,Middle-income (proxy by mid mortality),14.819,Surgery only,5yr_survival,350,High income
+Bosnia and Herzegovina,BIH,Middle-income (proxy by mid mortality),15.162,Full Multimodal (S+C+R),5yr_survival,50,Unclassified
+Bosnia and Herzegovina,BIH,Middle-income (proxy by mid mortality),15.162,Palliative / No treatment,mortality,250,Unclassified
+Bosnia and Herzegovina,BIH,Middle-income (proxy by mid mortality),15.162,Surgery + Chemotherapy,5yr_survival,250,Unclassified
+Bosnia and Herzegovina,BIH,Middle-income (proxy by mid mortality),15.162,Surgery + Radiation,5yr_survival,100,Unclassified
+Bosnia and Herzegovina,BIH,Middle-income (proxy by mid mortality),15.162,Surgery only,5yr_survival,350,Unclassified
+Brazil,BRA,Middle-income (proxy by mid mortality),13.637,Full Multimodal (S+C+R),5yr_survival,50,Upper middle income
+Brazil,BRA,Middle-income (proxy by mid mortality),13.637,Palliative / No treatment,mortality,250,Upper middle income
+Brazil,BRA,Middle-income (proxy by mid mortality),13.637,Surgery + Chemotherapy,5yr_survival,250,Upper middle income
+Brazil,BRA,Middle-income (proxy by mid mortality),13.637,Surgery + Radiation,5yr_survival,100,Upper middle income
+Brazil,BRA,Middle-income (proxy by mid mortality),13.637,Surgery only,5yr_survival,350,Upper middle income
+Brunei,BRN,Middle-income (proxy by mid mortality),14.309,Full Multimodal (S+C+R),5yr_survival,50,High income
+Brunei,BRN,Middle-income (proxy by mid mortality),14.309,Palliative / No treatment,mortality,250,High income
+Brunei,BRN,Middle-income (proxy by mid mortality),14.309,Surgery + Chemotherapy,5yr_survival,250,High income
+Brunei,BRN,Middle-income (proxy by mid mortality),14.309,Surgery + Radiation,5yr_survival,100,High income
+Brunei,BRN,Middle-income (proxy by mid mortality),14.309,Surgery only,5yr_survival,350,High income
+Canada,CAN,Middle-income (proxy by mid mortality),13.093,Full Multimodal (S+C+R),5yr_survival,50,High income
+Canada,CAN,Middle-income (proxy by mid mortality),13.093,Palliative / No treatment,mortality,250,High income
+Canada,CAN,Middle-income (proxy by mid mortality),13.093,Surgery + Chemotherapy,5yr_survival,250,High income
+Canada,CAN,Middle-income (proxy by mid mortality),13.093,Surgery + Radiation,5yr_survival,100,High income
+Canada,CAN,Middle-income (proxy by mid mortality),13.093,Surgery only,5yr_survival,350,High income
+Colombia,COL,Middle-income (proxy by mid mortality),12.279,Full Multimodal (S+C+R),5yr_survival,50,Upper middle income
+Colombia,COL,Middle-income (proxy by mid mortality),12.279,Palliative / No treatment,mortality,250,Upper middle income
+Colombia,COL,Middle-income (proxy by mid mortality),12.279,Surgery + Chemotherapy,5yr_survival,250,Upper middle income
+Colombia,COL,Middle-income (proxy by mid mortality),12.279,Surgery + Radiation,5yr_survival,100,Upper middle income
+Colombia,COL,Middle-income (proxy by mid mortality),12.279,Surgery only,5yr_survival,350,Upper middle income
+Cyprus,CYP,Middle-income (proxy by mid mortality),13.031,Full Multimodal (S+C+R),5yr_survival,50,High income
+Cyprus,CYP,Middle-income (proxy by mid mortality),13.031,Palliative / No treatment,mortality,250,High income
+Cyprus,CYP,Middle-income (proxy by mid mortality),13.031,Surgery + Chemotherapy,5yr_survival,250,High income
+Cyprus,CYP,Middle-income (proxy by mid mortality),13.031,Surgery + Radiation,5yr_survival,100,High income
+Cyprus,CYP,Middle-income (proxy by mid mortality),13.031,Surgery only,5yr_survival,350,High income
+Czechia,CZE,Middle-income (proxy by mid mortality),13.024,Full Multimodal (S+C+R),5yr_survival,50,High income
+Czechia,CZE,Middle-income (proxy by mid mortality),13.024,Palliative / No treatment,mortality,250,High income
+Czechia,CZE,Middle-income (proxy by mid mortality),13.024,Surgery + Chemotherapy,5yr_survival,250,High income
+Czechia,CZE,Middle-income (proxy by mid mortality),13.024,Surgery + Radiation,5yr_survival,100,High income
+Czechia,CZE,Middle-income (proxy by mid mortality),13.024,Surgery only,5yr_survival,350,High income
+Denmark,DNK,Middle-income (proxy by mid mortality),14.952,Full Multimodal (S+C+R),5yr_survival,50,High income
+Denmark,DNK,Middle-income (proxy by mid mortality),14.952,Palliative / No treatment,mortality,250,High income
+Denmark,DNK,Middle-income (proxy by mid mortality),14.952,Surgery + Chemotherapy,5yr_survival,250,High income
+Denmark,DNK,Middle-income (proxy by mid mortality),14.952,Surgery + Radiation,5yr_survival,100,High income
+Denmark,DNK,Middle-income (proxy by mid mortality),14.952,Surgery only,5yr_survival,350,High income
+Estonia,EST,Middle-income (proxy by mid mortality),13.406,Full Multimodal (S+C+R),5yr_survival,50,High income
+Estonia,EST,Middle-income (proxy by mid mortality),13.406,Palliative / No treatment,mortality,250,High income
+Estonia,EST,Middle-income (proxy by mid mortality),13.406,Surgery + Chemotherapy,5yr_survival,250,High income
+Estonia,EST,Middle-income (proxy by mid mortality),13.406,Surgery + Radiation,5yr_survival,100,High income
+Estonia,EST,Middle-income (proxy by mid mortality),13.406,Surgery only,5yr_survival,350,High income
+Finland,FIN,Middle-income (proxy by mid mortality),12.405,Full Multimodal (S+C+R),5yr_survival,50,High income
+Finland,FIN,Middle-income (proxy by mid mortality),12.405,Palliative / No treatment,mortality,250,High income
+Finland,FIN,Middle-income (proxy by mid mortality),12.405,Surgery + Chemotherapy,5yr_survival,250,High income
+Finland,FIN,Middle-income (proxy by mid mortality),12.405,Surgery + Radiation,5yr_survival,100,High income
+Finland,FIN,Middle-income (proxy by mid mortality),12.405,Surgery only,5yr_survival,350,High income
+Georgia,GEO,Middle-income (proxy by mid mortality),11.854,Full Multimodal (S+C+R),5yr_survival,50,Upper middle income
+Georgia,GEO,Middle-income (proxy by mid mortality),11.854,Palliative / No treatment,mortality,250,Upper middle income
+Georgia,GEO,Middle-income (proxy by mid mortality),11.854,Surgery + Chemotherapy,5yr_survival,250,Upper middle income
+Georgia,GEO,Middle-income (proxy by mid mortality),11.854,Surgery + Radiation,5yr_survival,100,Upper middle income
+Georgia,GEO,Middle-income (proxy by mid mortality),11.854,Surgery only,5yr_survival,350,Upper middle income
+Greece,GRC,Middle-income (proxy by mid mortality),13.977,Full Multimodal (S+C+R),5yr_survival,50,High income
+Greece,GRC,Middle-income (proxy by mid mortality),13.977,Palliative / No treatment,mortality,250,High income
+Greece,GRC,Middle-income (proxy by mid mortality),13.977,Surgery + Chemotherapy,5yr_survival,250,High income
+Greece,GRC,Middle-income (proxy by mid mortality),13.977,Surgery + Radiation,5yr_survival,100,High income
+Greece,GRC,Middle-income (proxy by mid mortality),13.977,Surgery only,5yr_survival,350,High income
+Israel,ISR,Middle-income (proxy by mid mortality),14.519,Full Multimodal (S+C+R),5yr_survival,50,High income
+Israel,ISR,Middle-income (proxy by mid mortality),14.519,Palliative / No treatment,mortality,250,High income
+Israel,ISR,Middle-income (proxy by mid mortality),14.519,Surgery + Chemotherapy,5yr_survival,250,High income
+Israel,ISR,Middle-income (proxy by mid mortality),14.519,Surgery + Radiation,5yr_survival,100,High income
+Israel,ISR,Middle-income (proxy by mid mortality),14.519,Surgery only,5yr_survival,350,High income
+Italy,ITA,Middle-income (proxy by mid mortality),14.898,Full Multimodal (S+C+R),5yr_survival,50,High income
+Italy,ITA,Middle-income (proxy by mid mortality),14.898,Palliative / No treatment,mortality,250,High income
+Italy,ITA,Middle-income (proxy by mid mortality),14.898,Surgery + Chemotherapy,5yr_survival,250,High income
+Italy,ITA,Middle-income (proxy by mid mortality),14.898,Surgery + Radiation,5yr_survival,100,High income
+Italy,ITA,Middle-income (proxy by mid mortality),14.898,Surgery only,5yr_survival,350,High income
+Kuwait,KWT,Middle-income (proxy by mid mortality),13.137,Full Multimodal (S+C+R),5yr_survival,50,High income
+Kuwait,KWT,Middle-income (proxy by mid mortality),13.137,Palliative / No treatment,mortality,250,High income
+Kuwait,KWT,Middle-income (proxy by mid mortality),13.137,Surgery + Chemotherapy,5yr_survival,250,High income
+Kuwait,KWT,Middle-income (proxy by mid mortality),13.137,Surgery + Radiation,5yr_survival,100,High income
+Kuwait,KWT,Middle-income (proxy by mid mortality),13.137,Surgery only,5yr_survival,350,High income
+Lithuania,LTU,Middle-income (proxy by mid mortality),13.901,Full Multimodal (S+C+R),5yr_survival,50,High income
+Lithuania,LTU,Middle-income (proxy by mid mortality),13.901,Palliative / No treatment,mortality,250,High income
+Lithuania,LTU,Middle-income (proxy by mid mortality),13.901,Surgery + Chemotherapy,5yr_survival,250,High income
+Lithuania,LTU,Middle-income (proxy by mid mortality),13.901,Surgery + Radiation,5yr_survival,100,High income
+Lithuania,LTU,Middle-income (proxy by mid mortality),13.901,Surgery only,5yr_survival,350,High income
+Luxembourg,LUX,Middle-income (proxy by mid mortality),11.912,Full Multimodal (S+C+R),5yr_survival,50,High income
+Luxembourg,LUX,Middle-income (proxy by mid mortality),11.912,Palliative / No treatment,mortality,250,High income
+Luxembourg,LUX,Middle-income (proxy by mid mortality),11.912,Surgery + Chemotherapy,5yr_survival,250,High income
+Luxembourg,LUX,Middle-income (proxy by mid mortality),11.912,Surgery + Radiation,5yr_survival,100,High income
+Luxembourg,LUX,Middle-income (proxy by mid mortality),11.912,Surgery only,5yr_survival,350,High income
+Malaysia,MYS,Middle-income (proxy by mid mortality),12.565,Full Multimodal (S+C+R),5yr_survival,50,Upper middle income
+Malaysia,MYS,Middle-income (proxy by mid mortality),12.565,Palliative / No treatment,mortality,250,Upper middle income
+Malaysia,MYS,Middle-income (proxy by mid mortality),12.565,Surgery + Chemotherapy,5yr_survival,250,Upper middle income
+Malaysia,MYS,Middle-income (proxy by mid mortality),12.565,Surgery + Radiation,5yr_survival,100,Upper middle income
+Malaysia,MYS,Middle-income (proxy by mid mortality),12.565,Surgery only,5yr_survival,350,Upper middle income
+Netherlands,NLD,Middle-income (proxy by mid mortality),15.369,Full Multimodal (S+C+R),5yr_survival,50,High income
+Netherlands,NLD,Middle-income (proxy by mid mortality),15.369,Palliative / No treatment,mortality,250,High income
+Netherlands,NLD,Middle-income (proxy by mid mortality),15.369,Surgery + Chemotherapy,5yr_survival,250,High income
+Netherlands,NLD,Middle-income (proxy by mid mortality),15.369,Surgery + Radiation,5yr_survival,100,High income
+Netherlands,NLD,Middle-income (proxy by mid mortality),15.369,Surgery only,5yr_survival,350,High income
+Norway,NOR,Middle-income (proxy by mid mortality),12.765,Full Multimodal (S+C+R),5yr_survival,50,High income
+Norway,NOR,Middle-income (proxy by mid mortality),12.765,Palliative / No treatment,mortality,250,High income
+Norway,NOR,Middle-income (proxy by mid mortality),12.765,Surgery + Chemotherapy,5yr_survival,250,High income
+Norway,NOR,Middle-income (proxy by mid mortality),12.765,Surgery + Radiation,5yr_survival,100,High income
+Norway,NOR,Middle-income (proxy by mid mortality),12.765,Surgery only,5yr_survival,350,High income
+Panama,PAN,Middle-income (proxy by mid mortality),12.078,Full Multimodal (S+C+R),5yr_survival,50,Upper middle income
+Panama,PAN,Middle-income (proxy by mid mortality),12.078,Palliative / No treatment,mortality,250,Upper middle income
+Panama,PAN,Middle-income (proxy by mid mortality),12.078,Surgery + Chemotherapy,5yr_survival,250,Upper middle income
+Panama,PAN,Middle-income (proxy by mid mortality),12.078,Surgery + Radiation,5yr_survival,100,Upper middle income
+Panama,PAN,Middle-income (proxy by mid mortality),12.078,Surgery only,5yr_survival,350,Upper middle income
+Paraguay,PRY,Middle-income (proxy by mid mortality),14.266,Full Multimodal (S+C+R),5yr_survival,50,Unclassified
+Paraguay,PRY,Middle-income (proxy by mid mortality),14.266,Palliative / No treatment,mortality,250,Unclassified
+Paraguay,PRY,Middle-income (proxy by mid mortality),14.266,Surgery + Chemotherapy,5yr_survival,250,Unclassified
+Paraguay,PRY,Middle-income (proxy by mid mortality),14.266,Surgery + Radiation,5yr_survival,100,Unclassified
+Paraguay,PRY,Middle-income (proxy by mid mortality),14.266,Surgery only,5yr_survival,350,Unclassified
+Portugal,PRT,Middle-income (proxy by mid mortality),14.473,Full Multimodal (S+C+R),5yr_survival,50,High income
+Portugal,PRT,Middle-income (proxy by mid mortality),14.473,Palliative / No treatment,mortality,250,High income
+Portugal,PRT,Middle-income (proxy by mid mortality),14.473,Surgery + Chemotherapy,5yr_survival,250,High income
+Portugal,PRT,Middle-income (proxy by mid mortality),14.473,Surgery + Radiation,5yr_survival,100,High income
+Portugal,PRT,Middle-income (proxy by mid mortality),14.473,Surgery only,5yr_survival,350,High income
+Reunion,REU,Middle-income (proxy by mid mortality),14.274,Full Multimodal (S+C+R),5yr_survival,50,Unclassified
+Reunion,REU,Middle-income (proxy by mid mortality),14.274,Palliative / No treatment,mortality,250,Unclassified
+Reunion,REU,Middle-income (proxy by mid mortality),14.274,Surgery + Chemotherapy,5yr_survival,250,Unclassified
+Reunion,REU,Middle-income (proxy by mid mortality),14.274,Surgery + Radiation,5yr_survival,100,Unclassified
+Reunion,REU,Middle-income (proxy by mid mortality),14.274,Surgery only,5yr_survival,350,Unclassified
+Romania,ROU,Middle-income (proxy by mid mortality),15.279,Full Multimodal (S+C+R),5yr_survival,50,Upper middle income
+Romania,ROU,Middle-income (proxy by mid mortality),15.279,Palliative / No treatment,mortality,250,Upper middle income
+Romania,ROU,Middle-income (proxy by mid mortality),15.279,Surgery + Chemotherapy,5yr_survival,250,Upper middle income
+Romania,ROU,Middle-income (proxy by mid mortality),15.279,Surgery + Radiation,5yr_survival,100,Upper middle income
+Romania,ROU,Middle-income (proxy by mid mortality),15.279,Surgery only,5yr_survival,350,Upper middle income
+Russia,RUS,Middle-income (proxy by mid mortality),15.107,Full Multimodal (S+C+R),5yr_survival,50,Upper middle income
+Russia,RUS,Middle-income (proxy by mid mortality),15.107,Palliative / No treatment,mortality,250,Upper middle income
+Russia,RUS,Middle-income (proxy by mid mortality),15.107,Surgery + Chemotherapy,5yr_survival,250,Upper middle income
+Russia,RUS,Middle-income (proxy by mid mortality),15.107,Surgery + Radiation,5yr_survival,100,Upper middle income
+Russia,RUS,Middle-income (proxy by mid mortality),15.107,Surgery only,5yr_survival,350,Upper middle income
+Saint Lucia,LCA,Middle-income (proxy by mid mortality),15.106,Full Multimodal (S+C+R),5yr_survival,50,Unclassified
+Saint Lucia,LCA,Middle-income (proxy by mid mortality),15.106,Palliative / No treatment,mortality,250,Unclassified
+Saint Lucia,LCA,Middle-income (proxy by mid mortality),15.106,Surgery + Chemotherapy,5yr_survival,250,Unclassified
+Saint Lucia,LCA,Middle-income (proxy by mid mortality),15.106,Surgery + Radiation,5yr_survival,100,Unclassified
+Saint Lucia,LCA,Middle-income (proxy by mid mortality),15.106,Surgery only,5yr_survival,350,Unclassified
+Saudi Arabia,SAU,Middle-income (proxy by mid mortality),12.067,Full Multimodal (S+C+R),5yr_survival,50,High income
+Saudi Arabia,SAU,Middle-income (proxy by mid mortality),12.067,Palliative / No treatment,mortality,250,High income
+Saudi Arabia,SAU,Middle-income (proxy by mid mortality),12.067,Surgery + Chemotherapy,5yr_survival,250,High income
+Saudi Arabia,SAU,Middle-income (proxy by mid mortality),12.067,Surgery + Radiation,5yr_survival,100,High income
+Saudi Arabia,SAU,Middle-income (proxy by mid mortality),12.067,Surgery only,5yr_survival,350,High income
+Singapore,SGP,Middle-income (proxy by mid mortality),12.337,Full Multimodal (S+C+R),5yr_survival,50,High income
+Singapore,SGP,Middle-income (proxy by mid mortality),12.337,Palliative / No treatment,mortality,250,High income
+Singapore,SGP,Middle-income (proxy by mid mortality),12.337,Surgery + Chemotherapy,5yr_survival,250,High income
+Singapore,SGP,Middle-income (proxy by mid mortality),12.337,Surgery + Radiation,5yr_survival,100,High income
+Singapore,SGP,Middle-income (proxy by mid mortality),12.337,Surgery only,5yr_survival,350,High income
+South Africa,ZAF,Middle-income (proxy by mid mortality),14.979,Full Multimodal (S+C+R),5yr_survival,50,Upper middle income
+South Africa,ZAF,Middle-income (proxy by mid mortality),14.979,Palliative / No treatment,mortality,250,Upper middle income
+South Africa,ZAF,Middle-income (proxy by mid mortality),14.979,Surgery + Chemotherapy,5yr_survival,250,Upper middle income
+South Africa,ZAF,Middle-income (proxy by mid mortality),14.979,Surgery + Radiation,5yr_survival,100,Upper middle income
+South Africa,ZAF,Middle-income (proxy by mid mortality),14.979,Surgery only,5yr_survival,350,Upper middle income
+Suriname,SUR,Middle-income (proxy by mid mortality),13.509,Full Multimodal (S+C+R),5yr_survival,50,Unclassified
+Suriname,SUR,Middle-income (proxy by mid mortality),13.509,Palliative / No treatment,mortality,250,Unclassified
+Suriname,SUR,Middle-income (proxy by mid mortality),13.509,Surgery + Chemotherapy,5yr_survival,250,Unclassified
+Suriname,SUR,Middle-income (proxy by mid mortality),13.509,Surgery + Radiation,5yr_survival,100,Unclassified
+Suriname,SUR,Middle-income (proxy by mid mortality),13.509,Surgery only,5yr_survival,350,Unclassified
+United Arab Emirates,ARE,Middle-income (proxy by mid mortality),12.023,Full Multimodal (S+C+R),5yr_survival,50,High income
+United Arab Emirates,ARE,Middle-income (proxy by mid mortality),12.023,Palliative / No treatment,mortality,250,High income
+United Arab Emirates,ARE,Middle-income (proxy by mid mortality),12.023,Surgery + Chemotherapy,5yr_survival,250,High income
+United Arab Emirates,ARE,Middle-income (proxy by mid mortality),12.023,Surgery + Radiation,5yr_survival,100,High income
+United Arab Emirates,ARE,Middle-income (proxy by mid mortality),12.023,Surgery only,5yr_survival,350,High income
+United Kingdom,GBR,Middle-income (proxy by mid mortality),15.149,Full Multimodal (S+C+R),5yr_survival,50,High income
+United Kingdom,GBR,Middle-income (proxy by mid mortality),15.149,Palliative / No treatment,mortality,250,High income
+United Kingdom,GBR,Middle-income (proxy by mid mortality),15.149,Surgery + Chemotherapy,5yr_survival,250,High income
+United Kingdom,GBR,Middle-income (proxy by mid mortality),15.149,Surgery + Radiation,5yr_survival,100,High income
+United Kingdom,GBR,Middle-income (proxy by mid mortality),15.149,Surgery only,5yr_survival,350,High income
+United States,USA,Middle-income (proxy by mid mortality),13.322,Full Multimodal (S+C+R),5yr_survival,50,High income
+United States,USA,Middle-income (proxy by mid mortality),13.322,Palliative / No treatment,mortality,250,High income
+United States,USA,Middle-income (proxy by mid mortality),13.322,Surgery + Chemotherapy,5yr_survival,250,High income
+United States,USA,Middle-income (proxy by mid mortality),13.322,Surgery + Radiation,5yr_survival,100,High income
+United States,USA,Middle-income (proxy by mid mortality),13.322,Surgery only,5yr_survival,350,High income

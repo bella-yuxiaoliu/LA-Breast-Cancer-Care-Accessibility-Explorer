@@ -1,0 +1,842 @@
+id,name,type,subtype,address,city,zip,county,lon,lat,quality_score,hc_bcss_component,bcss_score,has_mammography,is_health_center,is_hospital,source
+60000028,LAC/RANCHO LOS AMIGOS NATIONAL REHABILITATION  CTR,hospital,GACH,7601 IMPERIAL HWY,DOWNEY,90242,LOS ANGELES,-118.1579985,33.9291,60.0,,54.0,False,False,True,CDPH+CMS
+60000035,"MARTIN LUTHER KING, JR. COMMUNITY HOSPITAL",hospital,GACH,1680 EAST 120TH STREET,LOS ANGELES,90059,LOS ANGELES,-118.244151,33.924186,60.0,,54.0,False,False,True,CDPH+CMS
+60000038,LAC/OLIVE VIEW-UCLA MEDICAL CENTER,hospital,GACH,14445 OLIVE VIEW DR,SYLMAR,91342,LOS ANGELES,-118.4517,34.326981,40.0,,46.0,False,False,True,CDPH+CMS
+60000040,LOS ANGELES GENERAL MEDICAL CENTER,hospital,GACH,"2051 MARENGO ST, ROOM C2K100",LOS ANGELES,90033,LOS ANGELES,-118.2064778,34.05627769,40.0,,36.0,False,False,True,CDPH+CMS
+60000917,LOS ANGELES GENERAL MEDICAL CENTER,hospital,PPSPSCH,2051 MARENGO ST,LOS ANGELES,90033,LOS ANGELES,-118.2065222,34.05630603,40.0,,36.0,False,False,True,CDPH+CMS
+630011475,JOYCE EISENBERG KEEFER MEDICAL CENTER,hospital,APH,7150 TAMPA AVE,RESEDA,91335,LOS ANGELES,-118.5531345,34.200441,,,45.0,False,False,True,CDPH+CMS
+630011499,JOYCE EISENBERG KEEFER MEDICAL CENTER,hospital,SNF,7150 TAMPA AVE,RESEDA,91335,LOS ANGELES,-118.5531345,34.200441,,,45.0,False,False,True,CDPH+CMS
+630015539,OCEAN VIEW PSYCHIATRIC HEALTH FACILITY,hospital,PHF,"2600 REDONDO AVENUE, SUITE #500",LONG BEACH,90806,LOS ANGELES,-118.1519595,33.806097,,,45.0,False,False,True,CDPH+CMS
+630016462,COLLEGE MEDICAL CENTER,hospital,APH,2776 PACIFIC AVE.,LONG BEACH,90806,LOS ANGELES,-118.193049,33.80733,40.0,,36.0,False,False,True,CDPH+CMS
+930000004,CEDARS-SINAI MEDICAL CENTER,hospital,GACH,8700 BEVERLY BOULEVARD,LOS ANGELES,90048,LOS ANGELES,-118.3800015,34.076538,100.0,,100.0,False,False,True,CDPH+CMS
+930000005,ALHAMBRA HOSPITAL MEDICAL CENTER,hospital,GACH,100 S RAYMOND AVE,ALHAMBRA,91801,LOS ANGELES,-118.144098,34.090488,60.0,,54.0,False,False,True,CDPH+CMS
+930000008,ANTELOPE VALLEY HOSPITAL,hospital,GACH,1600 W AVENUE J,LANCASTER,93534,LOS ANGELES,-118.1585617,34.68935389,20.0,,18.0,False,False,True,CDPH+CMS
+930000012,ADVENTIST HEALTH WHITE MEMORIAL MONTEBELLO,hospital,GACH,309 W BEVERLY BLVD,MONTEBELLO,90640,LOS ANGELES,-118.100637,34.015014,40.0,,36.0,False,False,True,CDPH+CMS
+930000013,CATALINA ISLAND MEDICAL CENTER,hospital,GACH,100 FALLS CANYON RD.,AVALON,90704,LOS ANGELES,-118.3307535,33.339267,,,45.0,False,False,True,CDPH+CMS
+930000020,CASA COLINA HOSPITAL,hospital,GACH,255 E BONITA AVE,POMONA,91767,LOS ANGELES,-117.7456368,34.09630029,60.0,,54.0,False,False,True,CDPH+CMS
+930000021,BHC ALHAMBRA HOSPITAL,hospital,APH,4619 ROSEMEAD BLVD,ROSEMEAD,91770,LOS ANGELES,-118.073889,34.08876,,,45.0,False,False,True,CDPH+CMS
+930000022,CENTINELA HOSPITAL MEDICAL CENTER,hospital,GACH,555 E HARDY ST,INGLEWOOD,90301,LOS ANGELES,-118.3482371,33.949135,40.0,,36.0,False,False,True,CDPH+CMS
+930000027,MISSION COMMUNITY HOSPITAL,hospital,GACH,14850 ROSCOE BLVD,PANORAMA CITY,91402,LOS ANGELES,-118.456542,34.220412,20.0,,18.0,False,False,True,CDPH+CMS
+930000028,UCLA WEST VALLEY MEDICAL CENTER,hospital,GACH,7300 MEDICAL CENTER DR,WEST HILLS,91307,LOS ANGELES,-118.628667,34.202925,40.0,,46.0,False,False,True,CDPH+CMS
+930000038,COAST PLAZA HOSPITAL,hospital,GACH,13100 STUDEBAKER RD,NORWALK,90650,LOS ANGELES,-118.098468,33.912585,20.0,,18.0,False,False,True,CDPH+CMS
+930000040,COMMUNITY HOSPITAL OF HUNTINGTON PARK,hospital,GACH,2623 E SLAUSON AVE,HUNTINGTON PARK,90255,LOS ANGELES,-118.2242565,33.989526,,,45.0,False,False,True,CDPH+CMS
+930000041,SAN GABRIEL VALLEY MEDICAL CENTER,hospital,GACH,438 W LAS TUNAS DR,SAN GABRIEL,91776,LOS ANGELES,-118.1058795,34.100802,80.0,,72.0,False,False,True,CDPH+CMS
+930000047,UCI HEALTH-LAKEWOOD,hospital,GACH,3700 SOUTH ST,LAKEWOOD,90712,LOS ANGELES,-118.148427,33.859701,40.0,,36.0,False,False,True,CDPH+CMS
+930000050,KAISER FOUNDATION HOSPITAL - PANORAMA CITY,hospital,GACH,13652 CANTARA ST,PANORAMA CITY,91402,LOS ANGELES,-118.430838,34.219737,80.0,,82.0,False,False,True,CDPH+CMS
+930000052,PIH HEALTH DOWNEY HOSPITAL,hospital,GACH,11500 BROOKSHIRE AVE,DOWNEY,90241,LOS ANGELES,-118.1309805,33.934302,60.0,,54.0,False,False,True,CDPH+CMS
+930000053,EAST LOS ANGELES DOCTORS HOSPITAL,hospital,GACH,4060 E WHITTIER BLVD,LOS ANGELES,90023,LOS ANGELES,-118.18404,34.023717,,,45.0,False,False,True,CDPH+CMS
+930000054,ENCINO HOSPITAL MEDICAL CENTER,hospital,GACH,16237 VENTURA BLVD,ENCINO,91436,LOS ANGELES,-118.4870655,34.157448,40.0,,36.0,False,False,True,CDPH+CMS
+930000058,GARFIELD MEDICAL CENTER,hospital,GACH,525 N GARFIELD AVE,MONTEREY PARK,91754,LOS ANGELES,-118.1238795,34.067934,20.0,,18.0,False,False,True,CDPH+CMS
+930000062,GREATER EL MONTE COMMUNITY HOSPITAL,hospital,GACH,1701 SANTA ANITA AVE,SOUTH EL MONTE,91733,LOS ANGELES,-118.0434375,34.047765,40.0,,36.0,False,False,True,CDPH+CMS
+930000063,HENRY MAYO NEWHALL  HOSPITAL,hospital,GACH,23845 MCBEAN PKWY,VALENCIA,91355,LOS ANGELES,-118.553589,34.39773,40.0,,36.0,False,False,True,CDPH+CMS
+930000064,SOUTHERN CALIFORNIA HOSPITAL AT HOLLYWOOD,hospital,GACH,6245 DE LONGPRE AVE,LOS ANGELES,90028,LOS ANGELES,-118.325079,34.096311,80.0,,72.0,False,False,True,CDPH+CMS
+930000065,HOLLYWOOD PRESBYTERIAN MEDICAL CENTER,hospital,GACH,1300 N VERMONT AVE,LOS ANGELES,90027,LOS ANGELES,-118.290582,34.096221,60.0,,54.0,False,False,True,CDPH+CMS
+930000068,PIH HEALTH GOOD SAMARITAN HOSPITAL,hospital,GACH,1225 WILSHIRE BLVD,LOS ANGELES,90017,LOS ANGELES,-118.265336,34.05328501,40.0,,36.0,False,False,True,CDPH+CMS
+930000070,EMANATE HEALTH INTER-COMMUNITY HOSPITAL,hospital,GACH,210 W SAN BERNARDINO RD,COVINA,91723,LOS ANGELES,-117.893412,34.08804,20.0,,18.0,False,False,True,CDPH+CMS
+930000071,KAISER FOUNDATION HOSPITAL - SOUTH BAY,hospital,GACH,25825 S. VERMONT AVE,HARBOR CITY,90710,LOS ANGELES,-118.295478,33.788979,80.0,,82.0,False,False,True,CDPH+CMS
+930000072,KAISER FOUNDATION HOSPITAL - LOS ANGELES,hospital,GACH,4867 W SUNSET BLVD,LOS ANGELES,90027,LOS ANGELES,-118.2956445,34.098318,80.0,,82.0,False,False,True,CDPH+CMS
+930000085,LOS ANGELES COMMUNITY HOSPITAL,hospital,GACH,4081 E OLYMPIC BLVD,LOS ANGELES,90023,LOS ANGELES,-118.1863665,34.0191,40.0,,36.0,False,False,True,CDPH+CMS
+930000092,MEMORIAL HOSPITAL OF GARDENA,hospital,GACH,1145 W REDONDO BEACH BLVD,GARDENA,90247,LOS ANGELES,-118.2950595,33.893073,20.0,,18.0,False,False,True,CDPH+CMS
+930000095,MEMORIALCARE LONG BEACH MEDICAL CENTER,hospital,GACH,2801 ATLANTIC AVE,LONG BEACH,90806,LOS ANGELES,-118.186632,33.808293,40.0,,36.0,False,False,True,CDPH+CMS
+930000096,USC ARCADIA HOSPITAL,hospital,GACH,300 W HUNTINGTON DR,ARCADIA,91007,LOS ANGELES,-118.0421505,34.134021,60.0,,64.0,False,False,True,CDPH+CMS
+930000100,SAINT JOHN'S HEALTH CENTER,hospital,GACH,2121 SANTA MONICA BLVD,SANTA MONICA,90404,LOS ANGELES,-118.4786993,34.0298191,80.0,,72.0,False,False,True,CDPH+CMS
+930000103,ST MARY MEDICAL CENTER,hospital,GACH,1050 LINDEN AVE,LONG BEACH,90813,LOS ANGELES,-118.1858535,33.77997,80.0,,72.0,False,False,True,CDPH+CMS
+930000108,MONTEREY PARK HOSPITAL,hospital,GACH,900 S ATLANTIC BLVD,MONTEREY PARK,91754,LOS ANGELES,-118.138518,34.049565,20.0,,18.0,False,False,True,CDPH+CMS
+930000111,NORTHRIDGE HOSPITAL MEDICAL CENTER,hospital,GACH,18300 ROSCOE BLVD,NORTHRIDGE,91325,LOS ANGELES,-118.5329295,34.219998,80.0,,72.0,False,False,True,CDPH+CMS
+930000114,COLLEGE MEDICAL CENTER,hospital,GACH,2776 PACIFIC AVE,LONG BEACH,90806,LOS ANGELES,-118.193049,33.80733,40.0,,36.0,False,False,True,CDPH+CMS
+930000122,AURORA CHARTER OAK,hospital,APH,1161 E COVINA BLVD,COVINA,91724,LOS ANGELES,-117.867114,34.100442,,,45.0,False,False,True,CDPH+CMS
+930000123,POMONA VALLEY HOSPITAL MEDICAL CENTER,hospital,GACH,1798 N. GAREY AVE,POMONA,91767,LOS ANGELES,-117.750627,34.077096,60.0,,54.0,False,False,True,CDPH+CMS
+930000125,SAN DIMAS COMMUNITY HOSPITAL,hospital,GACH,1350 W COVINA BLVD,SAN DIMAS,91773,LOS ANGELES,-117.834353,34.09905648,20.0,,18.0,False,False,True,CDPH+CMS
+930000129,VALLEY PRESBYTERIAN HOSPITAL,hospital,GACH,15107 VANOWEN ST,VAN NUYS,91405,LOS ANGELES,-118.462752,34.194384,40.0,,36.0,False,False,True,CDPH+CMS
+930000133,PACIFICA HOSPITAL OF THE VALLEY,hospital,GACH,9449 SAN FERNANDO RD,SUN VALLEY,91352,LOS ANGELES,-118.396485,34.240077,20.0,,18.0,False,False,True,CDPH+CMS
+930000137,AURORA LAS ENCINAS,hospital,APH,2900 E DEL MAR BLVD,PASADENA,91107,LOS ANGELES,-118.091511,34.140915,,,45.0,False,False,True,CDPH+CMS
+930000140,SHERMAN OAKS HOSPITAL,hospital,GACH,4929 VAN NUYS BLVD,SHERMAN OAKS,91403,LOS ANGELES,-118.4488965,34.160256,40.0,,36.0,False,False,True,CDPH+CMS
+930000151,WHITTIER HOSPITAL MEDICAL CENTER,hospital,GACH,9080 COLIMA RD,WHITTIER,90605,LOS ANGELES,-118.004499,33.950448,40.0,,36.0,False,False,True,CDPH+CMS
+930000153,RESNICK NEUROPSYCHIATRIC HOSPITAL AT UCLA,hospital,APH,"150 MEDICAL PLAZA, SUITE 4230C",LOS ANGELES,90095,LOS ANGELES,-118.4458511,34.06536361,,,55.0,False,False,True,CDPH+CMS
+930000159,TARZANA TREATMENT CENTER,hospital,APH,18646 OXNARD ST,TARZANA,91356,LOS ANGELES,-118.539765,34.179471,,,45.0,False,False,True,CDPH+CMS
+930000162,RONALD REAGAN UCLA MEDICAL CENTER,hospital,GACH,757 WESTWOOD PLZ,LOS ANGELES,90095,LOS ANGELES,-118.44594,34.066197,80.0,,82.0,False,False,True,CDPH+CMS
+930000187,USC VERDUGO HILLS HOSPITAL,hospital,GACH,1812 VERDUGO BLVD,GLENDALE,91208,LOS ANGELES,-118.2168,34.205526,60.0,,64.0,False,False,True,CDPH+CMS
+930000191,ADVENTIST HEALTH WHITE MEMORIAL,hospital,GACH,1720 E CESAR E CHAVEZ AVE,LOS ANGELES,90033,LOS ANGELES,-118.216962,34.050735,60.0,,54.0,False,False,True,CDPH+CMS
+930000196,COLLEGE HOSPITAL,hospital,APH,10802 COLLEGE PL,CERRITOS,90703,LOS ANGELES,-118.1029275,33.884298,,,45.0,False,False,True,CDPH+CMS
+930000290,KAISER FOUNDATION HOSPITAL - WOODLAND HILLS,hospital,GACH,5601 DE SOTO AVE,WOODLAND HILLS,91367,LOS ANGELES,-118.5886125,34.171263,60.0,,64.0,False,False,True,CDPH+CMS
+930000302,GLENDALE ADVENTIST MEDICAL CENTER,hospital,GACH,1509 WILSON TERRACE,GLENDALE,91206,LOS ANGELES,-118.2299789,34.15233862,80.0,,72.0,False,False,True,CDPH+CMS
+930000865,ENCINO HOSPITAL MEDICAL CENTER,hospital,SNF,16237 VENTURA BLVD,ENCINO,91436,LOS ANGELES,-118.4870655,34.157448,40.0,,36.0,False,False,True,CDPH+CMS
+930000867,ENCINO HOSPITAL MEDICAL CENTER,hospital,APH,16237 VENTURA BLVD,ENCINO,91436,LOS ANGELES,-118.4870655,34.157448,40.0,,36.0,False,False,True,CDPH+CMS
+930000912,KECK HOSPITAL OF USC,hospital,GACH,1500 SAN PABLO ST,LOS ANGELES,90033,LOS ANGELES,-118.202661,34.061976,80.0,,82.0,False,False,True,CDPH+CMS
+930001396,GLENDORA  HOSPITAL,hospital,APH,150 W ROUTE 66,GLENDORA,91740,LOS ANGELES,-117.8661314,34.12862393,,,45.0,False,False,True,CDPH+CMS
+930001543,KAISER FOUNDATION HOSPITAL - BALDWIN PARK,hospital,GACH,1011 BALDWIN PARK BLVD,BALDWIN PARK,91706,LOS ANGELES,-117.985212,34.065468,40.0,,46.0,False,False,True,CDPH+CMS
+930001552,SHERMAN OAKS HOSPITAL,hospital,SNF,4929 VAN NUYS BLVD,SHERMAN OAKS,91403,LOS ANGELES,-118.4488965,34.160256,40.0,,36.0,False,False,True,CDPH+CMS
+1,COMPLETE CARE COMMUNITY HEALTH CENTER,health_center,FQHC,2928 E Cesar E Chavez Ave,Los Angeles,90033-3110,,-118.20070129,34.04366674,100.0,60.0,60.0,False,True,False,HRSA
+5,LACHC Mobile Medical Van #1,health_center,FQHC,325 East 7Th Street,Los Angeles,90014-2209,,-118.24860831,34.04207845,42.0,25.2,25.2,False,True,False,HRSA
+1,Central City Community Health Center. Inc. - Baldwin Park 1,health_center,FQHC,4126 N Maine Ave,Baldwin Park,91706,,-117.96034023,34.08771802,100.0,60.0,60.0,False,True,False,HRSA
+1,Wesley Health Centers - Zonal Ave,health_center,FQHC,1774 Zonal Ave BLDG E,Los Angeles,90033-1064,,-118.20964612,34.06142765,100.0,60.0,60.0,False,True,False,HRSA
+1,Venice Family Clinic - Irma Colen Administration Suite,health_center,FQHC,12099 W Washington Blvd STE 304,Los Angeles,90066-2621,,-118.42392386,33.99748475,0.0,0.0,0.0,False,True,False,HRSA
+1,Precision Health Center-Huntington Park,health_center,FQHC,2568 Clarendon Ave,Huntington Park,90255-4073,,-118.22585071,33.98349709,100.0,60.0,60.0,False,True,False,HRSA
+1,LACHC at Pico Aliso Mental Health Suite,health_center,FQHC,1619 E 4th St,Los Angeles,90033-4201,,-118.22201848,34.04297519,100.0,60.0,60.0,False,True,False,HRSA
+1,"Central City Community Health Center, Inc. - El Monte",health_center,FQHC,"10050 Garvey Ave, Ste 111",El Monte,91733-2089,,-118.04948354,34.06269734,100.0,60.0,60.0,False,True,False,HRSA
+1,Northeast Community Clinic,health_center,FQHC,"1414 S Grand Ave, Ste 300",Los Angeles,90015-3072,,-118.26569993,34.03663977,100.0,60.0,60.0,False,True,False,HRSA
+1,SJCH - Roosevelt High School-Based Health Center,health_center,FQHC,444 S Mathews St,Los Angeles,90033-4326,,-118.21140281,34.03884691,90.0,54.0,54.0,False,True,False,HRSA
+5,Mission City Community Network - SFV- Mobile,health_center,FQHC,8527 Sepulveda Blvd,North Hills,91343-5824,,-118.46776826,34.22543799,28.0,16.8,16.8,False,True,False,HRSA
+1,Valencia Behavioral Health Center,health_center,FQHC,"25115 Avenue Stanford, #A",Valencia,91355-1290,,-118.57539684,34.4365063,100.0,60.0,60.0,False,True,False,HRSA
+5,"AltaMed Medical Group: Medical and Dental, Mobile Unit",health_center,FQHC,2219 E 1st St,Los Angeles,90033,,-118.21154538,34.04446193,50.4,30.2,30.2,False,True,False,HRSA
+5,SJCH Mobile #04,health_center,FQHC,808 West 58Th Street,Los Angeles,90037-3632,,-118.28724754,33.98968108,70.0,42.0,42.0,False,True,False,HRSA
+1,Venice Family Clinic - Colen Annex,health_center,FQHC,4700 Inglewood Blvd,Culver City,90230-5824,,-118.41503058,33.99311305,0.0,0.0,0.0,False,True,False,HRSA
+1,Eisner Health at Lynwood,health_center,FQHC,"3680 E Imperial Hwy, Ste 200",Lynwood,90262-2663,,-118.20113967,33.93211945,100.0,60.0,60.0,False,True,False,HRSA
+1,Santo Nino Health Center,health_center,FQHC,"14427 Chase St, Ste 100",Panorama City,91402-3020,,-118.44788781,34.22480553,100.0,60.0,60.0,False,True,False,HRSA
+1,AltaMed Medical Group - Huntington Park Seville,health_center,FQHC,"7705 Seville Ave, Ste B",Huntington Park,90255-6570,,-118.22243909,33.96866999,95.0,57.0,57.0,False,True,False,HRSA
+1,Eisner Health Dermatology at Sherman Oaks,health_center,FQHC,15477 Ventura Blvd STE 100,Sherman Oaks,91403-3046,,-118.47122864,34.15468022,40.0,24.0,24.0,False,True,False,HRSA
+1,"Benevolence Industries, Inc. - Long Beach",health_center,FQHC,934 Atlantic Ave,Long Beach,90813-4515,,-118.18501397,33.77839869,100.0,60.0,60.0,False,True,False,HRSA
+1,NECC - Harbor City Health Center,health_center,FQHC,"1403 Lomita Blvd, Suite 100",Harbor City,90710-2084,,-118.30184614,33.79783247,100.0,60.0,60.0,False,True,False,HRSA
+5,SJCH - Mobile 5,health_center,FQHC,808 West 58Th Street,Los Angeles,90037-3632,,-118.28724754,33.98968108,70.0,42.0,42.0,False,True,False,HRSA
+1,CSC Community Health Center - San Gabriel Valley - STE 126,health_center,FQHC,320 S Garfield Ave STE 126,Alhambra,91801-3887,,-118.12445715,34.09177588,100.0,60.0,60.0,False,True,False,HRSA
+1,Garfield Health Center Rowland Heights,health_center,FQHC,"19138 E Walnut Dr N, Ste 202",Rowland Heights,91748-1432,,-117.88504192,33.99572259,100.0,60.0,60.0,False,True,False,HRSA
+1,"AltaMed Medical Group - West Covina, Amar",health_center,FQHC,1536 E Amar Rd,West Covina,91792-1618,,-117.91236458,34.03013285,100.0,60.0,60.0,False,True,False,HRSA
+1,Serenity Anaheim Clinic,health_center,FQHC,1930 E Anaheim St,Long Beach,90813-3908,,-118.16811581,33.78256991,100.0,60.0,60.0,False,True,False,HRSA
+1,Tarzana Treatment Centers-Northridge,health_center,FQHC,8330 Reseda Blvd,Northridge,91324-4619,,-118.53605772,34.22163394,100.0,60.0,60.0,False,True,False,HRSA
+1,BARTZ-ALTADONNA CHC  ANNEX,health_center,FQHC,456 East Avenue K4,Lancaster,93535-4642,,-118.1217679,34.67134291,0.0,0.0,0.0,False,True,False,HRSA
+1,Comprehensive Community Health Center - Arleta,health_center,FQHC,9043 Woodman Ave STE C,Arleta,91331-6493,,-118.43962124,34.23421078,100.0,60.0,60.0,False,True,False,HRSA
+1,Garfield Health Center Atlantic Dental Clinic,health_center,FQHC,701 S Atlantic Blvd STE 202,Monterey Park,91754-3866,,-118.13634839,34.05382447,100.0,60.0,60.0,False,True,False,HRSA
+1,Via Care Cesar Chavez West Resource Center,health_center,FQHC,4755 E Cesar E Chavez Ave STE D,Los Angeles,90022-1200,,-118.16285331,34.04062867,100.0,60.0,60.0,False,True,False,HRSA
+1,"ChapCare by AltaMed Medical Group  -  Monrovia, Lime",health_center,FQHC,"513 E Lime Ave, #101",Monrovia,91016-2982,,-117.99310066,34.14821132,95.0,57.0,57.0,False,True,False,HRSA
+1,"Central City Community Health Center, Inc. - Baldwin Park 2",health_center,FQHC,4160 Maine Ave STE 1,Baldwin Park,91706-3304,,-117.96035801,34.08797188,100.0,60.0,60.0,False,True,False,HRSA
+5,The ROADS Foundation - ROADS Mobile 1,health_center,FQHC,4800 E Los Coyotes Diagonal,Long Beach,90815-2897,,-118.13778597,33.79307067,42.0,25.2,25.2,False,True,False,HRSA
+1,Wesley Health Centers - Whittier,health_center,FQHC,10750 Laurel Ave,Whittier,90605-3282,,-118.04883085,33.93550775,100.0,60.0,60.0,False,True,False,HRSA
+1,3CCC - Olympic,health_center,FQHC,"3030 W Olympic Blvd, Ste 206",Los Angeles,90006-6506,,-118.3015754,34.05259074,100.0,60.0,60.0,False,True,False,HRSA
+1,Complete Care Community Health Center-Administrative Site,health_center,FQHC,3000 S Robertson Blvd STE 280,Los Angeles,90034-3144,,-118.39004513,34.03262563,0.0,0.0,0.0,False,True,False,HRSA
+1,CHLA Division of Adolescent and Young Adult Medicine,health_center,FQHC,5000 W Sunset Blvd STE 440,Los Angeles,90027-5861,,-118.29864023,34.09810959,40.0,24.0,24.0,False,True,False,HRSA
+1,AltaMed Pharmacy - Huntington Park,health_center,FQHC,1900 E Slauson Ave,Huntington Park,90255-2725,,-118.23702922,33.98910415,100.0,60.0,60.0,False,True,False,HRSA
+1,T.H.E. Clinic Inc. at Lennox School District,health_center,FQHC,10223 Firmona Ave,Inglewood,90304-1421,,-118.35700836,33.9430225,90.0,54.0,54.0,False,True,False,HRSA
+1,APLA Health & Wellness Center - Baldwin Hills,health_center,FQHC,3743 S La Brea Ave,Los Angeles,90016-5309,,-118.3556049,34.01873883,100.0,60.0,60.0,False,True,False,HRSA
+1,Centro Medico Community Clinic Los Angeles Ste 101,health_center,FQHC,"231 W Vernon Ave, Ste 101",Los Angeles,90037-2778,,-118.27741733,34.00382172,100.0,60.0,60.0,False,True,False,HRSA
+1,Mission City Community Network- La Puente,health_center,FQHC,1025 Willow Ave,La Puente,91746-1617,,-117.97074822,34.05408838,60.0,36.0,36.0,False,True,False,HRSA
+1,Student Health & Wellness Center,health_center,FQHC,855 N Vermont Ave,Los Angeles,90029-3516,,-118.29460442,34.086698,100.0,60.0,60.0,False,True,False,HRSA
+1,"T.H.E. Clinic, Inc.,  at La Brea",health_center,FQHC,3721 S La Brea Ave,Los Angeles,90016-5309,,-118.35562636,34.01992047,100.0,60.0,60.0,False,True,False,HRSA
+1,"Central City Community Health Center, Inc - Ramona",health_center,FQHC,14362 Ramona Boulevard,Baldwin Park,91706-3241,,-117.96063654,34.08638335,100.0,60.0,60.0,False,True,False,HRSA
+1,Wesley Palmdale East,health_center,FQHC,37926 47Th Street East,Palmdale,93552-3272,,-118.04492287,34.5714665,75.0,45.0,45.0,False,True,False,HRSA
+1,6th Street Health Center,health_center,FQHC,593 W 6th St,San Pedro,90731-2521,,-118.28994576,33.73873616,100.0,60.0,60.0,False,True,False,HRSA
+1,Complete Care Community Health Center - Downey,health_center,FQHC,8530 Florence Ave,Downey,90240-4015,,-118.12048975,33.94913957,100.0,60.0,60.0,False,True,False,HRSA
+5,WEDOCCAV Mobile Van,health_center,FQHC,43322 Gingham Avenue,Lancaster,93535-4576,,-118.1222642,34.67012842,28.0,16.8,16.8,False,True,False,HRSA
+5,Universal Community Health Center - Mobile Unit 1,health_center,FQHC,2801 South San Pedro Street,Los Angeles,90011-2023,,-118.26252319,34.01974663,70.0,42.0,42.0,False,True,False,HRSA
+1,The Children's Clinic Family Health Center Roosevelt,health_center,FQHC,1574 Linden Ave,Long Beach,90813-2032,,-118.18665834,33.78648664,95.6,57.4,57.4,False,True,False,HRSA
+1,Center for Family Health & Education,health_center,FQHC,6609 Van Nuys Blvd,Van Nuys,91405-4618,,-118.4487472,34.19104,100.0,60.0,60.0,False,True,False,HRSA
+1,Santo Nino Maternal Fetal Clinic,health_center,FQHC,"15243 Vanowen St, Ste 502",Van Nuys,91405-3613,,-118.46541386,34.19394118,100.0,60.0,60.0,False,True,False,HRSA
+1,Wilmington Community Clinic,health_center,FQHC,"1891 N Gaffey St, Ste 242",San Pedro,90731-1271,,-118.29320356,33.76254831,0.0,0.0,0.0,False,True,False,HRSA
+1,BHS - El Puerto Health Center,health_center,FQHC,1334 N Avalon Blvd,Wilmington,90744-2639,,-118.26318394,33.78989267,75.0,45.0,45.0,False,True,False,HRSA
+5,SJCH Mobile Vision,health_center,FQHC,808 West 58Th Street,Los Angeles,90037-3632,,-118.28724754,33.98968108,70.0,42.0,42.0,False,True,False,HRSA
+1,SJCH at Hyde Park Elementary School,health_center,FQHC,6505 8th Ave,Los Angeles,90043-4313,,-118.3265057,33.98040323,90.0,54.0,54.0,False,True,False,HRSA
+1,Central Medical Clinic,health_center,FQHC,3533 W Pico Blvd,Los Angeles,90019-4534,,-118.31972465,34.04721572,100.0,60.0,60.0,False,True,False,HRSA
+1,Via Care West LA College,health_center,FQHC,9000 Overland Avenue,Culver City,90230-3500,,-118.38625852,34.00287926,100.0,60.0,60.0,False,True,False,HRSA
+1,Angeles Community Health Center - 7th Street,health_center,FQHC,1919 W 7th St,Los Angeles,90057-4103,,-118.27514232,34.05572419,100.0,60.0,60.0,False,True,False,HRSA
+1,"Central City Community Health Center, Inc. - La Puente",health_center,FQHC,13742 Amar Rd,La Puente,91746-1683,,-117.97715567,34.05387485,80.0,48.0,48.0,False,True,False,HRSA
+1,Los Angeles Christian Health Centers at Los Angeles Mission,health_center,FQHC,303 E 5th St,Los Angeles,90013-1505,,-118.24528547,34.04472369,40.0,24.0,24.0,False,True,False,HRSA
+1,Via Care Valley Community College,health_center,FQHC,5800 Fulton Ave,Valley Glen,91401-4062,,-118.42016399,34.17548,100.0,60.0,60.0,False,True,False,HRSA
+1,AltaMed General Pediatrics @ Children's Hospital,health_center,FQHC,4650 W Sunset Blvd,Los Angeles,90027-6062,,-118.29064833,34.09811923,100.0,60.0,60.0,False,True,False,HRSA
+1,WMCHC - Family Practice - Suite 4300,health_center,FQHC,1828 E Cesar E Chavez Ave,Los Angeles,90033-2400,,-118.21555042,34.0502402,100.0,60.0,60.0,False,True,False,HRSA
+5,Southern California Medical Center Mobile Clinic 2,health_center,FQHC,14550 Haynes St,Van Nuys,91411-1613,,-118.4506478,34.1896582,70.0,42.0,42.0,False,True,False,HRSA
+1,Children's Hospital Los Angeles - Ruth's Place,health_center,FQHC,4775 S Broadway,Los Angeles,90037-3200,,-118.27838351,33.99940165,40.0,24.0,24.0,False,True,False,HRSA
+1,AltaMed Pharmacy - Boyle Heights,health_center,FQHC,3945 Whittier Blvd,Los Angeles,90023-2440,,-118.18774656,34.02394517,100.0,60.0,60.0,False,True,False,HRSA
+1,"Tzu Chi Health Center, Wilmington",health_center,FQHC,1355 Broad Ave,Wilmington,90744-2648,,-118.26161434,33.79033109,80.0,48.0,48.0,False,True,False,HRSA
+1,NEVHC- Newhall Health Center,health_center,FQHC,23413 Lyons Ave,Valencia,91355-3028,,-118.54292769,34.37972737,100.0,60.0,60.0,False,True,False,HRSA
+1,Community Medicine Inc. Bellflower,health_center,FQHC,8800 Alondra Blvd STE C,Bellflower,90706-4355,,-118.14467841,33.88917703,100.0,60.0,60.0,False,True,False,HRSA
+1,LAC-VALENCIA HEALTH CENTER,health_center,FQHC,23763 Valencia Blvd,Valencia,91355-2105,,-118.5509874,34.41426018,100.0,60.0,60.0,False,True,False,HRSA
+1,Venice Family Clinic Annenberg Access Center - The People's Concern,health_center,FQHC,503 Olympic Blvd,Santa Monica,90401-3311,,-118.48789601,34.01406624,60.0,36.0,36.0,False,True,False,HRSA
+1,CLINICA MONSENOR OSCAR A. ROMERO,health_center,FQHC,123 S Alvarado St,Los Angeles,90057-2201,,-118.27083494,34.06588963,100.0,60.0,60.0,False,True,False,HRSA
+1,NORTH HILLS WELLNESS CENTER,health_center,FQHC,9119 Haskell Ave,North Hills,91343-3121,,-118.47634345,34.23634787,100.0,60.0,60.0,False,True,False,HRSA
+1,AltaMed PACE - South Los Angeles,health_center,FQHC,1776 E Century Blvd,Los Angeles,90002-3050,,-118.24130332,33.94558359,100.0,60.0,60.0,False,True,False,HRSA
+1,Huntington Park Family Health Center,health_center,FQHC,2680 Saturn Avenue,Huntington Park,90255-4377,,-118.22289481,33.97688246,100.0,60.0,60.0,False,True,False,HRSA
+1,Garfield Health Center El Monte Administrative Site,health_center,FQHC,10454 Valley Blvd,El Monte,91731-2444,,-118.04533098,34.07644442,0.0,0.0,0.0,False,True,False,HRSA
+1,AMH Comprehensive Medical Centers - Maywood,health_center,FQHC,6017 Atlantic Blvd,Maywood,90270-3118,,-118.18608242,33.98470151,100.0,60.0,60.0,False,True,False,HRSA
+1,"SFV Health Center, Inc. dba Elevate Health Center - 8426 Sunland Blvd",health_center,FQHC,8426 Sunland Blvd,Sun Valley,91352-3436,,-118.36556428,34.22404244,100.0,60.0,60.0,False,True,False,HRSA
+1,UMMA Administration Office,health_center,FQHC,6814 Pacific Blvd,Huntington Park,90255-4197,,-118.22510319,33.9775422,0.0,0.0,0.0,False,True,False,HRSA
+1,NEVHC DUI Program,health_center,FQHC,1036 N Maclay Ave,San Fernando,91340-1326,,-118.42598296,34.29446778,90.0,54.0,54.0,False,True,False,HRSA
+1,Wesley Health Centers-- Vermont Annex,health_center,FQHC,964 N Vermont Ave,Los Angeles,90029-3529,,-118.2917047,34.08937024,100.0,60.0,60.0,False,True,False,HRSA
+1,"AltaMed Dental Group - Westlake, 3rd Street",health_center,FQHC,2100 W 3rd St STE 301,Los Angeles,90057-2285,,-118.27333115,34.06308647,97.5,58.5,58.5,False,True,False,HRSA
+1,EL PROYECTO DEL BARRIO--NORTHRIDGE COMMUNITY CLINIC,health_center,FQHC,"18250 Roscoe Blvd, Ste 200",Northridge,91325-4226,,-118.53132119,34.22079253,100.0,60.0,60.0,False,True,False,HRSA
+1,KHW Huntington Park,health_center,FQHC,5421 Pacific Blvd,Huntington Park,90255-2532,,-118.22530275,33.99308762,100.0,60.0,60.0,False,True,False,HRSA
+1,Mission City Community Network - Monrovia,health_center,FQHC,513 E Lime Ave STE 103,Monrovia,91016-2983,,-117.99319161,34.14821023,40.0,24.0,24.0,False,True,False,HRSA
+1,CNHF - Inglewood Clinic,health_center,FQHC,2710 W Manchester Blvd,Inglewood,90305-2436,,-118.32336336,33.95986069,100.0,60.0,60.0,False,True,False,HRSA
+1,AltaMed PACE - Westlake,health_center,FQHC,2100 W 3rd St STE 101,Los Angeles,90057-1944,,-118.27333115,34.06308647,100.0,60.0,60.0,False,True,False,HRSA
+5,Wilmington Community Clinic Mobile Unit,health_center,FQHC,1009 N Avalon Blvd,Wilmington,90744-4505,,-118.26272654,33.78322038,70.0,42.0,42.0,False,True,False,HRSA
+1,AltaMed Medical Group: Huntington Park,health_center,FQHC,1900 E Slauson Ave,Huntington Park,90255,,-118.23647679,33.9891298,95.0,57.0,57.0,False,True,False,HRSA
+1,Mission City Community Network - Hollister,health_center,FQHC,1000 Hollister St,San Fernando,91340-3638,,-118.44330592,34.28009001,0.0,0.0,0.0,False,True,False,HRSA
+5,Venice Family Clinic - Meyer Mobile Clinic,health_center,FQHC,604 East Rose Avenue,Venice,90291,,-118.47171848,33.99925003,63.0,37.8,37.8,False,True,False,HRSA
+1,Via Care Community Health Center - Rio Hondo College,health_center,FQHC,3600 Workman Mill Rd,Whittier,90601-1699,,-118.03398189,34.01891187,60.0,36.0,36.0,False,True,False,HRSA
+1,Via Care ELAC Health Center,health_center,FQHC,1301 Avenida Cesar Chavez STE F5-302,Monterey Park,91754-6001,,-118.15003713,34.04004437,90.0,54.0,54.0,False,True,False,HRSA
+1,BARTZ-ALTADONNA CHC INTEGRATED CARE BUILDING (ICB),health_center,FQHC,43210 Gingham Ave,Lancaster,93535-4512,,-118.12225355,34.66815171,100.0,60.0,60.0,False,True,False,HRSA
+1,SJCH Health Center at the Jaqueline Avant Children and Family Center,health_center,FQHC,1741 E 120th St STE 200,Los Angeles,90059-3051,,-118.24270352,33.92464169,100.0,60.0,60.0,False,True,False,HRSA
+1,Anphon Medical Center,health_center,FQHC,"333 E Nutwood St, Ste C",Inglewood,90301-2357,,-118.35061096,33.96053016,100.0,60.0,60.0,False,True,False,HRSA
+1,"ChapCare by AltaMed Medical Group  -  El Monte, Garvey",health_center,FQHC,10127 Garvey Ave,El Monte,91733-2066,,-118.04821771,34.06275916,95.0,57.0,57.0,False,True,False,HRSA
+1,S. Mark Taper Center For a Healthy Community - WINNETKA Clinic,health_center,FQHC,20800 Sherman Way,Winnetka,91306-2707,,-118.58650177,34.20095277,100.0,60.0,60.0,False,True,False,HRSA
+1,Wesley Health Centers--7th Street,health_center,FQHC,1123 W 7th St,Los Angeles,90017-2409,,-118.26494757,34.05119012,40.0,24.0,24.0,False,True,False,HRSA
+1,SCFHC- Cudahy Family Health Center,health_center,FQHC,"7910 Atlantic Ave, Ste M",Cudahy,90201-5774,,-118.18601285,33.96226484,100.0,60.0,60.0,False,True,False,HRSA
+1,AltaMed Medical Group: East LA/Whittier East (Commerce),health_center,FQHC,5427 Whittier Boulevard,Los Angeles,90022-4101,,-118.15343649,34.01961197,95.0,57.0,57.0,False,True,False,HRSA
+1,"De Novo Health Care, Inc.  - Corporate Headquarters",health_center,FQHC,803 E Rosecrans Ave,East Rancho Dominguez,90221-2145,,-118.21522998,33.90348485,100.0,60.0,60.0,False,True,False,HRSA
+1,Mission City Community Network -  Parthenia,health_center,FQHC,15210 Parthenia St,North Hills,91343-5305,,-118.46356113,34.22818071,100.0,60.0,60.0,False,True,False,HRSA
+1,JWCH Institute -Center for Community Health,health_center,FQHC,522 S San Pedro St,Los Angeles,90013-2102,,-118.24421703,34.0436672,100.0,60.0,60.0,False,True,False,HRSA
+1,"ChapCare by AltaMed Medical Group  -  Pasadena, Lake",health_center,FQHC,1595 N Lake Ave,Pasadena,91104-2307,,-118.13208737,34.17332967,95.0,57.0,57.0,False,True,False,HRSA
+1,Unicare Community Health Center - Huntington Park,health_center,FQHC,3203 E Florence Ave,Huntington Park,90255-5831,,-118.21019346,33.97268656,100.0,60.0,60.0,False,True,False,HRSA
+1,Van Nuys Women's & Reproductive Health Center Suite 307,health_center,FQHC,14624 Sherman Way STE 307,Van Nuys,91405-2288,,-118.45084402,34.20078652,100.0,60.0,60.0,False,True,False,HRSA
+1,Wesley Health Centers (Vermont),health_center,FQHC,954 N Vermont Ave,Los Angeles,90029-3529,,-118.29169959,34.08896757,100.0,60.0,60.0,False,True,False,HRSA
+1,Yehowa Medical Services - Crenshaw,health_center,FQHC,5141 South Crenshaw Boulevard,Los Angeles,90043,,-118.33102597,33.99549053,100.0,60.0,60.0,False,True,False,HRSA
+1,AltaMed PACE - Long Beach,health_center,FQHC,1500 Hughes Way,Long Beach,90810-1870,,-118.21237795,33.82855961,100.0,60.0,60.0,False,True,False,HRSA
+5,ARROYO VISTA FAMILY HEALTH CENTER ~ Mobile Clinic,health_center,FQHC,6000 N Figueroa St,Los Angeles,90042-4232,,-118.18885833,34.11148446,28.0,16.8,16.8,False,True,False,HRSA
+1,SJCH - Avalon Health and Access Center,health_center,FQHC,6818 Avalon Blvd,Los Angeles,90003-1922,,-118.26514237,33.97795869,100.0,60.0,60.0,False,True,False,HRSA
+1,"Center for Family Health & Education, Inc. dba Priority Care Medical Group - Mission Hills",health_center,FQHC,"14901 Rinaldi St, Ste 202",Mission Hills,91345-1254,,-118.45743563,34.27903033,100.0,60.0,60.0,False,True,False,HRSA
+5,"Central City Community Health Center, Inc.- Mobile 5",health_center,FQHC,4126 Maine Ave,Baldwin Park,91706-3306,,-117.96037872,34.08759809,70.0,42.0,42.0,False,True,False,HRSA
+1,Benevolence Health Center - Sylmar,health_center,FQHC,"12610 Glenoaks Blvd, Floor 1",Sylmar,91342-4784,,-118.43898857,34.29933054,100.0,60.0,60.0,False,True,False,HRSA
+1,Imperial-Vermont Clinic,health_center,FQHC,837 W Imperial Hwy,Los Angeles,90044-4110,,-118.2904962,33.93100239,100.0,60.0,60.0,False,True,False,HRSA
+1,"Center for Family Health & Education, Inc. dba Priority Care Medical Group - El Monte 2",health_center,FQHC,3229 Santa Anita Ave,El Monte,91733-1359,,-118.04251131,34.06689136,100.0,60.0,60.0,False,True,False,HRSA
+1,Hawaiian Gardens Health Center,health_center,FQHC,22310 Wardham Ave,Hawaiian Gardens,90716-1740,,-118.06506986,33.82650026,100.0,60.0,60.0,False,True,False,HRSA
+1,CSC - COMMUNITY HEALTH CENTER Suite 213,health_center,FQHC,767 N Hill St STE 213,Los Angeles,90012-2365,,-118.23970774,34.06255556,100.0,60.0,60.0,False,True,False,HRSA
+1,Gracelight Community Health - Echo Park,health_center,FQHC,150 N Reno St,Los Angeles,90026-4656,,-118.28038033,34.07276833,100.0,60.0,60.0,False,True,False,HRSA
+1,FHCCGLA Fedde School Based Health Center,health_center,FQHC,21409 Elaine Ave,Hawaiian Gardens,90716-1025,,-118.07655391,33.83534229,90.0,54.0,54.0,False,True,False,HRSA
+1,"APLA Health - 3717 S. La Brea, Suite 204",health_center,FQHC,3717 S La Brea Ave STE 204,Los Angeles,90016-5354,,-118.35562745,34.01990601,0.0,0.0,0.0,False,True,False,HRSA
+1,CSC - Community Health Center MPK,health_center,FQHC,883 S Atlantic Blvd,Monterey Park,91754-4725,,-118.13828394,34.05059689,100.0,60.0,60.0,False,True,False,HRSA
+1,SJCH at Compton College,health_center,FQHC,1111 E Artesia Blvd,Compton,90221-5314,,-118.20913684,33.8743885,90.0,54.0,54.0,False,True,False,HRSA
+1,Venice Family Clinic - Inglewood OB and Pediatrics Health Center,health_center,FQHC,"323 N Prairie Ave, Ste 210",Inglewood,90301-4504,,-118.34398632,33.96633425,50.0,30.0,30.0,False,True,False,HRSA
+1,SCFHC Medical/Dental Annex,health_center,FQHC,4415 South Central Avenue,Los Angeles,90011-3629,,-118.25651328,34.00344307,0.0,0.0,0.0,False,True,False,HRSA
+1,Venice Family Clinic - Lou Colen Children's Health and Wellness Center,health_center,FQHC,4700 Inglewood Blvd STE 101,Los Angeles,90230-5896,,-118.41518464,33.9931542,100.0,60.0,60.0,False,True,False,HRSA
+1,Complete Care Community Health Center-Huntington Park,health_center,FQHC,7301 State St,Huntington Park,90255-5823,,-118.20971972,33.97148547,100.0,60.0,60.0,False,True,False,HRSA
+1,ARLETA HEALTH CENTER,health_center,FQHC,8902 North Woodman Avenue,Pacoima,91331,,-118.43740188,34.23134186,100.0,60.0,60.0,False,True,False,HRSA
+1,East Valley Community Health Center - Hope for Home,health_center,FQHC,1400 E Mission Blvd,Pomona,91766-2229,,-117.72796648,34.05564116,100.0,60.0,60.0,False,True,False,HRSA
+1,Eisner Health,health_center,FQHC,1530 South Olive Street,Los Angeles,90015-3023,,-118.26521211,34.03539749,100.0,60.0,60.0,False,True,False,HRSA
+1,AltaMed PACE - Covina,health_center,FQHC,535 S 2nd Ave,Covina,91723-3013,,-117.88791255,34.08007911,100.0,60.0,60.0,False,True,False,HRSA
+1,CLINICA ROMERO-NORTHEAST,health_center,FQHC,2032 Marengo St,Los Angeles,90033-1319,,-118.20733758,34.05657482,100.0,60.0,60.0,False,True,False,HRSA
+1,"East Valley Community Health Center, Inc - El Monte",health_center,FQHC,4368 Santa Anita Ave,El Monte,91731-1606,,-118.02915091,34.08583873,100.0,60.0,60.0,False,True,False,HRSA
+1,"ChapCare by AltaMed Medical Group  -  Pasadena, Del Mar",health_center,FQHC,3160 E Del Mar Blvd,Pasadena,91107-4649,,-118.08529355,34.14217811,95.0,57.0,57.0,False,True,False,HRSA
+1,WATTS HEALTHCARE CORPORATION,health_center,FQHC,10300 Compton Ave,Los Angeles,90002-3628,,-118.24505279,33.9427112,100.0,60.0,60.0,False,True,False,HRSA
+1,ROADS Community Clinic - Paramount,health_center,FQHC,16415 Colorado Ave,Paramount,90723-5011,,-118.16149714,33.88531871,100.0,60.0,60.0,False,True,False,HRSA
+1,"AltaMed Medical Group: Huntington Park, Rugby",health_center,FQHC,"6601 Rugby Ave, Ste 300",Huntington Park,90255-4046,,-118.22655645,33.97911594,95.0,57.0,57.0,False,True,False,HRSA
+1,Aghaby: Walnut Park,health_center,FQHC,2542 E Florence Ave STE B,Walnut Park,90255-4774,,-118.22641504,33.97430192,87.5,52.5,52.5,False,True,False,HRSA
+1,CSC - Community Health Center,health_center,FQHC,"767 N Hill St, Ste 200",Los Angeles,90012-2365,,-118.23972542,34.06249932,100.0,60.0,60.0,False,True,False,HRSA
+5,"Tzu Chi Mobile Unit, Medical",health_center,FQHC,10414 Vacco St,South El Monte,91733-3350,,-118.04465448,34.04733168,28.0,16.8,16.8,False,True,False,HRSA
+1,"All For Health, South Central II",health_center,FQHC,"710 S Central Ave, Ste 350",Glendale,91204-4647,,-118.25783008,34.13746333,100.0,60.0,60.0,False,True,False,HRSA
+1,HCHC - San Gabriel,health_center,FQHC,923 S San Gabriel Blvd,San Gabriel,91776-2743,,-118.09094122,34.09084685,98.8,59.3,59.3,False,True,False,HRSA
+1,California Institute of the Arts,health_center,FQHC,24700 McBean Pkwy,Valencia,91355-2340,,-118.56412092,34.39333216,40.0,24.0,24.0,False,True,False,HRSA
+1,"Center for Family Health & Education, Inc dba Priority Care Medical Group - Long Beach 2",health_center,FQHC,306 E Pacific Coast Hwy FL 2,Long Beach,90806-6259,,-118.188599,33.78984247,100.0,60.0,60.0,False,True,False,HRSA
+1,CNHF - Lucas Clinic,health_center,FQHC,1127 Wilshire Blvd STE 707,Los Angeles,90017-3908,,-118.2641005,34.05270406,100.0,60.0,60.0,False,True,False,HRSA
+1,Complete Care Community Health Center- Altadena,health_center,FQHC,"2595 E Washington Blvd, Ste 106",Pasadena,91107-1409,,-118.09688723,34.16917765,75.0,45.0,45.0,False,True,False,HRSA
+1,Kheir Clinic-Dental & Optometry,health_center,FQHC,3750 W 6th St,Los Angeles,90020-5100,,-118.30441351,34.06352242,75.0,45.0,45.0,False,True,False,HRSA
+1,Mi Centro,health_center,FQHC,553 S Clarence St,Los Angeles,90033-4225,,-118.22321693,34.03932814,50.0,30.0,30.0,False,True,False,HRSA
+2,Santa Monica College,health_center,FQHC,1900 Pico Blvd,Santa Monica,90405-1628,,-118.47040159,34.0189353,21.6,13.0,13.0,False,True,False,HRSA
+1,Los Angeles Christian Health Centers at Gateways Percy Village,health_center,FQHC,3455 Percy St,Los Angeles,90023-1716,,-118.19863859,34.02812313,50.0,30.0,30.0,False,True,False,HRSA
+1,Kheir Pharmacy,health_center,FQHC,"3255 Wilshire Blvd, Ste 110",Los Angeles,90010-1405,,-118.29327028,34.06186154,100.0,60.0,60.0,False,True,False,HRSA
+1,"Comprehensive Community Health Centers, Inc-Sunland",health_center,FQHC,8316 Foothill Blvd,Sunland,91040-2850,,-118.31434104,34.25966377,100.0,60.0,60.0,False,True,False,HRSA
+1,LACHC at Pico Aliso - Annex 2,health_center,FQHC,1619 3/4 E 4th St,Los Angeles,90033-4201,,-118.22211731,34.04297087,0.0,0.0,0.0,False,True,False,HRSA
+1,Kheir-Wilshire Clinic,health_center,FQHC,"3255 Wilshire Blvd, Ste 120",Los Angeles,90010-1405,,-118.29327028,34.06186154,100.0,60.0,60.0,False,True,False,HRSA
+1,Jordan Wellness Center,health_center,FQHC,10110 Juniper St,Los Angeles,90002-3166,,-118.23261966,33.94386945,90.0,54.0,54.0,False,True,False,HRSA
+1,LOS ANGELES MISSION COLLEGE,health_center,FQHC,13356 Eldridge Ave,Sylmar,91342-3200,,-118.41959503,34.31393358,95.6,57.4,57.4,False,True,False,HRSA
+1,Commerce Family Medical Center,health_center,FQHC,6001 E Washington Blvd,Commerce,90040-2414,,-118.14993546,33.99706524,100.0,60.0,60.0,False,True,False,HRSA
+1,AICHC-Angeles,health_center,FQHC,"3920 Eagle Rock Blvd, Ste A",Los Angeles,90065-3668,,-118.23005245,34.11937531,100.0,60.0,60.0,False,True,False,HRSA
+1,"Central City Community Health Center, Inc. - Beverly",health_center,FQHC,5233 E Beverly Blvd,Los Angeles,90022-2020,,-118.15254818,34.03163099,100.0,60.0,60.0,False,True,False,HRSA
+1,WMCHC-Medical and Mental Health,health_center,FQHC,"1828 E Cesar E Chavez Ave, Ste 5000",Los Angeles,90033-2487,,-118.21555042,34.0502402,100.0,60.0,60.0,False,True,False,HRSA
+1,BACHC Campus,health_center,FQHC,42933 Business Center Pkwy,Lancaster,93535-4515,,-118.1253251,34.66339662,0.0,0.0,0.0,False,True,False,HRSA
+1,APLA Health & Wellness Wilshire Dental Clinic,health_center,FQHC,1127 Wilshire Blvd STE 1504,Los Angeles,90017-4006,,-118.2640435,34.05267724,100.0,60.0,60.0,False,True,False,HRSA
+1,Transitions to Wellness,health_center,FQHC,6551 Van Nuys Blvd STE 201,Van Nuys,91401-1490,,-118.44875399,34.18989821,97.5,58.5,58.5,False,True,False,HRSA
+5,"AltaMed Behavioral Health at International SLC Middle School, South Gate",health_center,FQHC,5220 Tweedy Blvd,South Gate,90280-5333,,-118.18079474,33.94118871,28.4,17.0,17.0,False,True,False,HRSA
+1,Tri-State Community Healthcare Center,health_center,FQHC,1535 East Colorado Street,Glendale,91205-1513,,-118.2300771,34.1427954,0.0,0.0,0.0,False,True,False,HRSA
+1,NECC - Gage Health Center,health_center,FQHC,2975 Zoe Ave,Huntington Park,90255,,-118.21533258,33.97943049,90.0,54.0,54.0,False,True,False,HRSA
+1,Via Care Chavez Community Health Center,health_center,FQHC,4755 E Cesar E Chavez Ave,Los Angeles,90022-1267,,-118.16290276,34.04062536,100.0,60.0,60.0,False,True,False,HRSA
+1,Sun Valley Health Center,health_center,FQHC,7223 Fair Ave,Sun Valley,91352-4964,,-118.37470508,34.20193144,100.0,60.0,60.0,False,True,False,HRSA
+1,APLA Health-Olympic,health_center,FQHC,"5901 W Olympic Blvd, Ste 500",Los Angeles,90036-4670,,-118.36028292,34.05762227,100.0,60.0,60.0,False,True,False,HRSA
+1,Via Care Garfield Wellness Center,health_center,FQHC,501 S Woods Ave,Los Angeles,90022-1976,,-118.15638209,34.02733267,90.0,54.0,54.0,False,True,False,HRSA
+1,HOUSE OF UHURU,health_center,FQHC,8005 S Figueroa St,Los Angeles,90003-2720,,-118.28277882,33.96637444,100.0,60.0,60.0,False,True,False,HRSA
+1,Via Care Bellflower 201 & 205,health_center,FQHC,10230 Artesia Blvd,Bellflower,90706-6763,,-118.11615605,33.8728609,100.0,60.0,60.0,False,True,False,HRSA
+1,Yehowa Medical Services -Vermont,health_center,FQHC,11502 S Vermont Ave,Los Angeles,90044-6522,,-118.29154578,33.92977666,100.0,60.0,60.0,False,True,False,HRSA
+1,The Children's Clinic Family Health Center at Cesar Chavez Elementary School,health_center,FQHC,730 W 3rd St,Long Beach,90802-2745,,-118.20126397,33.76989098,95.6,57.4,57.4,False,True,False,HRSA
+1,"AltaMed General Pediatrics - Westlake, 3rd Street",health_center,FQHC,2100 W 3rd St STE 200,Los Angeles,90057-1993,,-118.27333115,34.06308647,100.0,60.0,60.0,False,True,False,HRSA
+1,SCFHC-Montebello,health_center,FQHC,2417 W Whittier Blvd,Montebello,90640-3040,,-118.12792257,34.01411797,100.0,60.0,60.0,False,True,False,HRSA
+1,Via Care Primary 607,health_center,FQHC,607 S Atlantic Blvd,Los Angeles,90022-3211,,-118.15610127,34.02441166,100.0,60.0,60.0,False,True,False,HRSA
+1,SCV Dental & Wellness Center,health_center,FQHC,17909 Soledad Canyon Rd FL 2,Santa Clarita,91387-3210,,-118.44585461,34.41653105,100.0,60.0,60.0,False,True,False,HRSA
+1,Cali-Med Corporation,health_center,FQHC,3314 Firestone Blvd,South Gate,90280-2938,,-118.21060988,33.95459221,100.0,60.0,60.0,False,True,False,HRSA
+5,JWCH MOBILE MEDICAL CLINIC,health_center,FQHC,515 E 6th St,Los Angeles,90021-1009,,-118.24490485,34.04207095,70.0,42.0,42.0,False,True,False,HRSA
+1,Wilmington Community Clinic,health_center,FQHC,1009 N Avalon Blvd,Wilmington,90744-4505,,-118.26272654,33.78322038,100.0,60.0,60.0,False,True,False,HRSA
+1,Gracelight Community Health - Eagle Rock,health_center,FQHC,4448 York Blvd,Los Angeles,90041-3328,,-118.21887544,34.1237163,100.0,60.0,60.0,False,True,False,HRSA
+1,Garfield Health Center Rosemead,health_center,FQHC,7740 Garvey Ave,Rosemead,91770-3061,,-118.10061232,34.06253155,100.0,60.0,60.0,False,True,False,HRSA
+5,AltaMed Medical Group  -  Mobile Van #2,health_center,FQHC,4305 S Santa Fe Ave,Vernon,90058-1714,,-118.23025345,34.0047644,56.0,33.6,33.6,False,True,False,HRSA
+1,Venice Family Clinic at Santa Monica High School,health_center,FQHC,601 Pico Blvd,Santa Monica,90405-1224,,-118.48510728,34.01126718,40.5,24.3,24.3,False,True,False,HRSA
+1,WMCHC-Primary Care Solutions,health_center,FQHC,"1701 E Cesar E Chavez Ave, Suite 456",Los Angeles,90033-2496,,-118.21737801,34.05112294,100.0,60.0,60.0,False,True,False,HRSA
+1,The S. Mark Taper Foundation Children's Clinic Family Health Center,health_center,FQHC,455 E Columbia St STE 201&6,Long Beach,90806-1602,,-118.1874309,33.80900823,100.0,60.0,60.0,False,True,False,HRSA
+5,SJCH Mobile #1,health_center,FQHC,808 West 58Th Street,Los Angeles,90037-3632,,-118.28724754,33.98968108,42.0,25.2,25.2,False,True,False,HRSA
+5,The ROADS Foundation - ROADS Mobile 3,health_center,FQHC,4800 E Los Coyotes Diagonal,Long Beach,90815-2897,,-118.13778597,33.79307067,70.0,42.0,42.0,False,True,False,HRSA
+1,Yehowa Medical Services - South Gate,health_center,FQHC,5720 Imperial Hwy,South Gate,90280-7518,,-118.16900496,33.92919999,100.0,60.0,60.0,False,True,False,HRSA
+1,CSC - Community Health Center Suite 400B,health_center,FQHC,767 N Hill St STE 400B,Los Angeles,90012-2381,,-118.23970774,34.06255556,100.0,60.0,60.0,False,True,False,HRSA
+5,SJCH Mobile #2,health_center,FQHC,1555 W 110th St,Los Angeles,90047-4912,,-118.30261283,33.9355427,37.8,22.7,22.7,False,True,False,HRSA
+1,The Children's Clinic Family Health Center Westside,health_center,FQHC,2125 Santa Fe Ave,Long Beach,90810-3547,,-118.21555017,33.79505207,100.0,60.0,60.0,False,True,False,HRSA
+1,Via Care Bellflower Health Center,health_center,FQHC,10230 Artesia Blvd,Bellflower,90706-6720,,-118.11592406,33.87283006,100.0,60.0,60.0,False,True,False,HRSA
+1,Wesley Health Centers - San Julian Oasis,health_center,FQHC,628 San Julian St,Los Angeles,90014-2412,,-118.24674258,34.04208264,100.0,60.0,60.0,False,True,False,HRSA
+1,Via Care Whittier Dental Clinic,health_center,FQHC,5017 Whittier Blvd,Los Angeles,90022-3116,,-118.16130065,34.02127134,100.0,60.0,60.0,False,True,False,HRSA
+1,HCHC-Garvey School Based,health_center,FQHC,7423 Newmark Avenue,Rosemead,91770-2942,,-118.10716554,34.06036164,88.9,53.3,53.3,False,True,False,HRSA
+1,Tarzana Treatment Centers- Antelope Valley Family Medical Clinic,health_center,FQHC,907 W Lancaster Blvd,Lancaster,93534-2305,,-118.14722483,34.6973541,100.0,60.0,60.0,False,True,False,HRSA
+1,Van Nuys Adult Health Center,health_center,FQHC,14624 Sherman Way FL 6,Van Nuys,91405-2241,,-118.45084402,34.20078652,100.0,60.0,60.0,False,True,False,HRSA
+1,"Center for Family Health & Education, Inc. dba Priority Care Medical Group - Van Nuys",health_center,FQHC,"14407 Hamlin St, Ste B",Van Nuys,91401-6200,,-118.44687972,34.18869466,100.0,60.0,60.0,False,True,False,HRSA
+1,Wesley Health Centers - Downey,health_center,FQHC,8530 Firestone Blvd,Downey,90241-4926,,-118.12886562,33.93780498,100.0,60.0,60.0,False,True,False,HRSA
+1,SOUTH CENTRAL FAMILY HEALTH CENTER,health_center,FQHC,4425 S Central Ave,Los Angeles,90011-3629,,-118.25651169,34.00306601,100.0,60.0,60.0,False,True,False,HRSA
+1,San Fernando Community Health Center - Mission Hills,health_center,FQHC,11134 Sepulveda Blvd STE 110,Mission Hills,91345-1114,,-118.4676427,34.27316341,50.0,30.0,30.0,False,True,False,HRSA
+1,Garfield Health Center Ste. 305,health_center,FQHC,"210 N Garfield Ave, Suite 305",Monterey Park,91754-1746,,-118.1228164,34.06393958,100.0,60.0,60.0,False,True,False,HRSA
+1,APLA Health & Wellness - Long Beach Center,health_center,FQHC,1043 Elm Ave STE 302,Long Beach,90813-3295,,-118.18802576,33.77965875,100.0,60.0,60.0,False,True,False,HRSA
+1,Suite 250 Admin Office,health_center,FQHC,"801 S Chevy Chase Dr, Ste 250",Glendale,91205-4433,,-118.23961629,34.13675133,0.0,0.0,0.0,False,True,False,HRSA
+1,CSC - Community Health Center Chinatown,health_center,FQHC,"711 W College St, Ste M88",Los Angeles,90012-3185,,-118.24138236,34.06541119,100.0,60.0,60.0,False,True,False,HRSA
+1,Eisner Health Intergenerational Health Center,health_center,FQHC,"15477 Ventura Blvd, Ste 300",Sherman Oaks,91403-3068,,-118.47120165,34.15469682,100.0,60.0,60.0,False,True,False,HRSA
+1,CMOAR - A Community of Friends,health_center,FQHC,9130 S Figueroa St,Los Angeles,90003-3952,,-118.28268251,33.95331799,40.0,24.0,24.0,False,True,False,HRSA
+5,Universal Community Health Center  -  Mobile Unit 2,health_center,FQHC,2801 South San Pedro Street,Los Angeles,90011-2023,,-118.26252319,34.01974663,70.0,42.0,42.0,False,True,False,HRSA
+1,JWCH PATH Clinic,health_center,FQHC,320 N Madison Ave,Los Angeles,90004-3779,,-118.2891406,34.07697089,100.0,60.0,60.0,False,True,False,HRSA
+1,Benevolence Health Center- Alvarado,health_center,FQHC,"2065 W 6th St, Ste 110",Los Angeles,90057-3180,,-118.27444477,34.05936747,100.0,60.0,60.0,False,True,False,HRSA
+1,Centro Medico- Holt,health_center,FQHC,502 West Holt Avenue,Pomona,91768-3604,,-117.75710273,34.06217758,100.0,60.0,60.0,False,True,False,HRSA
+1,ROADS Community Clinic - Gardena,health_center,FQHC,"14111 Van Ness Ave, Ste 2",Gardena,90249-2944,,-118.31786437,33.90372432,100.0,60.0,60.0,False,True,False,HRSA
+1,AltaMed Pharmacy and Infusion Center - Bellflower,health_center,FQHC,9056 Rosecrans Ave,Bellflower,90706-2038,,-118.14076825,33.90381661,60.0,36.0,36.0,False,True,False,HRSA
+5,Yehowa Medical Services - Mobile Unit #1,health_center,FQHC,5720 Imperial Hwy,South Gate,90280-7518,,-118.16900496,33.92919999,28.0,16.8,16.8,False,True,False,HRSA
+1,Southern California Medical Center,health_center,FQHC,"12100 Valley Blvd, Ste 109A",El Monte,91732-3161,,-118.01647326,34.06135314,100.0,60.0,60.0,False,True,False,HRSA
+1,AltaMed Medical Group: William Mead,health_center,FQHC,268 Bloom St,Los Angeles,90012-1973,,-118.22946145,34.06375753,95.0,57.0,57.0,False,True,False,HRSA
+1,Northeast Community Clinic,health_center,FQHC,"1414 S Grand Ave, Ste 200",Los Angeles,90015-3072,,-118.26569993,34.03663977,100.0,60.0,60.0,False,True,False,HRSA
+1,"Central City Community Health Center, Inc. - SLA",health_center,FQHC,5970 S Central Ave,Los Angeles,90001-1150,,-118.25641781,33.98557654,100.0,60.0,60.0,False,True,False,HRSA
+1,AICHC-Northridge,health_center,FQHC,17114 Devonshire St,Northridge,91325-1619,,-118.50603097,34.25751201,100.0,60.0,60.0,False,True,False,HRSA
+1,AltaMed Medical Group - Bellflower,health_center,FQHC,10234 Rosecrans Ave,Bellflower,90706-2602,,-118.11434321,33.90201048,95.0,57.0,57.0,False,True,False,HRSA
+1,AltaMed Medical and Dental Group: El Monte,health_center,FQHC,"10418 Valley Blvd, #B",El Monte,91731-3600,,-118.04592836,34.07651152,100.0,60.0,60.0,False,True,False,HRSA
+5,MOBILE DENTAL MEDICAL UNIT,health_center,FQHC,10300 Compton Ave,Los Angeles,90002-3628,,-118.24505279,33.9427112,70.0,42.0,42.0,False,True,False,HRSA
+1,All For Health-North Central Ave,health_center,FQHC,"500 N Central Ave, Ste 440",Glendale,91203-3951,,-118.25794273,34.1532302,100.0,60.0,60.0,False,True,False,HRSA
+1,ARROYO VISTA FAMILY HEALTH CENTER ~ Lincoln Heights,health_center,FQHC,2411 N Broadway,Los Angeles,90031-2218,,-118.21645005,34.0736597,100.0,60.0,60.0,False,True,False,HRSA
+1,BeverlyCare-Women's Health Center,health_center,FQHC,433 North 4Th Street,Montebello,90640-4311,,-118.10204126,34.01548066,100.0,60.0,60.0,False,True,False,HRSA
+1,Kedren Community Care Clinic,health_center,FQHC,4211 Avalon Blvd STE B,Los Angeles,90011-5622,,-118.26530749,34.00723999,100.0,60.0,60.0,False,True,False,HRSA
+1,Behavioral Health Services - Family Health Center,health_center,FQHC,2501 W El Segundo Blvd,Hawthorne,90250-3317,,-118.32067105,33.91647655,100.0,60.0,60.0,False,True,False,HRSA
+5,Chinatown Service Center - Medical Mobile Van,health_center,FQHC,767 North Hill Street,Los Angeles,90012-2343,,-118.23973573,34.06248004,70.0,42.0,42.0,False,True,False,HRSA
+1,"ChapCare by AltaMed Medical and Dental Group  -  El Monte, Peck",health_center,FQHC,"3703 Peck Rd, Ste A",El Monte,91731-3542,,-118.02376091,34.07305838,95.0,57.0,57.0,False,True,False,HRSA
+1,AMH Comprehensive Medical Centers - Administrative - Ste A,health_center,FQHC,206 S Atlantic Blvd STE A,East Los Angeles,90022-1702,,-118.15096358,34.03445611,0.0,0.0,0.0,False,True,False,HRSA
+1,Venice Family Clinic - Gardena Health Center,health_center,FQHC,742 W Gardena Blvd,Gardena,90247-5024,,-118.28851422,33.88164354,100.0,60.0,60.0,False,True,False,HRSA
+1,Via Care 507 Community Health Center,health_center,FQHC,507 S Atlantic Blvd,Los Angeles,90022-2621,,-118.15545419,34.0268298,100.0,60.0,60.0,False,True,False,HRSA
+1,Pomona Community Health Center,health_center,FQHC,1450 East Holt Avenue,Pomona,91767-5822,,-117.72148911,34.0630076,100.0,60.0,60.0,False,True,False,HRSA
+1,AICHC  -  Northridge - Suite 101,health_center,FQHC,"17114 Devonshire St, Apt 101",Northridge,91325-1619,,-118.50603097,34.25751201,100.0,60.0,60.0,False,True,False,HRSA
+1,BHS- Nuestra Health Center,health_center,FQHC,4511 Whittier Blvd,Los Angeles,90022-2407,,-118.17057958,34.02322151,100.0,60.0,60.0,False,True,False,HRSA
+1,Val Verde Health Center,health_center,FQHC,30257 San Martinez Rd,Castaic,91384-2472,,-118.66442087,34.44740176,100.0,60.0,60.0,False,True,False,HRSA
+1,East Valley Community Health Center (EVCHC) El Monte,health_center,FQHC,4368 Santa Anita Ave,El Monte,91731-1606,,-118.02915091,34.08583873,100.0,60.0,60.0,False,True,False,HRSA
+1,Clinica Romero - Van Nuys,health_center,FQHC,7400 Van Nuys Blvd STE 120,Van Nuys,91405-1972,,-118.44873555,34.20545201,100.0,60.0,60.0,False,True,False,HRSA
+5,UMMA Mobile 2,health_center,FQHC,7821 South Avalon Boulevard,Los Angeles,90003,,-118.26516651,33.9677857,28.0,16.8,16.8,False,True,False,HRSA
+1,JWCH Institute - Downtown Women's Center,health_center,FQHC,442 S Los Angeles St,Los Angeles,90013-1425,,-118.24707027,34.04650599,45.0,27.0,27.0,False,True,False,HRSA
+2,White Memorial Community Health Center-Mendez High School,health_center,FQHC,1200 Plaza del Sol St,Los Angeles,90033-2730,,-118.22678502,34.04878619,23.0,13.8,13.8,False,True,False,HRSA
+1,"Comprehensive Community Health Centers, Inc-Eagle Rock",health_center,FQHC,1704 West Colorado Boulevard,Los Angeles,90041,,-118.20393738,34.13931628,100.0,60.0,60.0,False,True,False,HRSA
+1,LACHC at Pico Aliso - Annex 1,health_center,FQHC,1619 1/2 E 4th St,Los Angeles,90033-4201,,-118.22211731,34.04297087,0.0,0.0,0.0,False,True,False,HRSA
+1,Santo Nino Mission Hills,health_center,FQHC,"14901 Rinaldi St, Suite 203",Mission Hills,91345-1251,,-118.45782296,34.27903209,100.0,60.0,60.0,False,True,False,HRSA
+1,SCHG Administrative Site,health_center,FQHC,515 S Flower St # 1971,Los Angeles,90071-2201,,-118.25680548,34.05089127,0.0,0.0,0.0,False,True,False,HRSA
+1,CSC - Community Health Center Alhambra,health_center,FQHC,726 E Main St,Alhambra,91801-4082,,-118.119224,34.09853962,100.0,60.0,60.0,False,True,False,HRSA
+1,AltaMed Medical Group:  Ramona Gardens,health_center,FQHC,1424 Crusado Ln # 168,Los Angeles,90033-1512,,-118.19537342,34.05791191,95.0,57.0,57.0,False,True,False,HRSA
+5,Venice Family Clinic - Mobile Clinic #3,health_center,FQHC,8933 S La Cienega Blvd,Inglewood,90301-4401,,-118.37009654,33.95508213,35.0,21.0,21.0,False,True,False,HRSA
+1,Cedar House,health_center,FQHC,141 S Cedar St,Glendale,91205-1207,,-118.24433228,34.14478778,100.0,60.0,60.0,False,True,False,HRSA
+1,AltaMed PACE - Walnut Park,health_center,FQHC,7716 S Alameda St,Huntington Park,90255-3745,,-118.23373244,33.96995896,100.0,60.0,60.0,False,True,False,HRSA
+1,"Tender Care Community Clinic, Inc.",health_center,FQHC,7862 Firestone Blvd,Downey,90241-4221,,-118.1402754,33.94387402,100.0,60.0,60.0,False,True,False,HRSA
+1,TCC Cabrillo Gateway,health_center,FQHC,2000 San Gabriel Ave,Long Beach,90810-3601,,-118.22375102,33.79185312,100.0,60.0,60.0,False,True,False,HRSA
+1,Wesley Health Centers - Lynwood,health_center,FQHC,3590 E Imperial Hwy,Lynwood,90262-2655,,-118.20559842,33.93040782,100.0,60.0,60.0,False,True,False,HRSA
+1,Hollywood Wilshire Health Center and Wallis Annenberg Children & Family Health Center,health_center,FQHC,5205 Melrose Ave,Los Angeles,90038-3144,,-118.3140005,34.08355867,100.0,60.0,60.0,False,True,False,HRSA
+1,AICHC - Administrative Site,health_center,FQHC,1221 N San Fernando Blvd,Burbank,91504-4234,,-118.32017543,34.18917888,0.0,0.0,0.0,False,True,False,HRSA
+1,AltaMed Medical Group: Pasadena,health_center,FQHC,2661 E Washington Blvd,Pasadena,91107-1412,,-118.09551427,34.16914999,95.0,57.0,57.0,False,True,False,HRSA
+5,Southern California Medical Center - Mobile Clinic,health_center,FQHC,314 W Arrow Hwy,San Dimas,91773-2931,,-117.81177579,34.10292373,59.5,35.7,35.7,False,True,False,HRSA
+1,Angeles Community Health Center  -  Maywood School,health_center,FQHC,5800 King Ave,Maywood,90270-2928,,-118.1831909,33.98781046,90.0,54.0,54.0,False,True,False,HRSA
+1,Mission Blvd.,health_center,FQHC,716 E Mission Blvd,Pomona,91766-7203,,-117.74317343,34.05527022,100.0,60.0,60.0,False,True,False,HRSA
+1,Venice Family Clinic - Maxine Waters Health & Dignity Center,health_center,FQHC,11802 York Ave,Hawthorne,90250-3125,,-118.3449609,33.92722685,36.0,21.6,21.6,False,True,False,HRSA
+5,Eisner Health   -  Mobile Care Van #1,health_center,FQHC,"15477 Ventura Blvd, Ste 300",Sherman Oaks,91403-3068,,-118.47120165,34.15469682,70.0,42.0,42.0,False,True,False,HRSA
+1,Pacific Avenue Health Center,health_center,FQHC,425 S Pacific Ave,San Pedro,90731-2625,,-118.28793897,33.74006733,100.0,60.0,60.0,False,True,False,HRSA
+1,Bartz-Altadonna Community Health Center (MAIN  BUILDING),health_center,FQHC,43322 Gingham Ave,Lancaster,93535-4576,,-118.12226436,34.67014066,100.0,60.0,60.0,False,True,False,HRSA
+1,AltaMed Medical Group: Paramount,health_center,FQHC,14906 Paramount Blvd,Paramount,90723-3409,,-118.16003104,33.89796185,95.0,57.0,57.0,False,True,False,HRSA
+1,Wesley Health Centers (Bellflower),health_center,FQHC,14371 Clark Ave,Bellflower,90706-2901,,-118.13407053,33.90224634,100.0,60.0,60.0,False,True,False,HRSA
+1,Wesley Health Centers - Health and Wellness Center 2,health_center,FQHC,45124 10th St W,Lancaster,93534-2310,,-118.14811692,34.7026287,100.0,60.0,60.0,False,True,False,HRSA
+1,CSC Community Health Center - San Gabriel - Medical Mobile Van,health_center,FQHC,555 W Las Tunas Dr,San Gabriel,91776-1134,,-118.10827815,34.102459,100.0,60.0,60.0,False,True,False,HRSA
+1,ARROYO VISTA FAMILY HEALTH CENTER ~ Highland Park,health_center,FQHC,6000 N Figueroa St,Los Angeles,90042-4232,,-118.18885833,34.11148446,100.0,60.0,60.0,False,True,False,HRSA
+1,Beverly Community Clinic,health_center,FQHC,2252 Beverly Blvd,Los Angeles,90057-2225,,-118.27287007,34.06774254,100.0,60.0,60.0,False,True,False,HRSA
+1,Yehowa Medical Services - Florence,health_center,FQHC,1039 West Florence Avenue,Los Angeles,90044-2498,,-118.29326977,33.97464076,100.0,60.0,60.0,False,True,False,HRSA
+1,SJCH 50th Street Dental Clinic at Boys & Girls Club,health_center,FQHC,1000 W 50th St,Los Angeles,90037-2924,,-118.29187335,33.9977404,40.0,24.0,24.0,False,True,False,HRSA
+1,CSC Health - Dental Services Hacienda Heights,health_center,FQHC,2110 S Hacienda Blvd,Hacienda Heights,91745,,-117.96812804,33.99554331,100.0,60.0,60.0,False,True,False,HRSA
+5,Saban Community Clinic - Mobile Clinic Site,health_center,FQHC,6043 Hollywood Blvd,Los Angeles,90028-5411,,-118.32156607,34.10168229,70.0,42.0,42.0,False,True,False,HRSA
+1,Canyon Country Health Center,health_center,FQHC,27225 Camp Plenty Rd STE 2,Canyon Country,91351-2654,,-118.47591203,34.41648725,100.0,60.0,60.0,False,True,False,HRSA
+1,SJCH LEWIS FRAYSER CLINIC,health_center,FQHC,5701 S Hoover St,Los Angeles,90037-4045,,-118.28712919,33.99029715,100.0,60.0,60.0,False,True,False,HRSA
+1,Wesley Health Centers - Norwalk Annex,health_center,FQHC,12340 Firestone Blvd,Norwalk,90650-4324,,-118.07027745,33.90636217,100.0,60.0,60.0,False,True,False,HRSA
+1,Eisner Health at Wadsworth Avenue Elementary School,health_center,FQHC,981 E 41st St,Los Angeles,90011-2753,,-118.25771802,34.00991231,36.0,21.6,21.6,False,True,False,HRSA
+1,ROADS Community Clinic - Lynwood,health_center,FQHC,3737 Martin Luther King Jr Blvd STE 402,Lynwood,90262-3533,,-118.20069308,33.9287314,100.0,60.0,60.0,False,True,False,HRSA
+1,Wesley Health Centers- Health and Wellness Center,health_center,FQHC,45104 10Th Street West,Lancaster,93534-2310,,-118.1481191,34.70292228,100.0,60.0,60.0,False,True,False,HRSA
+1,"AltaMed Dental Group - Westlake, 3rd Street",health_center,FQHC,"2100 W 3rd St, Suite 220",Los Angeles,90057-1993,,-118.27340391,34.06308023,100.0,60.0,60.0,False,True,False,HRSA
+5,SCFHC - Mobile Unit 2,health_center,FQHC,2417 W Whittier Blvd,Montebello,90640-3040,,-118.12792257,34.01411797,70.0,42.0,42.0,False,True,False,HRSA
+1,Wesley Health and Wellness,health_center,FQHC,45104 10Th Street West,Lancaster,93534-2310,,-118.1481191,34.70292228,100.0,60.0,60.0,False,True,False,HRSA
+1,JWCH Institute Corporate Headquarters,health_center,FQHC,5650 Jillson St,Commerce,90040-1482,,-118.15634066,34.00009211,0.0,0.0,0.0,False,True,False,HRSA
+1,BHS - Crenshaw Health Center,health_center,FQHC,3850 Crenshaw Blvd,Los Angeles,90008-1821,,-118.33484477,34.01602251,40.0,24.0,24.0,False,True,False,HRSA
+1,BeverlyCare - Pediatric Center,health_center,FQHC,"101 E Beverly Blvd, Ste 301",Montebello,90640-4316,,-118.09844006,34.01556205,100.0,60.0,60.0,False,True,False,HRSA
+1,"Unicare Community Health Center, Inc. - Pomona",health_center,FQHC,1501 E Holt Ave,Pomona,91767-5823,,-117.72060264,34.06319795,100.0,60.0,60.0,False,True,False,HRSA
+5,"Central City Community Health Center, Inc.- Mobile 3",health_center,FQHC,4126 Maine Ave,Baldwin Park,91706-3306,,-117.96037872,34.08759809,52.5,31.5,31.5,False,True,False,HRSA
+1,SCHG Owensmouth Clinic,health_center,FQHC,6800 North Owensmouth Avenue,Canoga Park,91303,,-118.60153488,34.194132,100.0,60.0,60.0,False,True,False,HRSA
+1,APHCV-Los Feliz Health Center,health_center,FQHC,1530 Hillhurst Ave,Los Angeles,90027-5516,,-118.28738953,34.0989241,100.0,60.0,60.0,False,True,False,HRSA
+1,AltaMed Behavioral Health at Nimitz Middle School,health_center,FQHC,6021 Carmelita Ave,Huntington Park,90255-3320,,-118.19705542,33.98551745,45.0,27.0,27.0,False,True,False,HRSA
+1,Venice Family Clinic - Robert Levine Family Health Center,health_center,FQHC,905 East Venice Boulevard,Venice,90291,,-118.45440901,33.99331736,100.0,60.0,60.0,False,True,False,HRSA
+1,SJCH Rolland Curtis Gardens Health Center,health_center,FQHC,1060 Exposition Blvd,Los Angeles,90007-4242,,-118.29381384,34.0181562,100.0,60.0,60.0,False,True,False,HRSA
+1,Saban Community Clinic,health_center,FQHC,8405 West Beverly Boulevard,Los Angeles,90048,,-118.37338945,34.07606908,100.0,60.0,60.0,False,True,False,HRSA
+5,UMMA Health Dental Mobile Unit,health_center,FQHC,7821 South Avalon Boulevard,Los Angeles,90003,,-118.26516651,33.9677857,28.0,16.8,16.8,False,True,False,HRSA
+1,CMOAR - Instituto de Educacion Popular,health_center,FQHC,1565 W 14th St,Los Angeles,90015-2703,,-118.27746461,34.04283215,40.0,24.0,24.0,False,True,False,HRSA
+1,APHCV - Belmont Health Center,health_center,FQHC,180 Union Pl,Los Angeles,90026-5715,,-118.26536969,34.06195957,90.0,54.0,54.0,False,True,False,HRSA
+1,Pacoima Women's Health Center,health_center,FQHC,12759 Van Nuys Blvd,Pacoima,91331-1627,,-118.41110944,34.27414678,97.5,58.5,58.5,False,True,False,HRSA
+1,"JWCH Institute, Inc., Mini House Residential Treatment",health_center,FQHC,303 E 52nd St,Los Angeles,90011-4513,,-118.2699509,33.9952843,100.0,60.0,60.0,False,True,False,HRSA
+1,Mission City Community Network- Sepulveda,health_center,FQHC,8527 Sepulveda Blvd,North Hills,91343-5824,,-118.46776826,34.22543799,100.0,60.0,60.0,False,True,False,HRSA
+1,AltaMed - PACE Inglewood,health_center,FQHC,3310 W Century Blvd,Inglewood,90303-1305,,-118.32896738,33.94460823,100.0,60.0,60.0,False,True,False,HRSA
+1,Baldwin Park Health Center,health_center,FQHC,3940 Maine Ave,Baldwin Park,91706-4220,,-117.96193239,34.08441339,100.0,60.0,60.0,False,True,False,HRSA
+1,SJCH Washington High School,health_center,FQHC,1555 W 110th St,Los Angeles,90047-4912,,-118.30261283,33.9355427,90.0,54.0,54.0,False,True,False,HRSA
+1,UMMA Community Clinic,health_center,FQHC,711 W Florence Ave,Los Angeles,90044-6105,,-118.28641002,33.97467026,100.0,60.0,60.0,False,True,False,HRSA
+5,Northeast Community Clinic Mobile Dental Unit,health_center,FQHC,200 E Anaheim St,Wilmington,90744-4516,,-118.260893,33.78003279,70.0,42.0,42.0,False,True,False,HRSA
+1,Corporate Office,health_center,FQHC,2700 S Grand Ave,Los Angeles,90007-3301,,-118.27299571,34.02526138,0.0,0.0,0.0,False,True,False,HRSA
+1,AltaMed Pharmacy - Goodrich,health_center,FQHC,972 Goodrich Blvd,Commerce,90022-4114,,-118.1545771,34.0179389,100.0,60.0,60.0,False,True,False,HRSA
+1,SJCH COMPTON CLINIC,health_center,FQHC,2115 N Wilmington Ave,Compton,90222-2030,,-118.23919401,33.91197907,100.0,60.0,60.0,False,True,False,HRSA
+1,Community Medical Wellness Centers USA,health_center,FQHC,1360 E Anaheim St STE 207-209,Long Beach,90813-5514,,-118.17444004,33.78258252,100.0,60.0,60.0,False,True,False,HRSA
+1,Van Nuys Women's & Reproductive Health Center Suite 306,health_center,FQHC,14624 Sherman Way STE 306,Van Nuys,91405-2288,,-118.45172395,34.20115251,100.0,60.0,60.0,False,True,False,HRSA
+1,Garfield Health Center Atlantic,health_center,FQHC,701 S Atlantic Blvd STE 200,Monterey Park,91754-3866,,-118.13634839,34.05382447,100.0,60.0,60.0,False,True,False,HRSA
+1,3CCC-Olympic Admin,health_center,FQHC,3000 W Olympic Blvd STE 303,Los Angeles,90006-6512,,-118.30033496,34.05261249,0.0,0.0,0.0,False,True,False,HRSA
+1,Cali Med Health Center Rosemead,health_center,FQHC,"9014 Garvey Ave, #I",Rosemead,91770-3335,,-118.07300819,34.06254689,100.0,60.0,60.0,False,True,False,HRSA
+1,Universal Community Health Center - O'Neill,health_center,FQHC,1919 S San Pedro St,Los Angeles,90011-1121,,-118.2578854,34.02700909,100.0,60.0,60.0,False,True,False,HRSA
+1,"JWCH Institute, Inc. (Mini Twelve Step House)",health_center,FQHC,5132 S San Pedro St,Los Angeles,90011-4532,,-118.27010831,33.99550373,0.0,0.0,0.0,False,True,False,HRSA
+1,Wellness Center at Jefferson High School,health_center,FQHC,3410 Hooper Ave,Los Angeles,90011-2161,,-118.25212016,34.01249427,100.0,60.0,60.0,False,True,False,HRSA
+1,Complete Care Community Health Center-Sherman Oaks 2,health_center,FQHC,"4849 Van Nuys Blvd, Ste 102",Sherman Oaks,91403-2117,,-118.44873178,34.15911081,100.0,60.0,60.0,False,True,False,HRSA
+1,WMCHC-Dental,health_center,FQHC,1828 E Cesar E Chavez Ave,Los Angeles,90033-2400,,-118.21555042,34.0502402,100.0,60.0,60.0,False,True,False,HRSA
+1,"JWCH Institute, Inc. Medical Clinic / Weingart Center",health_center,FQHC,522 S San Pedro St,Los Angeles,90013-2102,,-118.24421703,34.0436672,100.0,60.0,60.0,False,True,False,HRSA
+1,CSC Community Health Center - San Gabriel Valley - STE 202,health_center,FQHC,320 S Garfield Ave STE 202,Alhambra,91801-3887,,-118.12451465,34.0918411,100.0,60.0,60.0,False,True,False,HRSA
+5,"SFV Health Center, Inc. dba Elevate Health Center - Mobile Unit 1",health_center,FQHC,9375 San Fernando Rd,Sun Valley,91352-1428,,-118.3936237,34.23909617,70.0,42.0,42.0,False,True,False,HRSA
+1,"Central City Community Health Center, Inc. - Administrative Site",health_center,FQHC,2019 Saturn St,Monterey Park,91755-7415,,-118.11678017,34.03836598,0.0,0.0,0.0,False,True,False,HRSA
+1,AltaMed - Dental,health_center,FQHC,1855 N Fair Oaks Ave,Pasadena,91103-1620,,-118.15077449,34.17784512,100.0,60.0,60.0,False,True,False,HRSA
+1,"Unicare Community Health Center, Inc. - Lincoln Heights",health_center,FQHC,2409 N Broadway,Los Angeles,90031-2218,,-118.21659824,34.07365928,100.0,60.0,60.0,False,True,False,HRSA
+1,CNHF - Whittier Clinic,health_center,FQHC,12474 Washington Blvd,Whittier,90602-1005,,-118.04511615,33.96783851,100.0,60.0,60.0,False,True,False,HRSA
+1,CNHF - Atlantic Clinic,health_center,FQHC,5601 Atlantic Ave,Long Beach,90805-4710,,-118.18506217,33.8584343,100.0,60.0,60.0,False,True,False,HRSA
+1,Unicare Community Health Center - Pacoima,health_center,FQHC,13563 Van Nuys Blvd,Pacoima,91331-3029,,-118.42877556,34.26126153,100.0,60.0,60.0,False,True,False,HRSA
+1,Wesley Health Centers (Corner of Hope),health_center,FQHC,500 S San Pedro St,Los Angeles,90013-2102,,-118.24401226,34.04396475,100.0,60.0,60.0,False,True,False,HRSA
+1,"Comprehensive Community Health Centers, Inc-Highland Park",health_center,FQHC,5059 York Blvd,Los Angeles,90042-1713,,-118.20514611,34.12120695,100.0,60.0,60.0,False,True,False,HRSA
+1,Clinica Romero - San Fernando Valley,health_center,FQHC,6330 Van Nuys Blvd UNIT A,Van Nuys,91401-2610,,-118.44869247,34.18545467,100.0,60.0,60.0,False,True,False,HRSA
+1,JWCH Medical Clinic @ Abbey Apartments,health_center,FQHC,625 S San Pedro St,Los Angeles,90014-2424,,-118.24587573,34.04158455,40.0,24.0,24.0,False,True,False,HRSA
+1,My Friend's Place - CHLA,health_center,FQHC,5850 Hollywood Blvd,Los Angeles,90028-5611,,-118.31716474,34.10166544,72.5,43.5,43.5,False,True,False,HRSA
+1,The Achievable Foundation Administrative Office - CP,health_center,FQHC,"100 Corporate Pointe, Ste 270",Culver City,90230-8735,,-118.38153188,33.98785164,0.0,0.0,0.0,False,True,False,HRSA
+1,Venice Family Clinic at The People Concern Annenberg Access Center,health_center,FQHC,503 Olympic Blvd,Santa Monica,90401,,-118.48789601,34.01406624,55.0,33.0,33.0,False,True,False,HRSA
+1,503 - Administrative Site,health_center,FQHC,503 S Atlantic Blvd,Los Angeles,90022-2621,,-118.15536645,34.02698149,0.0,0.0,0.0,False,True,False,HRSA
+1,"AltaMed Medical Group: El Monte, Santa Anita",health_center,FQHC,"3208 Santa Anita Ave, Ste 200",El Monte,91733-1304,,-118.0425093,34.06633354,95.0,57.0,57.0,False,True,False,HRSA
+1,Northeast Community Clinic Mobile Medical Van,health_center,FQHC,5820 N Figueroa St,Los Angeles,90042-4228,,-118.19127827,34.11031779,50.0,30.0,30.0,False,True,False,HRSA
+1,BHS - Health Center for Women,health_center,FQHC,"12954 Hawthorne Blvd, Ste 100",Hawthorne,90250-4418,,-118.35244241,33.91448744,100.0,60.0,60.0,False,True,False,HRSA
+1,AltaMed Daniel Lara HIV Clinic - East LA,health_center,FQHC,5427 Whittier Boulevard,Los Angeles,90022-4101,,-118.15343649,34.01961197,100.0,60.0,60.0,False,True,False,HRSA
+1,Buddhist Tzu Chi Medical Foundation - Administrative Site,health_center,FQHC,9620 Flair Dr,El Monte,91731-3005,,-118.05940763,34.07202183,0.0,0.0,0.0,False,True,False,HRSA
+1,CSC - Community Health Center Chinatown,health_center,FQHC,711 W College St STE M38,Los Angeles,90012-1163,,-118.24138236,34.06541119,100.0,60.0,60.0,False,True,False,HRSA
+1,JWCH Medical Clinic at Downtown Women's Center,health_center,FQHC,442 S San Pedro St,Los Angeles,90013-2132,,-118.24356257,34.04473677,44.0,26.4,26.4,False,True,False,HRSA
+1,AltaMed Medical Group: Florence-Firestone,health_center,FQHC,1542 East Florence Avenue,Los Angeles,90001-2536,,-118.24609843,33.97472881,95.0,57.0,57.0,False,True,False,HRSA
+1,Wilmington Community Clinic,health_center,FQHC,1891 N Gaffey St STE 234,San Pedro,90731-1270,,-118.29319283,33.76248905,0.0,0.0,0.0,False,True,False,HRSA
+1,AltaMed PACE - El Monte,health_center,FQHC,10420 Valley Blvd STE A,El Monte,91731-2402,,-118.0458971,34.07648184,100.0,60.0,60.0,False,True,False,HRSA
+1,All For Health 1300 Central,health_center,FQHC,1300 South Central Avenue,Glendale,91204-2506,,-118.2577818,34.12966368,100.0,60.0,60.0,False,True,False,HRSA
+1,"AltaMed Medical and Dental Group: East Los Angeles, 1st Street",health_center,FQHC,2219 E 1st St,Los Angeles,90033-3901,,-118.21144647,34.04445216,97.5,58.5,58.5,False,True,False,HRSA
+1,Universal Community Health Center - Beverly 2,health_center,FQHC,5435 E Beverly Blvd,Los Angeles,90022-2207,,-118.14837123,34.02911693,0.0,0.0,0.0,False,True,False,HRSA
+5,Mission City Community Network - Mobile-San Gabriel Valley,health_center,FQHC,1818 N Orange Grove Ave,Pomona,91767-3028,,-117.74890112,34.07703048,28.0,16.8,16.8,False,True,False,HRSA
+1,ChapCare by  AltaMed Medical and Dental Group - Pasadena Fair Oaks,health_center,FQHC,1855 N Fair Oaks Ave,Pasadena,91103-1620,,-118.15077449,34.17784512,95.0,57.0,57.0,False,True,False,HRSA
+1,CNHF - Wilshire Clinic B,health_center,FQHC,"1245 Wilshire Blvd, Ste 715",Los Angeles,90017-4807,,-118.26610872,34.05362322,100.0,60.0,60.0,False,True,False,HRSA
+1,AltaMed Warehouse - Commerce,health_center,FQHC,5500 Union Pacific Ave,Commerce,90022-5139,,-118.15424367,34.0128803,0.0,0.0,0.0,False,True,False,HRSA
+1,PEDIATRIC HEALTH & WIC CENTER,health_center,FQHC,7138 Van Nuys Blvd,Van Nuys,91405-3005,,-118.44872927,34.20028561,97.5,58.5,58.5,False,True,False,HRSA
+1,Angeles Community Health Center - Bell,health_center,FQHC,4750 Gage Ave,Bell Gardens,90201-1351,,-118.1807211,33.97730968,100.0,60.0,60.0,False,True,False,HRSA
+5,Yehowa Medical Services  -  Mobile Unit  #3,health_center,FQHC,5720 Imperial Hwy,South Gate,90280-7518,,-118.16900496,33.92919999,28.0,16.8,16.8,False,True,False,HRSA
+1,"Center for Family Health & Education, Inc. dba Priority Care Medical Group Long Beach 2",health_center,FQHC,306 E Pacific Coast Hwy,Long Beach,90806-6259,,-118.18856237,33.7895755,100.0,60.0,60.0,False,True,False,HRSA
+1,Complete Care Community Health Center - N. Vermont Avenue,health_center,FQHC,1300 N Vermont Ave STE 606,Los Angeles,90027-6088,,-118.29168323,34.09605924,100.0,60.0,60.0,False,True,False,HRSA
+1,SCMC Long Beach,health_center,FQHC,1627 East Anaheim Street,Long Beach,90813-3809,,-118.17129707,33.78262347,100.0,60.0,60.0,False,True,False,HRSA
+1,Children's Hospital Los Angeles - Beachwood House,health_center,FQHC,2471 N Beachwood Dr,Los Angeles,90068-3004,,-118.32153573,34.11492708,40.0,24.0,24.0,False,True,False,HRSA
+1,Tri-State Community Healthcare Center,health_center,FQHC,4137 Verdugo Rd,Los Angeles,90065-3820,,-118.23197794,34.12616059,100.0,60.0,60.0,False,True,False,HRSA
+1,Venice Family Clinic - Inglewood Health Center,health_center,FQHC,1091 S La Brea Ave,Inglewood,90301-3817,,-118.35275933,33.94926501,100.0,60.0,60.0,False,True,False,HRSA
+1,NORWALK REGIONAL HEALTH CENTER,health_center,FQHC,12360 Firestone Blvd,Norwalk,90650-4324,,-118.06986573,33.90617725,100.0,60.0,60.0,False,True,False,HRSA
+1,"All for Health, Health for All",health_center,FQHC,519 E Broadway,Glendale,91205-1110,,-118.24922891,34.1463707,100.0,60.0,60.0,False,True,False,HRSA
+1,FHCCGLA Downey Family  Medical Center,health_center,FQHC,12113 Woodruff Ave,Downey,90241-5605,,-118.11752155,33.92389948,100.0,60.0,60.0,False,True,False,HRSA
+1,ROADS Community Clinic - Compton,health_center,FQHC,121 S Long Beach Blvd,Compton,90221-3423,,-118.20800394,33.89489529,100.0,60.0,60.0,False,True,False,HRSA
+1,AltaMed PACE  -  Sunland,health_center,FQHC,8800 West Foothill Boulevard,Sunland,91040,,-118.32464734,34.26085714,100.0,60.0,60.0,False,True,False,HRSA
+1,Eisner Health at Sherman Oaks Dental,health_center,FQHC,15477 Ventura Blvd UNIT LOWER,Sherman Oaks,91403-3006,,-118.47122864,34.15468022,100.0,60.0,60.0,False,True,False,HRSA
+1,UMMA Health Vermont,health_center,FQHC,8114 S Vermont Ave,Los Angeles,90044-3536,,-118.29145199,33.96496779,100.0,60.0,60.0,False,True,False,HRSA
+1,"Triangle Square, First Floor Mental Health Office",health_center,FQHC,1602 Ivar Ave,Los Angeles,90028-6353,,-118.32812315,34.10013356,50.0,30.0,30.0,False,True,False,HRSA
+1,Tarzana Treatment Centers-Palmdale II,health_center,FQHC,1037 E Palmdale Blvd,Palmdale,93550-4786,,-118.11046583,34.57966224,100.0,60.0,60.0,False,True,False,HRSA
+5,Universal Community Health Center - Quincy,health_center,FQHC,900 E 33rd St,Los Angeles,90011,,-118.26010185,34.01424715,56.7,34.0,34.0,False,True,False,HRSA
+5,AltaMed Medical Group - Mobile Van,health_center,FQHC,5427 Whittier Boulevard,Los Angeles,90022-4101,,-118.15343649,34.01961197,35.0,21.0,21.0,False,True,False,HRSA
+2,AltaMed Behavioral Health at Johnnie Cochran Jr. Middle School,health_center,FQHC,4066 W Johnnie Cochran Vis,Los Angeles,90019-6025,,-118.32666998,34.041764,21.6,13.0,13.0,False,True,False,HRSA
+1,APLA Health-Olympic #310,health_center,FQHC,5901 W Olympic Blvd STE 310,Los Angeles,90036-4664,,-118.36031251,34.05763719,100.0,60.0,60.0,False,True,False,HRSA
+1,Via Care Los Angeles Trade Tech College,health_center,FQHC,400 W Washington Blvd,Los Angeles,90015-4108,,-118.26971135,34.03320729,100.0,60.0,60.0,False,True,False,HRSA
+1,LACHC Street Team Admin at TPC,health_center,FQHC,627 San Julian St,Los Angeles,90014-2411,,-118.24669162,34.04224605,0.0,0.0,0.0,False,True,False,HRSA
+1,T.H.E. Health and Wellness Center at Crenshaw High School,health_center,FQHC,3206 W 50th St,Los Angeles,90043-4872,,-118.327608,33.9981333,90.0,54.0,54.0,False,True,False,HRSA
+1,Wesley Health Centers - Hacienda Heights,health_center,FQHC,15898 Gale Ave,Hacienda Heights,91745-1601,,-117.96128222,34.01025686,100.0,60.0,60.0,False,True,False,HRSA
+1,APLA Health - 3741 S. La Brea,health_center,FQHC,3741 S La Brea Ave,Los Angeles,90016-5309,,-118.35560465,34.01880274,100.0,60.0,60.0,False,True,False,HRSA
+1,HCHC-El Sereno,health_center,FQHC,3301 N Eastern Ave,Los Angeles,90032-1931,,-118.17807636,34.08376534,87.5,52.5,52.5,False,True,False,HRSA
+1,ARROYO VISTA FAMILY HEALTH CENTER  ~  El Sereno Huntington Dr.,health_center,FQHC,4837 Huntington Dr N,Los Angeles,90032-1981,,-118.1788723,34.0860624,100.0,60.0,60.0,False,True,False,HRSA
+1,AltaMed Administration Building,health_center,FQHC,455 W Montana St,Pasadena,91103-1327,,-118.16016264,34.18087417,0.0,0.0,0.0,False,True,False,HRSA
+1,"ChapCare by AltaMed Medical Group  -  El Monte, Vacco",health_center,FQHC,10408 Vacco St,South El Monte,91733-3350,,-118.04432068,34.04729261,95.0,57.0,57.0,False,True,False,HRSA
+1,Via Care Tweedy Health Center,health_center,FQHC,4476 Tweedy Blvd,South Gate,90280-6359,,-118.19310913,33.94279434,100.0,60.0,60.0,False,True,False,HRSA
+1,Northeast Community Clinic,health_center,FQHC,2822 E Florence Ave,Huntington Park,90255-5749,,-118.21913762,33.97355731,100.0,60.0,60.0,False,True,False,HRSA
+1,SCFHC Vision Center,health_center,FQHC,4411 S Central Ave,Los Angeles,90011-3629,,-118.2565137,34.00352551,100.0,60.0,60.0,False,True,False,HRSA
+1,SJCH Leavey Community Clinic,health_center,FQHC,3628 E Imperial Hwy STE 301,Lynwood,90262-2646,,-118.20441598,33.93073015,100.0,60.0,60.0,False,True,False,HRSA
+1,CLINCA MSR OSCAR A. ROMERO-NE,health_center,FQHC,2032 Marengo St,Los Angeles,90033-1319,,-118.20733758,34.05657482,100.0,60.0,60.0,False,True,False,HRSA
+1,Wesley Health Centers - Michael Antonovich Dental Clinic,health_center,FQHC,1845 N Fair Oaks Ave STE 1101,Pasadena,91103-1620,,-118.15079745,34.17780501,100.0,60.0,60.0,False,True,False,HRSA
+1,Venice Family Clinic - Carole Keen Carson Wellness Center,health_center,FQHC,270 E 223rd St,Carson,90745-3804,,-118.27266496,33.82416359,90.0,54.0,54.0,False,True,False,HRSA
+1,"Center for Family Health & Education, Inc. dba Priority Care Medical Group - Long Beach 1",health_center,FQHC,455 W Willow St,Long Beach,90806-2843,,-118.19731718,33.80447811,100.0,60.0,60.0,False,True,False,HRSA
+1,VALLEY COMMUNITY HEALTHCARE,health_center,FQHC,6801 North Coldwater Canyon Avenue,North Hollywood,91605,,-118.41381931,34.19443714,100.0,60.0,60.0,False,True,False,HRSA
+1,The Center at Blessed Sacrament,health_center,FQHC,6636 Selma Ave,Los Angeles,90028-7115,,-118.3344856,34.09970131,40.0,24.0,24.0,False,True,False,HRSA
+5,The ROADS Foundation - ROADS Mobile 2,health_center,FQHC,4800 E Los Coyotes Diagonal,Long Beach,90815-2897,,-118.13778597,33.79307067,70.0,42.0,42.0,False,True,False,HRSA
+1,CMWC - Palo Verde,health_center,FQHC,3325 Palo Verde Ave STE 208,Long Beach,90808-4132,,-118.10787507,33.81701249,100.0,60.0,60.0,False,True,False,HRSA
+1,NEVHC Santa Clarita Health Center,health_center,FQHC,18533 Soledad Canyon Rd,Canyon Country,91351-3722,,-118.45646551,34.41653922,100.0,60.0,60.0,False,True,False,HRSA
+1,BeverlyCare - Administration,health_center,FQHC,101 E Beverly Blvd STE 104A,Montebello,90640-4300,,-118.09838977,34.01556096,0.0,0.0,0.0,False,True,False,HRSA
+1,Los Angeles Christian Health Centers at Pico Aliso,health_center,FQHC,1625 E 4th St,Los Angeles,90033-4201,,-118.22201848,34.04297519,100.0,60.0,60.0,False,True,False,HRSA
+1,Mission City Community Network - Wilshire,health_center,FQHC,"3660 Wilshire Blvd, Ste 102",Los Angeles,90010-2716,,-118.3049803,34.06169139,100.0,60.0,60.0,False,True,False,HRSA
+1,501 Supportive Services Center,health_center,FQHC,501 South Atlantic Boulevard,Los Angeles,90022-2621,,-118.15531111,34.02702212,100.0,60.0,60.0,False,True,False,HRSA
+1,Wilmington Family Health Center,health_center,FQHC,200 E Anaheim St,Wilmington,90744-4516,,-118.260893,33.78003279,100.0,60.0,60.0,False,True,False,HRSA
+1,"Benevolence industries, Inc. - Compton",health_center,FQHC,920 N Long Beach Blvd STE 1,Compton,90221-2259,,-118.2082376,33.90206385,100.0,60.0,60.0,False,True,False,HRSA
+1,JWCH Medical Clinic - Lynwood,health_center,FQHC,3591 E Imperial Hwy,Lynwood,90262-2654,,-118.20554444,33.93045916,100.0,60.0,60.0,False,True,False,HRSA
+5,"Tzu Chi Mobile Unit, Vision",health_center,FQHC,10414 Vacco St,South El Monte,91733-3350,,-118.04465448,34.04733168,28.0,16.8,16.8,False,True,False,HRSA
+1,TL Health Care Foundation,health_center,FQHC,"1418 S San Gabriel Blvd, Ste B",San Gabriel,91776-4605,,-118.09073542,34.08253781,100.0,60.0,60.0,False,True,False,HRSA
+1,NORTHEAST COMMUNITY CLINIC,health_center,FQHC,"1414 S Grand Ave, Ste 456",Los Angeles,90015-3071,,-118.26569993,34.03663977,100.0,60.0,60.0,False,True,False,HRSA
+5,SUD-MH  Medical Mobile Unit,health_center,FQHC,"43322 Gingham Ave, Ste 104",Lancaster,93535-4577,,-118.12226436,34.67014066,56.0,33.6,33.6,False,True,False,HRSA
+1,All for Health-1310 S Central,health_center,FQHC,1310 S Central Ave,Glendale,91204-2506,,-118.25778038,34.12940841,100.0,60.0,60.0,False,True,False,HRSA
+1,AltaMed Medical and Dental Group  -  Boyle Heights,health_center,FQHC,3945 Whittier Boulevard,Los Angeles,90023-2440,,-118.18771035,34.02394496,100.0,60.0,60.0,False,True,False,HRSA
+1,Yehowa Medical Services - Wilmington,health_center,FQHC,1037 East Pacific Coast Highway,Wilmington,90744-2726,,-118.24956645,33.79087558,100.0,60.0,60.0,False,True,False,HRSA
+1,Centro Medico Community Clinic- Avalon,health_center,FQHC,"11900 Avalon Blvd, Suite 100",Los Angeles,90061-2867,,-118.26516408,33.9245285,100.0,60.0,60.0,False,True,False,HRSA
+1,AltaMed PACE - Lynwood,health_center,FQHC,3820 Martin Luther King Jr Blvd,Lynwood,90262-3625,,-118.19836459,33.92780645,100.0,60.0,60.0,False,True,False,HRSA
+1,JWCH MEDICAL CLINIC @ WEINGART,health_center,FQHC,515 E 6th St,Los Angeles,90021-1009,,-118.24490485,34.04207095,100.0,60.0,60.0,False,True,False,HRSA
+1,"ChapCare by AltaMed General Pediatrics and Dental Group  -  Pasadena, Lincoln",health_center,FQHC,2055 Lincoln Ave,Pasadena,91103-1324,,-118.15968059,34.18113707,95.0,57.0,57.0,False,True,False,HRSA
+1,Clinica Romero - Montebello,health_center,FQHC,540 N Montebello Blvd STE D,Montebello,90640-3662,,-118.10547751,34.01857622,100.0,60.0,60.0,False,True,False,HRSA
+1,Eisner Health - Women's Health Center,health_center,FQHC,1513 S Grand Ave STE 220,Los Angeles,90015-3075,,-118.2662777,34.03589286,100.0,60.0,60.0,False,True,False,HRSA
+1,JWCH Medical Clinic @ Charles Cobb Hotel,health_center,FQHC,521 S San Pedro St,Los Angeles,90013-2148,,-118.24439247,34.04351314,100.0,60.0,60.0,False,True,False,HRSA
+1,"El Proyecto del Barrio, Inc., Esperanza Clinic",health_center,FQHC,"9140 Van Nuys Blvd, Ste 207",Panorama City,91402-6763,,-118.4502215,34.23659983,100.0,60.0,60.0,False,True,False,HRSA
+1,CNHF - Grand Clinic,health_center,FQHC,2614 S Grand Ave,Los Angeles,90007-2607,,-118.27253521,34.02599136,100.0,60.0,60.0,False,True,False,HRSA
+1,Beverly Care-Family Care Center,health_center,FQHC,101 E Beverly Blvd STE 303,Montebello,90640-4316,,-118.09844006,34.01556205,100.0,60.0,60.0,False,True,False,HRSA
+1,S. Mark Taper Foundation Health Center,health_center,FQHC,6043 Hollywood Blvd,Los Angeles,90028-5411,,-118.32156607,34.10168229,100.0,60.0,60.0,False,True,False,HRSA
+1,The Children's Clinic at the Long Beach Multiservice Center,health_center,FQHC,1301 W 12th St,Long Beach,90813-2720,,-118.20903701,33.78157682,95.0,57.0,57.0,False,True,False,HRSA
+1,CSC- Community Health Center - Monterey Park Clinic,health_center,FQHC,855 S Atlantic Blvd,Monterey Park,91754-4735,,-118.13789427,34.05123849,100.0,60.0,60.0,False,True,False,HRSA
+1,Beverly Care- Women's Health Center,health_center,FQHC,1920 W Whittier Blvd,Montebello,90640-4009,,-118.12221432,34.01311164,100.0,60.0,60.0,False,True,False,HRSA
+1,AltaMed PACE - Compton,health_center,FQHC,2616 E Alondra Blvd,Compton,90221-4229,,-118.19494427,33.88872948,100.0,60.0,60.0,False,True,False,HRSA
+5,"T.H.E. Clinic, Inc. - Western",health_center,FQHC,3834 South Western Avenue,Los Angeles,90062-1199,,-118.30887855,34.01633335,35.0,21.0,21.0,False,True,False,HRSA
+1,Tri-State Community Healthcare Center,health_center,FQHC,4137 Verdugo Rd,Los Angeles,90065-3820,,-118.23197794,34.12616059,100.0,60.0,60.0,False,True,False,HRSA
+1,Community Medical Wellness Centers USA - Suite 104-105,health_center,FQHC,1360 E Anaheim St,Long Beach,90813-5514,,-118.17444112,33.78257204,100.0,60.0,60.0,False,True,False,HRSA
+1,Tarzana Treatment Centers-Palmdale,health_center,FQHC,320 E Palmdale Blvd,Palmdale,93550-4598,,-118.12396966,34.57975357,100.0,60.0,60.0,False,True,False,HRSA
+1,Tri-State Community Healthcare Center,health_center,FQHC,"1532 San Bernardino Ave, Ste A2",Pomona,91767-3559,,-117.7200926,34.07586448,100.0,60.0,60.0,False,True,False,HRSA
+1,Tri-State Community Healthcare Center,health_center,FQHC,4141 1/2 Verdugo Rd,Los Angeles,90065-3820,,-118.2320041,34.12626063,0.0,0.0,0.0,False,True,False,HRSA
+1,AMH Comprehensive Medical Centers - Alvarado,health_center,FQHC,937 S Alvarado St STE 1D,Los Angeles,90006-3024,,-118.27947308,34.0523335,100.0,60.0,60.0,False,True,False,HRSA
+1,The Vasek Polak Children's Clinic Family Health Center,health_center,FQHC,1057 Pine Ave,Long Beach,90813-3118,,-118.19241746,33.78011657,100.0,60.0,60.0,False,True,False,HRSA
+5,Venice Family Clinic - Dr. Terri Brehove Mobile Clinic,health_center,FQHC,8933 S La Cienega Blvd,Inglewood,90301-4401,,-118.37009654,33.95508213,52.5,31.5,31.5,False,True,False,HRSA
+1,Serenity Atlantic Clinic,health_center,FQHC,780 Atlantic Ave,Long Beach,90813-4565,,-118.18501624,33.77633189,100.0,60.0,60.0,False,True,False,HRSA
+1,Wesley Health Centers- Bell Gardens Dental,health_center,FQHC,6336 East Florence Avenue,Bell Gardens,90201,,-118.15185919,33.96542946,100.0,60.0,60.0,False,True,False,HRSA
+1,Complete Care Community Health Center--Sherman Oaks,health_center,FQHC,"4910 Van Nuys Blvd, Ste 303",Sherman Oaks,91403-1768,,-118.44867755,34.15978698,100.0,60.0,60.0,False,True,False,HRSA
+5,AAA Mobile Unit,health_center,FQHC,7451 Lankershim Blvd,North Hollywood,91605-2803,,-118.38781462,34.20622298,28.0,16.8,16.8,False,True,False,HRSA
+1,Westmont Health Center,health_center,FQHC,1704 W Manchester Ave,Los Angeles,90047-3063,,-118.3070368,33.95995122,100.0,60.0,60.0,False,True,False,HRSA
+1,"MISSION CITY COMMUNITY NETWORK, INC.",health_center,FQHC,15206 Parthenia St,North Hills,91343-5305,,-118.4635587,34.22817954,90.0,54.0,54.0,False,True,False,HRSA
+1,EAST VALLEY COMMUNITY HEALTH CTR,health_center,FQHC,420 Glendora Avenue,West Covina,91790-3001,,-117.92516961,34.06753395,100.0,60.0,60.0,False,True,False,HRSA
+1,East Valley Community Health Center Family Resource Center Dental & Vision,health_center,FQHC,17800 Renault St,La Puente,91744-5333,,-117.91327133,34.01405402,75.0,45.0,45.0,False,True,False,HRSA
+1,Angeles Community Health Center - 7th Street - Fl 1,health_center,FQHC,1919 W 7th St,Los Angeles,90057-4103,,-118.27514232,34.05572419,100.0,60.0,60.0,False,True,False,HRSA
+1,VCC: Torrance Pediatrics & Family Medicine,health_center,FQHC,2228 Sepulveda Blvd,Torrance,90501-5301,,-118.32100558,33.82033348,100.0,60.0,60.0,False,True,False,HRSA
+1,Benevolence Health Center,health_center,FQHC,"611 E Imperial Hwy, Ste 107",Los Angeles,90059-2359,,-118.26466494,33.93107745,100.0,60.0,60.0,False,True,False,HRSA
+1,The Virgil,health_center,FQHC,137 N Virgil Ave,Los Angeles,90004-4811,,-118.2868396,34.0745973,100.0,60.0,60.0,False,True,False,HRSA
+1,ARROYO VISTA FAMILY HEALTH CENTER ~ El Sereno Valley,health_center,FQHC,4815 Valley Blvd STE C,Los Angeles,90032-3300,,-118.1795587,34.06651585,100.0,60.0,60.0,False,True,False,HRSA
+1,AMH Comprehensive Medical Centers - Administrative - Ste B,health_center,FQHC,206 S Atlantic Blvd STE B,East Los Angeles,90022-1702,,-118.15096358,34.03445611,0.0,0.0,0.0,False,True,False,HRSA
+1,"Unicare Community Health Center, Inc. - Westlake 2.0",health_center,FQHC,741 S Alvarado St,Los Angeles,90057-4021,,-118.27755521,34.05534818,100.0,60.0,60.0,False,True,False,HRSA
+1,CNHF - Norwalk Clinic,health_center,FQHC,"13132 Studebaker Rd, Ste A",Norwalk,90650-2573,,-118.09913333,33.91188004,100.0,60.0,60.0,False,True,False,HRSA
+1,Venice Family Clinic - Sandy Segal Youth Health Center,health_center,FQHC,4401 Elenda Street,Culver City,90230-4182,,-118.401556,34.00735386,76.5,45.9,45.9,False,True,False,HRSA
+1,SAN FERNANDO HEALTH CENTER,health_center,FQHC,1600 San Fernando Rd,San Fernando,91340-3115,,-118.44797684,34.28882164,100.0,60.0,60.0,False,True,False,HRSA
+1,East Valley Community Health Center,health_center,FQHC,1555 S Garey Ave,Pomona,91766-5222,,-117.75117002,34.0431274,100.0,60.0,60.0,False,True,False,HRSA
+1,AltaMed Behavioral Health at South Gate Middle School,health_center,FQHC,4100 Firestone Blvd,South Gate,90280-3218,,-118.19765087,33.95330567,40.5,24.3,24.3,False,True,False,HRSA
+1,AltaMed PACE - East Los Angeles,health_center,FQHC,5425 Pomona Blvd,Los Angeles,90022-1716,,-118.14884279,34.03339815,100.0,60.0,60.0,False,True,False,HRSA
+1,Eisner Health Administrative Site - 1414 S. Grand Ste 140,health_center,FQHC,1414 S Grand Ave STE 140,Los Angeles,90015-3071,,-118.26572416,34.03660942,0.0,0.0,0.0,False,True,False,HRSA
+1,COMMUNITY MEDICINE INC.,health_center,FQHC,"8540 Alondra Blvd, Ste B2",Paramount,90723-5200,,-118.15005448,33.88915054,100.0,60.0,60.0,False,True,False,HRSA
+1,Northeast Community Clinic - Highland Park,health_center,FQHC,5420 N Figueroa St,Los Angeles,90042-4118,,-118.19635075,34.10781474,100.0,60.0,60.0,False,True,False,HRSA
+1,Wilmington Community Clinic @ Wilmington Middle School,health_center,FQHC,1700 Gulf Ave,Wilmington,90744-1311,,-118.27427303,33.79746509,90.0,54.0,54.0,False,True,False,HRSA
+1,Community Medical Wellness Center USA Suite 206 - 209,health_center,FQHC,"1360 E Anaheim St, Ste 206",Long Beach,90813-5517,,-118.17444112,33.78257204,100.0,60.0,60.0,False,True,False,HRSA
+1,AltaMed PACE - Norwalk,health_center,FQHC,11541 Rosecrans Ave,Norwalk,90650-3898,,-118.08761978,33.90226407,100.0,60.0,60.0,False,True,False,HRSA
+1,EVCHC - Palomares SBC,health_center,FQHC,2211 N Orange Grove Ave,Pomona,91767-2319,,-117.74568633,34.08330677,67.5,40.5,40.5,False,True,False,HRSA
+1,APLA Health-David Geffen Center,health_center,FQHC,611 S Kingsley Dr,Los Angeles,90005-2319,,-118.30287384,34.06306409,100.0,60.0,60.0,False,True,False,HRSA
+1,"Center for Family Health & Education, Inc. dba Priority Care Medical Group El Monte 1",health_center,FQHC,3229 Santa Anita Ave,El Monte,91733-1359,,-118.04251131,34.06689136,100.0,60.0,60.0,False,True,False,HRSA
+2,AltaMed Behavioral Health  -  Legacy Senior High STEAM,health_center,FQHC,5225 Tweedy Blvd,South Gate,90280-5332,,-118.17895227,33.94116465,21.6,13.0,13.0,False,True,False,HRSA
+1,Southern California Medical Center,health_center,FQHC,8825 Whittier Blvd,Pico Rivera,90660-2657,,-118.08469341,34.00181614,100.0,60.0,60.0,False,True,False,HRSA
+1,Universal Community Health Center - Beverly 1,health_center,FQHC,5460 E Beverly Blvd,Los Angeles,90022-2208,,-118.14781769,34.02856079,0.0,0.0,0.0,False,True,False,HRSA
+1,BHS Integrated Care Services,health_center,FQHC,15519 Crenshaw Blvd,Gardena,90249,,-118.32659661,33.88982565,100.0,60.0,60.0,False,True,False,HRSA
+1,SJCH Mendez High School Health and Wellness Center,health_center,FQHC,1321 E 1st St,Los Angeles,90033-3217,,-118.22610351,34.04778263,90.0,54.0,54.0,False,True,False,HRSA
+1,CLINICA MSR O.A. ROMERO-ALVARDO,health_center,FQHC,123 S Alvarado St,Los Angeles,90057-2201,,-118.27083494,34.06588963,100.0,60.0,60.0,False,True,False,HRSA
+1,Pomona Admin Site,health_center,FQHC,1460 E Holt Ave,Pomona,91767-5856,,-117.72076902,34.0630208,0.0,0.0,0.0,False,True,False,HRSA
+1,SCFHC- Santa Fe,health_center,FQHC,7300 Santa Fe Ave,Huntington Park,90255-5731,,-118.23020651,33.97357517,100.0,60.0,60.0,False,True,False,HRSA
+1,Eisner Health Mid-Valley,health_center,FQHC,15211 Vanowen St STE 315,Van Nuys,91405-3616,,-118.4642694,34.1939416,100.0,60.0,60.0,False,True,False,HRSA
+1,All For Health - North Hollywood,health_center,FQHC,"5160 Vineland Ave, Ste 109",North Hollywood,91601-3888,,-118.37028781,34.16413606,100.0,60.0,60.0,False,True,False,HRSA
+1,CMWC Cultural Awareness Community Annex,health_center,FQHC,1350 E Anaheim St,Long Beach,90813-3776,,-118.17509357,33.7825689,100.0,60.0,60.0,False,True,False,HRSA
+1,Angeles Community Health Center - Huntington Park,health_center,FQHC,6208 Seville Ave,Huntington Park,90255-2913,,-118.22260061,33.98382405,100.0,60.0,60.0,False,True,False,HRSA
+1,Bell Gardens Family Medical Center,health_center,FQHC,6501 Garfield Ave,Bell Gardens,90201-1805,,-118.14756288,33.97292352,100.0,60.0,60.0,False,True,False,HRSA
+1,BACHC Pharmacy,health_center,FQHC,"43322 Gingham Ave, Ste 101",Lancaster,93535-4577,,-118.12226436,34.67014066,100.0,60.0,60.0,False,True,False,HRSA
+1,SCMC Van Nuys,health_center,FQHC,14550 Haynes St,Van Nuys,91411-1613,,-118.4506478,34.1896582,100.0,60.0,60.0,False,True,False,HRSA
+1,Venice Family Clinic - Irma Colen Health Center,health_center,FQHC,"4700 Inglewood Blvd, Ste 102",Culver City,90230-5896,,-118.41503058,33.99311305,100.0,60.0,60.0,False,True,False,HRSA
+1,Childrens Hospital Los Angeles - Covenant House California,health_center,FQHC,1325 N Western Ave,Los Angeles,90027-5615,,-118.30924442,34.09553701,40.0,24.0,24.0,False,True,False,HRSA
+1,Newhall Health Center,health_center,FQHC,23772 Newhall Ave,Newhall,91321-3125,,-118.51588373,34.37154449,100.0,60.0,60.0,False,True,False,HRSA
+1,Maclay Wellness Center,health_center,FQHC,12451 West Gain Street,Pacoima,91331,,-118.40509216,34.27061259,90.0,54.0,54.0,False,True,False,HRSA
+1,Via Care 609 Annex,health_center,FQHC,609 S Atlantic Blvd,Los Angeles,90022-3211,,-118.156098,34.0244221,100.0,60.0,60.0,False,True,False,HRSA
+1,Venice Family Clinic - Torrance Skypark,health_center,FQHC,"23456 Hawthorne Blvd, Ste 260",Torrance,90505-4716,,-118.35099351,33.81262041,100.0,60.0,60.0,False,True,False,HRSA
+5,"AltaMed Behavioral Health at South East Middle School, South Gate",health_center,FQHC,2560 Tweedy Blvd,South Gate,90280-5557,,-118.22493312,33.94625087,25.2,15.1,15.1,False,True,False,HRSA
+1,The Saban Community Clinic - The S. Mark Taper Foundation Health Center,health_center,FQHC,6043 Hollywood Blvd,Los Angeles,90028-5411,,-118.32156607,34.10168229,100.0,60.0,60.0,False,True,False,HRSA
+1,AltaMed Pharmacy - Pico Passons,health_center,FQHC,6336 Passons Blvd,Pico Rivera,90660-3355,,-118.08620693,33.98523024,100.0,60.0,60.0,False,True,False,HRSA
+5,Benevolence Mobile Health Unit,health_center,FQHC,934 Atlantic Ave,Long Beach,90813-4515,,-118.18501397,33.77839869,42.0,25.2,25.2,False,True,False,HRSA
+1,"Central City Community Health Center, Inc. - Broadway",health_center,FQHC,5715 S Broadway,Los Angeles,90037-4131,,-118.27832501,33.99011815,40.0,24.0,24.0,False,True,False,HRSA
+1,APLA Health-North Hollywood,health_center,FQHC,7336 Bellaire Ave,North Hollywood,91605-4301,,-118.40940557,34.20472647,0.0,0.0,0.0,False,True,False,HRSA
+1,Tri-State Community Healthcare Center,health_center,FQHC,"1532 San Bernardino Ave, Ste B7",Pomona,91767-3559,,-117.7200926,34.07586448,100.0,60.0,60.0,False,True,False,HRSA
+1,Eisner Health Family Planning Clinic at Los Angeles High School,health_center,FQHC,4650 W Olympic Blvd,Los Angeles,90019-1831,,-118.33235652,34.05648828,36.0,21.6,21.6,False,True,False,HRSA
+1,San Judas Community Health Center (SJCHC),health_center,FQHC,1080 N Western Ave,Los Angeles,90029-2310,,-118.30915097,34.09026471,100.0,60.0,60.0,False,True,False,HRSA
+1,Precision Health Center - Hill Street,health_center,FQHC,"709 N Hill St, Ste 18",Los Angeles,90012-2352,,-118.24065707,34.06072948,100.0,60.0,60.0,False,True,False,HRSA
+1,Clinica Romero - Canoga Park,health_center,FQHC,21013 Sherman Way STE 4,Canoga Park,91303-3675,,-118.59123,34.20113927,100.0,60.0,60.0,False,True,False,HRSA
+1,CCHC Administrative Offices,health_center,FQHC,"801 S Chevy Chase Dr, Ste 20",Glendale,91205-4437,,-118.23961629,34.13675133,0.0,0.0,0.0,False,True,False,HRSA
+1,Los Angeles Christian Health Centers at Exodus Recovery ICM,health_center,FQHC,1920 Marengo St,Los Angeles,90033-1317,,-118.20959005,34.05754679,40.0,24.0,24.0,False,True,False,HRSA
+1,Venice Family Clinic - Common Ground at Judy and Bernard Briskin Center,health_center,FQHC,622 Rose Ave,Venice,90291-2767,,-118.47130877,33.99947361,100.0,60.0,60.0,False,True,False,HRSA
+1,"Center for Family Health & Education, Inc.",health_center,FQHC,8727 Van Nuys Blvd STE 203,Panorama City,91402-2462,,-118.45029048,34.22816873,100.0,60.0,60.0,False,True,False,HRSA
+1,BHS Mobile Health Center,health_center,FQHC,2180 Valley Blvd,Pomona,91768-3325,,-117.79038132,34.0613005,100.0,60.0,60.0,False,True,False,HRSA
+1,Westside Family Health Center,health_center,FQHC,3861 Sepulveda Blvd,Culver City,90230-4605,,-118.41601143,34.01137453,100.0,60.0,60.0,False,True,False,HRSA
+5,South Central Family Health Center Mobile Unit,health_center,FQHC,3410 Hooper Ave,Los Angeles,90011-2161,,-118.25212016,34.01249427,70.0,42.0,42.0,False,True,False,HRSA
+1,SJCH at Magnolia Place,health_center,FQHC,1910 Magnolia Ave,Los Angeles,90007-1220,,-118.28642092,34.0393638,100.0,60.0,60.0,False,True,False,HRSA
+1,Angeles Community Health Center - Huntington Park 6212,health_center,FQHC,6212 Seville Ave,Huntington Park,90255-2913,,-118.22256177,33.98398468,100.0,60.0,60.0,False,True,False,HRSA
+1,NORTHEAST VALLEY HEALTH CORPORATION,health_center,FQHC,1172 N Maclay Ave,San Fernando,91340-1328,,-118.42375991,34.29575851,0.0,0.0,0.0,False,True,False,HRSA
+1,San Judas Community Health Center - Wilshire,health_center,FQHC,2972 Wilshire Blvd UNIT 2,Los Angeles,90010-1101,,-118.28629301,34.06178254,100.0,60.0,60.0,False,True,False,HRSA
+1,AltaMed PACE - Grand Plaza,health_center,FQHC,701 W Cesar E Chavez Ave,Los Angeles,90012-2104,,-118.24422701,34.06096313,100.0,60.0,60.0,False,True,False,HRSA
+1,Wesley Palmdale,health_center,FQHC,2151 E Palmdale Blvd,Palmdale,93550-4037,,-118.08982849,34.58019701,100.0,60.0,60.0,False,True,False,HRSA
+1,Wesley Health Centers - Lynwood High School,health_center,FQHC,12124 Bullis Rd STE B104,Lynwood,90262-5106,,-118.20442098,33.91614062,90.0,54.0,54.0,False,True,False,HRSA
+1,"Tzu Chi Health Center, South El Monte",health_center,FQHC,10414 Vacco St,South El Monte,91733-3350,,-118.04465448,34.04733168,100.0,60.0,60.0,False,True,False,HRSA
+1,Northeast Community Clinic,health_center,FQHC,4455 W 117th St,Hawthorne,90250-2241,,-118.35397764,33.92823812,100.0,60.0,60.0,False,True,False,HRSA
+5,UMMA Mobile 1,health_center,FQHC,7821 South Avalon Boulevard,Los Angeles,90003,,-118.26516651,33.9677857,28.0,16.8,16.8,False,True,False,HRSA
+1,AltaMed PACE  -  West Covina,health_center,FQHC,933 S Glendora Ave,West Covina,91790-4205,,-117.93505581,34.05873677,100.0,60.0,60.0,False,True,False,HRSA
+1,CSC - Chinatown Service Center Admin,health_center,FQHC,"711 W College St, Suite 388",Los Angeles,90012-3177,,-118.2415774,34.06548315,0.0,0.0,0.0,False,True,False,HRSA
+1,Anphon Prairie Avenue,health_center,FQHC,133 N Prairie Ave,Inglewood,90301-4878,,-118.34396847,33.96395052,100.0,60.0,60.0,False,True,False,HRSA
+1,El Proyecto Dental Center,health_center,FQHC,8932 Woodman Ave,Arleta,91331-8021,,-118.43793136,34.23204561,100.0,60.0,60.0,False,True,False,HRSA
+5,"Tzu Chi Mobile Unit, Dental",health_center,FQHC,10414 Vacco St,South El Monte,91733-3350,,-118.04465448,34.04733168,28.0,16.8,16.8,False,True,False,HRSA
+1,Precision Health Center Suite 17,health_center,FQHC,"709 N Hill St, Ste 17",Los Angeles,90012-2352,,-118.24065707,34.06072948,100.0,60.0,60.0,False,True,False,HRSA
+1,"Comprehensive Community Health Centers, Inc-Glendale",health_center,FQHC,"801 S Chevy Chase Dr, Ste 250",Glendale,91205-4433,,-118.23961629,34.13675133,100.0,60.0,60.0,False,True,False,HRSA
+1,CNHF - Santa Fe Springs Admin,health_center,FQHC,12000 Slauson Ave,Santa Fe Springs,90670-2691,,-118.05956547,33.96315395,0.0,0.0,0.0,False,True,False,HRSA
+1,Beverly Health Center,health_center,FQHC,8405 Beverly Blvd,Los Angeles,90048-3401,,-118.37347919,34.07609844,100.0,60.0,60.0,False,True,False,HRSA
+1,APLA Health - 3643 S. La Brea,health_center,FQHC,3643 S La Brea Ave,Los Angeles,90016-5311,,-118.35562904,34.02011103,0.0,0.0,0.0,False,True,False,HRSA
+1,"Comprehensive Community Health Centers, Inc-North Hollywood",health_center,FQHC,12157 Victory Blvd,North Hollywood,91606-3204,,-118.39854229,34.18671288,100.0,60.0,60.0,False,True,False,HRSA
+1,Unicare Community Health Center - Vernon,health_center,FQHC,985 W Vernon Ave,Los Angeles,90037-3038,,-118.29112065,34.00369985,100.0,60.0,60.0,False,True,False,HRSA
+1,The Children's Clinic Administrative Site,health_center,FQHC,701 E 28th St,Long Beach,90806-2707,,-118.18480681,33.80807151,0.0,0.0,0.0,False,True,False,HRSA
+1,"Center for Family Health & Education, inc. dba Priority Care Medical Group - PD",health_center,FQHC,"8727 Van Nuys Blvd, Ste 201",Panorama City,91402-2483,,-118.45029476,34.2281932,95.0,57.0,57.0,False,True,False,HRSA
+1,Via Care Whittier Boulevard Health Center,health_center,FQHC,5015 Whittier Blvd,Los Angeles,90022-3116,,-118.16130844,34.02127289,100.0,60.0,60.0,False,True,False,HRSA
+1,CSC - Chinatown Ste. 315,health_center,FQHC,767 N Hill St STE 315,Los Angeles,90012-2376,,-118.23970774,34.06255556,100.0,60.0,60.0,False,True,False,HRSA
+1,SJCH S. Mark Taper Foundation Chronic Disease and Environmental Health Center,health_center,FQHC,808 W 58th St,Los Angeles,90037-3632,,-118.28767091,33.98967693,100.0,60.0,60.0,False,True,False,HRSA
+1,Beverly Community Clinic West,health_center,FQHC,"3755 Beverly Blvd, Suite 200",Los Angeles,90004-3539,,-118.29077901,34.07635289,100.0,60.0,60.0,False,True,False,HRSA
+1,NECC - Hawthorne,health_center,FQHC,4455 W 117th St STE 300,Hawthorne,90250-2240,,-118.35392625,33.92823867,100.0,60.0,60.0,False,True,False,HRSA
+1,The Children's Clinic Family Health Center Cabrillo Gateway,health_center,FQHC,2000 San Gabriel Ave,Long Beach,90810-3601,,-118.22375102,33.79185312,100.0,60.0,60.0,False,True,False,HRSA
+1,"APLA Health - 3717 S. La Brea, Suite 201",health_center,FQHC,3717 S La Brea Ave STE 201,Los Angeles,90016-5354,,-118.35562745,34.01990601,0.0,0.0,0.0,False,True,False,HRSA
+1,Friends of Family Health Center - La Puente,health_center,FQHC,565 S Azusa Way,La Puente,91744-5113,,-117.92422229,34.01157243,100.0,60.0,60.0,False,True,False,HRSA
+1,Valley Community Healthcare,health_center,FQHC,13400 Riverside Dr STE 300,Sherman Oaks,91423-2546,,-118.42474202,34.1575825,0.0,0.0,0.0,False,True,False,HRSA
+1,AltaMed Pharmacy - South Gate,health_center,FQHC,8627 Atlantic Ave,South Gate,90280-3501,,-118.18384512,33.95461932,100.0,60.0,60.0,False,True,False,HRSA
+1,Eisner Health Family Medicine Center at California Hospital,health_center,FQHC,1400 S Grand Ave STE 101,Los Angeles,90015-3048,,-118.26547647,34.03698422,100.0,60.0,60.0,False,True,False,HRSA
+1,All For Health-Montrose,health_center,FQHC,2048 Montrose Ave,Montrose,91020-1605,,-118.22484897,34.20593347,100.0,60.0,60.0,False,True,False,HRSA
+1,CALI MED HEALTH - RESEDA,health_center,FQHC,18614 Sherman Way,Reseda,91335-4138,,-118.53912097,34.20105482,100.0,60.0,60.0,False,True,False,HRSA
+1,CCHC Administrative Offices - Suite 25,health_center,FQHC,801 S Chevy Chase Dr STE 25,Glendale,91205-4431,,-118.23961755,34.13675301,0.0,0.0,0.0,False,True,False,HRSA
+1,ROADS - MCA Behavioral Health Center,health_center,FQHC,4525 E Atherton St,Long Beach,90815-3700,,-118.13977533,33.78987578,100.0,60.0,60.0,False,True,False,HRSA
+1,LAGLC Transitional Living Program,health_center,FQHC,1625 Schrader Blvd,Los Angeles,90028-6213,,-118.33250245,34.10046155,40.0,24.0,24.0,False,True,False,HRSA
+1,"AltaMed Medical Group - Westlake, 3rd Street",health_center,FQHC,2100 W 3rd St STE 400,Los Angeles,90057-2290,,-118.27339284,34.06307709,100.0,60.0,60.0,False,True,False,HRSA
+1,Complete Care Health Center - South Gate,health_center,FQHC,"5831 Firestone Blvd, Ste E",South Gate,90280-3718,,-118.16338841,33.9490832,100.0,60.0,60.0,False,True,False,HRSA
+1,HCHC-Telstar Admin Office,health_center,FQHC,9095 Telstar Ave,El Monte,91731-2852,,-118.06946022,34.0688404,0.0,0.0,0.0,False,True,False,HRSA
+1,SCFHC Medical/Dental Annex,health_center,FQHC,4415 S Central Ave STE 100,Los Angeles,90011-3629,,-118.25651337,34.00344316,100.0,60.0,60.0,False,True,False,HRSA
+1,St. Anthony Medical Centers  -  Hawthorne Site,health_center,FQHC,13865 Hawthorne Blvd,Hawthorne,90250-7011,,-118.35277777,33.90536374,75.0,45.0,45.0,False,True,False,HRSA
+1,HCHC - Rosemead,health_center,FQHC,8841 Garvey Ave,Rosemead,91770-3358,,-118.07587187,34.06275325,100.0,60.0,60.0,False,True,False,HRSA
+1,EVCHC - Covina Health Center,health_center,FQHC,276 W College St,Covina,91723-1902,,-117.89420401,34.08747031,100.0,60.0,60.0,False,True,False,HRSA
+1,CMWC - Rio Hondo,health_center,FQHC,12444 Washington Blvd,Whittier,90602-1005,,-118.04625266,33.96759916,100.0,60.0,60.0,False,True,False,HRSA
+1,APLA Health - CDU / MLK Medical Campus,health_center,FQHC,1679 E 120th St,Los Angeles,90059-3025,,-118.24375854,33.9245386,100.0,60.0,60.0,False,True,False,HRSA
+1,The Childrens Clinic - S. Mark Taper Foundation Childrens Clinic Family Health Center,health_center,FQHC,455 E Columbia St,Long Beach,90806-1602,,-118.18744028,33.80900505,100.0,60.0,60.0,False,True,False,HRSA
+1,Crenshaw Community Clinic,health_center,FQHC,"3631 Crenshaw Blvd, Ste 109",Los Angeles,90016-4869,,-118.3351186,34.02316753,100.0,60.0,60.0,False,True,False,HRSA
+1,Wellness Center at the Elizabeth Learning Center,health_center,FQHC,4811 Elizabeth St,Cudahy,90201-5205,,-118.1820669,33.96279516,60.8,36.5,36.5,False,True,False,HRSA
+1,Universal Community Health Center- Central,health_center,FQHC,2098 S Central Ave,Los Angeles,90011-1235,,-118.25206719,34.02273524,100.0,60.0,60.0,False,True,False,HRSA
+1,Yehowa Medical Services - Administrative Site,health_center,FQHC,2950 Columbia St,Torrance,90503-3806,,-118.33916572,33.84411919,0.0,0.0,0.0,False,True,False,HRSA
+1,Southern California Medical Center El Monte 2,health_center,FQHC,"12100 Valley Blvd, Ste 112",El Monte,91732-3100,,-118.01647326,34.06135314,100.0,60.0,60.0,False,True,False,HRSA
+1,Locke Wellness Center,health_center,FQHC,316 E 111th St,Los Angeles,90061-3004,,-118.26893837,33.93478334,90.0,54.0,54.0,False,True,False,HRSA
+1,Mission City Community Network- Panorama City,health_center,FQHC,8771 Van Nuys Blvd,Panorama City,91402-2401,,-118.4502883,34.22938934,40.0,24.0,24.0,False,True,False,HRSA
+1,"Center for Family Health & Education, Inc",health_center,FQHC,8727 Van Nuys Blvd STE 101,Panorama City,91402-2463,,-118.45029048,34.22816873,100.0,60.0,60.0,False,True,False,HRSA
+1,Garfield Health Center Rowland Heights Dental Clinic,health_center,FQHC,19138 E Walnut Dr N STE 101,Rowland Heights,91748-1432,,-117.88504192,33.99572259,100.0,60.0,60.0,False,True,False,HRSA
+1,Todos Para La Salud: Canoga Park,health_center,FQHC,22030 Sherman Way STE 211,Canoga Park,91303-1882,,-118.60715998,34.2009925,100.0,60.0,60.0,False,True,False,HRSA
+1,"AltaMed Medical Group: Pico Rivera, Slauson",health_center,FQHC,9436 Slauson Ave,Pico Rivera,90660-4748,,-118.09640309,33.96825953,100.0,60.0,60.0,False,True,False,HRSA
+1,South Central Family Health Center Vernon Avenue Site,health_center,FQHC,1111 E Vernon Ave,Los Angeles,90011-3718,,-118.2558693,34.00393417,100.0,60.0,60.0,False,True,False,HRSA
+1,FHCCGLA School Based Health Center,health_center,FQHC,6119 Agra St,Bell Gardens,90201-1705,,-118.15425664,33.97564569,90.0,54.0,54.0,False,True,False,HRSA
+1,AltaMed Medical and Dental Group: West Covina,health_center,FQHC,1300 South Sunset Avenue,West Covina,91790-3342,,-117.94730873,34.06015997,100.0,60.0,60.0,False,True,False,HRSA
+1,Gracelight Community Health - Hollywood,health_center,FQHC,4618 Fountain Ave,Los Angeles,90029-1830,,-118.2901859,34.09558818,100.0,60.0,60.0,False,True,False,HRSA
+1,Center South,health_center,FQHC,2313 W Martin Luther King Jr Blvd,Los Angeles,90008-2724,,-118.31897422,34.01084241,87.5,52.5,52.5,False,True,False,HRSA
+1,Administrative Site,health_center,FQHC,"220 S Indian Hill Blvd, Ste F",Claremont,91711-4929,,-117.71926137,34.09165715,0.0,0.0,0.0,False,True,False,HRSA
+5,Mobile Health Center,health_center,FQHC,1172 N Maclay Ave,San Fernando,91340-1328,,-118.42375991,34.29575851,56.0,33.6,33.6,False,True,False,HRSA
+1,HCHC-El Monte,health_center,FQHC,3401 Aero Jet Ave,El Monte,91731-2801,,-118.06878908,34.07002413,100.0,60.0,60.0,False,True,False,HRSA
+1,Wesley Health Centers Bell Oasis,health_center,FQHC,5502 K St BLDG C,Bell,90201-6484,,-118.16798572,33.98856683,40.0,24.0,24.0,False,True,False,HRSA
+1,Garfield Health Center,health_center,FQHC,"210 N Garfield Ave, Ste 203",Monterey Park,91754-1746,,-118.12281841,34.06417625,100.0,60.0,60.0,False,True,False,HRSA
+1,Bellflower Health Center Suite 102,health_center,FQHC,"10230 Artesia Blvd, Suite 102",Bellflower,90706-6768,,-118.11615605,33.8728609,100.0,60.0,60.0,False,True,False,HRSA
+1,SJCH at Dominguez High School,health_center,FQHC,15301 S San Jose Ave,Paramount,90723-3751,,-118.18175381,33.89330281,90.0,54.0,54.0,False,True,False,HRSA
+1,Universal Community Health Center - San Pedro,health_center,FQHC,2801 South San Pedro Street,Los Angeles,90011-2023,,-118.26252319,34.01974663,100.0,60.0,60.0,False,True,False,HRSA
+1,LAGLC Youth Center on Highland,health_center,FQHC,1220 N Highland Ave,Los Angeles,90038-1207,,-118.33859257,34.09313899,55.0,33.0,33.0,False,True,False,HRSA
+1,JWCH Institute Inc (Covenant House),health_center,FQHC,1325 North Western Avenue,Los Angeles,90027-5615,,-118.30924442,34.09542352,100.0,60.0,60.0,False,True,False,HRSA
+1,White Memorial Community Health Center-Administration,health_center,FQHC,"1828 E Cesar E Chavez Ave, Ste 6100",Los Angeles,90033-2597,,-118.21555042,34.0502402,0.0,0.0,0.0,False,True,False,HRSA
+5,CSC Medical Mobile Van,health_center,FQHC,555 W Las Tunas Dr,San Gabriel,91776-1134,,-118.10827815,34.102459,70.0,42.0,42.0,False,True,False,HRSA
+1,SO-CAL COMMUNITY HEALTH CENTER,health_center,FQHC,"9700 Woodman Ave, Suite A10",Arleta,91331-8040,,-118.44739856,34.24592768,100.0,60.0,60.0,False,True,False,HRSA
+1,Via Care 284 Family Health Center,health_center,FQHC,284 S Atlantic Blvd,Los Angeles,90022-1733,,-118.15306585,34.0327851,100.0,60.0,60.0,False,True,False,HRSA
+1,Kedren Community Health / Amity,health_center,FQHC,3745 S Grand Ave,Los Angeles,90007-4332,,-118.27931416,34.01527547,70.0,42.0,42.0,False,True,False,HRSA
+1,"AltaMed Behavioral Health at Lillian Street Elementary School, Los Angeles",health_center,FQHC,5909 Lillian St,Los Angeles,90001-1433,,-118.23995257,33.98634152,36.0,21.6,21.6,False,True,False,HRSA
+1,Southern California Medical Center - San Dimas,health_center,FQHC,314 W Arrow Hwy,San Dimas,91773-2931,,-117.81177579,34.10292373,100.0,60.0,60.0,False,True,False,HRSA
+1,BHS - Carson Health Center,health_center,FQHC,1000 E Dominguez St STE 110,Carson,90746-3615,,-118.25754233,33.84041116,100.0,60.0,60.0,False,True,False,HRSA
+1,Eisner Health at Van Nuys,health_center,FQHC,6618 Van Nuys Blvd,Van Nuys,91405-4617,,-118.44869331,34.19123748,100.0,60.0,60.0,False,True,False,HRSA
+1,Tri-State Community Healthcare Center,health_center,FQHC,11273 Laurel Canyon Blvd STE 2,San Fernando,91340-4357,,-118.44942673,34.27498094,100.0,60.0,60.0,False,True,False,HRSA
+1,Transitions to Wellness,health_center,FQHC,7843 Lankershim Blvd,North Hollywood,91605-2523,,-118.38781722,34.21358241,100.0,60.0,60.0,False,True,False,HRSA
+1,Tarzana Treatment Centers-Reseda,health_center,FQHC,7101 Baird Ave,Reseda,91335-4150,,-118.53737736,34.19949403,100.0,60.0,60.0,False,True,False,HRSA
+1,BeverlyCare - Administration II,health_center,FQHC,"101 E Beverly Blvd, Ste 307",Montebello,90640-4316,,-118.09844006,34.01556205,0.0,0.0,0.0,False,True,False,HRSA
+1,AltaMed PACE  -  Pomona,health_center,FQHC,2277 N Garey Ave,Pomona,91767,,-117.74999856,34.08886493,100.0,60.0,60.0,False,True,False,HRSA
+1,Eisner Health at Nevin Avenue Elementary School,health_center,FQHC,1569 E 32nd St,Los Angeles,90011-2213,,-118.24677016,34.01239612,36.0,21.6,21.6,False,True,False,HRSA
+1,Friends of Family Health Center - Pico Rivera,health_center,FQHC,5062 Rosemead Blvd,Pico Rivera,90660-2402,,-118.08397617,34.00007858,100.0,60.0,60.0,False,True,False,HRSA
+1,Via Care Chronic Disease Care Clinic,health_center,FQHC,615 S Atlantic Blvd,Los Angeles,90022-3211,,-118.156098,34.0244221,100.0,60.0,60.0,False,True,False,HRSA
+1,Angeles Community Health Center  -  7th Street  -  Fl 3,health_center,FQHC,1919 W 7th St,Los Angeles,90057-4103,,-118.27514232,34.05572419,100.0,60.0,60.0,False,True,False,HRSA
+1,Venice Family Clinic - Chuck Lorre Rose Avenue Health and Wellness Center,health_center,FQHC,604 East Rose Avenue,Venice,90291,,-118.47171848,33.99925003,100.0,60.0,60.0,False,True,False,HRSA
+1,Venice Family Clinic - Bill's Clinic at Safe Place for Youth (SPY),health_center,FQHC,2469 Lincoln Blvd,Venice,90291-5040,,-118.45066599,33.99300693,40.0,24.0,24.0,False,True,False,HRSA
+5,"Center for Family Health & Education, Inc. dba Priority Care Medical Group - Mobile Unit 1",health_center,FQHC,8727 North Van Nuys Boulevard,Panorama City,91402,,-118.45029333,34.22813788,70.0,42.0,42.0,False,True,False,HRSA
+1,Herman Ostrow School of Dentistry of USC,health_center,FQHC,545 S San Pedro St,Los Angeles,90013-2101,,-118.24470201,34.04307292,95.6,57.4,57.4,False,True,False,HRSA
+1,St. Anthony Medical Centers - Pico Site,health_center,FQHC,2515 West Pico Boulevard,Los Angeles,90006-4003,,-118.29217962,34.04727498,100.0,60.0,60.0,False,True,False,HRSA
+1,Edison Pacific Health Center,health_center,FQHC,437 S Pacific Ave,Glendale,91204-1441,,-118.26444935,34.14024131,90.0,54.0,54.0,False,True,False,HRSA
+1,APHCV - Administrative Office,health_center,FQHC,4216 Fountain Ave,Los Angeles,90029-2256,,-118.28152195,34.0957715,0.0,0.0,0.0,False,True,False,HRSA
+1,The Children's Clinic Family Health Center in North Long Beach at Hamilton Middle School,health_center,FQHC,1060 E 70th St,Long Beach,90805-1008,,-118.18003822,33.8818357,100.0,60.0,60.0,False,True,False,HRSA
+5,Yehowa Medical Services - Mobile Unit  #2,health_center,FQHC,5720 Imperial Hwy,South Gate,90280-7518,,-118.16900496,33.92919999,28.0,16.8,16.8,False,True,False,HRSA
+1,"Northeast Community Clinic - Harbor City, Suite 103",health_center,FQHC,"1403 Lomita Blvd, Suite 103",Harbor City,90710-2084,,-118.30184614,33.79783247,0.0,0.0,0.0,False,True,False,HRSA
+1,CRENSHAW COMMUNITY HEALTH CTR,health_center,FQHC,3756 Santa Rosalia Dr,Los Angeles,90008-3608,,-118.33890513,34.00888448,100.0,60.0,60.0,False,True,False,HRSA
+1,San Fernando Community Health Center-Admin,health_center,FQHC,444 S Brand Blvd STE 104,San Fernando,91340-3627,,-118.44188167,34.27996591,0.0,0.0,0.0,False,True,False,HRSA
+1,Universal Community Health Center - Washington,health_center,FQHC,1005 E Washington Blvd,Los Angeles,90021-3068,,-118.25302901,34.02576768,100.0,60.0,60.0,False,True,False,HRSA
+1,TCC Family Health and Wellness,health_center,FQHC,1500 E Anaheim St,Long Beach,90813-3808,,-118.17278545,33.78257284,100.0,60.0,60.0,False,True,False,HRSA
+1,"Family Health Care Centers of Greater Los Angeles, Inc.",health_center,FQHC,6513 Garfield Ave,Bell Gardens,90201-1805,,-118.14786706,33.97238054,0.0,0.0,0.0,False,True,False,HRSA
+5,Central City Community Health Center - Mobile 1,health_center,FQHC,5970 S Central Ave,Los Angeles,90001-1150,,-118.25641781,33.98557654,70.0,42.0,42.0,False,True,False,HRSA
+1,LAC-CANOGA PARK HEALTH CENTER,health_center,FQHC,7107 Remmet Ave,Canoga Park,91303-2016,,-118.60030157,34.19940916,100.0,60.0,60.0,False,True,False,HRSA
+1,PACOIMA HEALTH CENTER,health_center,FQHC,12756 Van Nuys Blvd,Pacoima,91331-1626,,-118.41097324,34.27417854,100.0,60.0,60.0,False,True,False,HRSA
+1,Garfield Health Center Atlantic,health_center,FQHC,"701 S Atlantic Blvd, Ste 100",Monterey Park,91754-3845,,-118.13635082,34.05379606,100.0,60.0,60.0,False,True,False,HRSA
+1,Los Angeles Gay & Lesbian Center,health_center,FQHC,1625 Schrader Blvd,Los Angeles,90028-6213,,-118.33250245,34.10046155,100.0,60.0,60.0,False,True,False,HRSA
+5,Wesley Health Centers- Mobile Health Clinic II,health_center,FQHC,45104 10Th Street West,Lancaster,93534-2310,,-118.1481191,34.70292228,70.0,42.0,42.0,False,True,False,HRSA
+1,Wesley Health Centers - MLK Recuperative Care Center,health_center,FQHC,1670 E 120th St,Los Angeles,90059-3026,,-118.24453487,33.9242589,100.0,60.0,60.0,False,True,False,HRSA
+5,El Proyecto del Barrio Mobile Clinic,health_center,FQHC,20800 Sherman Way,Winnetka,91306-2707,,-118.58650177,34.20095277,70.0,42.0,42.0,False,True,False,HRSA
+1,Santo Nino Family Medicine,health_center,FQHC,"14860 Roscoe Blvd, Suite 200",Panorama City,91402-4683,,-118.45729641,34.22146379,100.0,60.0,60.0,False,True,False,HRSA
+1,Via Care 611 Administrative Site,health_center,FQHC,611 S Atlantic Blvd,Los Angeles,90022-3211,,-118.15605345,34.02472845,0.0,0.0,0.0,False,True,False,HRSA
+1,Gracelight Community Health - Westlake North,health_center,FQHC,303 Loma Dr,Los Angeles,90017-1103,,-118.26601669,34.05948833,100.0,60.0,60.0,False,True,False,HRSA
+1,Primary Healthcare Services @ Tarzana Treatment Centers,health_center,FQHC,18646 Oxnard St,Tarzana,91356-1486,,-118.5397642,34.17993104,100.0,60.0,60.0,False,True,False,HRSA
+1,"AltaMed Medical Group: Pico Rivera, Passons",health_center,FQHC,6336 Passons Boulevard,Pico Rivera,90660-3355,,-118.08619704,33.98524646,95.0,57.0,57.0,False,True,False,HRSA
+1,APLA Health - Michael Gottlieb Health Center,health_center,FQHC,"7531 Santa Monica Blvd, Ste 100",West Hollywood,90046-6458,,-118.35411619,34.09081649,100.0,60.0,60.0,False,True,False,HRSA
+1,AltaMed Medical and Dental Group: South Gate,health_center,FQHC,8627 South Atlantic Avenue,South Gate,90280,,-118.18384218,33.95460562,100.0,60.0,60.0,False,True,False,HRSA
+1,Venice Family Clinic - South Bay Family Health Care,health_center,FQHC,2114 Artesia Blvd,Redondo Beach,90278-3014,,-118.37353949,33.87274921,100.0,60.0,60.0,False,True,False,HRSA
+1,Kheir Clinic,health_center,FQHC,3727 W 6th St STE 200,Los Angeles,90020-5108,,-118.3037671,34.06358256,97.5,58.5,58.5,False,True,False,HRSA
+1,PRIME WELLNESS COMMUNITY HEALTH CENTER,health_center,FQHC,"8610 S Sepulveda Blvd, Ste 104",Los Angeles,90045-4009,,-118.39611849,33.95945044,100.0,60.0,60.0,False,True,False,HRSA
+1,BACHC PARKING GARAGE,health_center,FQHC,Gingham Ave,Lancaster,93535,,-118.12282866,34.68593542,100.0,60.0,60.0,False,True,False,HRSA
+1,Community Medical Wellness Centers USA,health_center,FQHC,1360 E Anaheim St STE 101-103,Long Beach,90813-5514,,-118.17444004,33.78258252,100.0,60.0,60.0,False,True,False,HRSA
+1,Centro Medico Community Clinic Los Angeles,health_center,FQHC,"231 W Vernon Ave, Suite 203",Los Angeles,90037-2779,,-118.27727836,34.00382332,100.0,60.0,60.0,False,True,False,HRSA
+1,AltaMed Medical Group - Bell Gardens,health_center,FQHC,6811 Eastern Ave,Bell Gardens,90201-3901,,-118.16440874,33.97116478,95.0,57.0,57.0,False,True,False,HRSA
+1,SJCH Crenshaw Health Center,health_center,FQHC,4251 Crenshaw Blvd,Los Angeles,90008-2536,,-118.33475932,34.00671145,100.0,60.0,60.0,False,True,False,HRSA
+1,Wesley Health Centers - Andrew Escajeda Clinic,health_center,FQHC,"1845 N Fair Oaks Ave, #G151",Pasadena,91103-1620,,-118.15077449,34.17780476,82.5,49.5,49.5,False,True,False,HRSA
+1,AltaMed Pharmacy - West Covina,health_center,FQHC,1300 S Sunset Ave,West Covina,91790-3342,,-117.94730873,34.06015997,100.0,60.0,60.0,False,True,False,HRSA
+1,The Children's Clinic Family Health Center Bellflower,health_center,FQHC,17660 Lakewood Blvd,Bellflower,90706-6410,,-118.14245687,33.87139507,100.0,60.0,60.0,False,True,False,HRSA
+1,Fremont Wellness Center,health_center,FQHC,7821 Avalon Blvd,Los Angeles,90003-2358,,-118.2651728,33.96940655,100.0,60.0,60.0,False,True,False,HRSA
+1,"All for Health, Health for All--Burbank",health_center,FQHC,"401 S Glenoaks Blvd, Ste 101",Burbank,91502-2707,,-118.30304324,34.18083285,100.0,60.0,60.0,False,True,False,HRSA
+1,ROADS Community Clinic - East Long Beach,health_center,FQHC,4800 E Los Coyotes Diagonal,Long Beach,90815-2897,,-118.13778597,33.79307067,100.0,60.0,60.0,False,True,False,HRSA
+1,HCHC - City of Industry,health_center,FQHC,"1661 Hanover Rd, Ste 103",City Of Industry,91748-5705,,-117.92098369,33.99109079,100.0,60.0,60.0,False,True,False,HRSA
+1,Tri-State Crenshaw,health_center,FQHC,6630 Crenshaw Blvd,Los Angeles,90043-4102,,-118.33084559,33.97896754,100.0,60.0,60.0,False,True,False,HRSA
+1,EAST VALLEY COMMUNITY HEALTH CENTER,health_center,FQHC,420 Glendora Avenue,West Covina,91790-3001,,-117.92516961,34.06753395,100.0,60.0,60.0,False,True,False,HRSA
+1,Kheir Family and Pediatric Clinic,health_center,FQHC,3671 W 6th St STE A,Los Angeles,90020-3894,,-118.30254301,34.06359748,100.0,60.0,60.0,False,True,False,HRSA
+1,Mission City Community Network - Mission Hills,health_center,FQHC,10200 Sepulveda Blvd STE 300,Mission Hills,91345-3321,,-118.46731555,34.25572164,100.0,60.0,60.0,False,True,False,HRSA
+1,Community Medical Wellness Centers USA,health_center,FQHC,1360 E Anaheim St STE 202-203,Long Beach,90813-5514,,-118.17444004,33.78258252,100.0,60.0,60.0,False,True,False,HRSA
+5,AltaMed Medical Group  -  Mobile Van #3,health_center,FQHC,4305 S Santa Fe Ave,Vernon,90058-1714,,-118.23025345,34.0047644,56.0,33.6,33.6,False,True,False,HRSA
+1,St. Anthony Medical Centers - Hollywood Site,health_center,FQHC,6368 Hollywood Blvd,Los Angeles,90028-6320,,-118.32897677,34.10157781,100.0,60.0,60.0,False,True,False,HRSA
+1,San Fernando Community Health Center,health_center,FQHC,"732 Mott Street, Suite 100",San Fernando,91340-4240,,-118.44429599,34.27668058,100.0,60.0,60.0,False,True,False,HRSA
+1,Northeast Community Clinic,health_center,FQHC,"1414 S Grand Ave, Ste 380",Los Angeles,90015-3072,,-118.26569993,34.03663977,100.0,60.0,60.0,False,True,False,HRSA
+1,Kheir Wilshire Clinic 100,health_center,FQHC,"3255 Wilshire Blvd, Suite 100",Los Angeles,90010-1405,,-118.2932821,34.06186125,97.5,58.5,58.5,False,True,False,HRSA
+2,"AltaMed Behavioral Health at South Gate High School, South Gate",health_center,FQHC,3351 Firestone Blvd,South Gate,90280-2937,,-118.20974646,33.95465038,32.4,19.4,19.4,False,True,False,HRSA
+1,Huntington Park Family Health Center- Suite 280,health_center,FQHC,2680 Saturn Ave STE 280,Huntington Park,90255-4569,,-118.22288475,33.97688241,100.0,60.0,60.0,False,True,False,HRSA
+1,Southern California Medical Center - Woodland Hills,health_center,FQHC,20011 Ventura Blvd,Woodland Hills,91364-2573,,-118.56864346,34.17183404,100.0,60.0,60.0,False,True,False,HRSA
+5,Angeles Community Health Center  -  Mobile Unit,health_center,FQHC,6208 Seville Ave,Huntington Park,90255-2913,,-118.22260061,33.98382405,56.0,33.6,33.6,False,True,False,HRSA
+1,"All For Health, Health For All-Sunland",health_center,FQHC,8134 Foothill Blvd,Sunland,91040-2941,,-118.31035494,34.25964797,100.0,60.0,60.0,False,True,False,HRSA
+1,Tri-State Community Healthcare Center,health_center,FQHC,3600 E 1st St,Los Angeles,90063-2326,,-118.18902723,34.03598812,100.0,60.0,60.0,False,True,False,HRSA
+1,Kwang He Won- Broadway,health_center,FQHC,2423 N Broadway,Los Angeles,90031-2218,,-118.21611461,34.07366196,100.0,60.0,60.0,False,True,False,HRSA
+1,AZUSA HEALTH CENTER,health_center,FQHC,150 N Azusa Ave,Azusa,91702-3521,,-117.90756393,34.12349372,100.0,60.0,60.0,False,True,False,HRSA
+1,Centro Medico Reseda,health_center,FQHC,9017 Reseda Blvd,Northridge,91324-3922,,-118.53611807,34.23415458,100.0,60.0,60.0,False,True,False,HRSA
+1,Tarzana Treatment Centers - Sherman Way,health_center,FQHC,"18040 Sherman Way, Suite 300",Reseda,91335-4656,,-118.52678985,34.20104703,100.0,60.0,60.0,False,True,False,HRSA
+5,PEH Field Services,health_center,FQHC,420 Glendora Avenue,West Covina,91790-3001,,-117.92516961,34.06753395,70.0,42.0,42.0,False,True,False,HRSA
+1,"AltaMed Medical Group - Northgate Market, Olympic",health_center,FQHC,2323 W Olympic Blvd,Los Angeles,90006-2011,,-118.28256005,34.05229595,40.0,24.0,24.0,False,True,False,HRSA
+1,Eisner Health,health_center,FQHC,1500 S Olive St,Los Angeles,90015-3023,,-118.2649578,34.03570745,100.0,60.0,60.0,False,True,False,HRSA
+1,Glendale 2,health_center,FQHC,1204 S Central Ave,Glendale,91204-2504,,-118.25779396,34.1320573,60.0,36.0,36.0,False,True,False,HRSA
+1,Wesley Health Centers - MLK Recuperative Care Center,health_center,FQHC,1670 E 120th St,Los Angeles,90059-3026,,-118.24453487,33.9242589,100.0,60.0,60.0,False,True,False,HRSA
+1,The Achievable Foundation,health_center,FQHC,"5901 Green Valley Cir, Ste 405",Culver City,90230-6971,,-118.39232132,33.98408762,100.0,60.0,60.0,False,True,False,HRSA
+2,AltaMed Behavioral Health  -  Legacy Senior High VAPA,health_center,FQHC,5225 Tweedy Boulevard,South Gate,90280-5332,,-118.17897339,33.94116654,21.6,13.0,13.0,False,True,False,HRSA
+1,The Children's Clinic Family Health Center in Central Long Beach,health_center,FQHC,2360 Pacific Ave,Long Beach,90806-3051,,-118.19363082,33.80004844,100.0,60.0,60.0,False,True,False,HRSA
+1,South Central Family Health Center- Vernon Medical Building,health_center,FQHC,1028 E Vernon Ave,Los Angeles,90011-3717,,-118.25761257,34.0038871,100.0,60.0,60.0,False,True,False,HRSA
+1,Garfield Health Center Rowland Heights Administrative Site,health_center,FQHC,"19138 E Walnut Dr N, Ste 103",Rowland Heights,91748-1432,,-117.88504192,33.99572259,0.0,0.0,0.0,False,True,False,HRSA
+1,Todos Para La Salud: Reseda,health_center,FQHC,7227 Reseda Blvd,Reseda,91335-3046,,-118.53608169,34.20201434,100.0,60.0,60.0,False,True,False,HRSA
+1,Venice Family Clinic - Warehouse,health_center,FQHC,8933 S La Cienega Blvd,Inglewood,90301-4401,,-118.37009654,33.95508213,0.0,0.0,0.0,False,True,False,HRSA
+1,Wesley Health Centers-- Cecil Hotel,health_center,FQHC,620 S Main St,Los Angeles,90014-2087,,-118.25048527,34.04469771,100.0,60.0,60.0,False,True,False,HRSA
+1,Universal Community Health Center - MLK,health_center,FQHC,1021 W Martin Luther King Jr Blvd,Los Angeles,90037-1816,,-118.29252722,34.01088658,100.0,60.0,60.0,False,True,False,HRSA
+1,"T.H.E. CLINIC, INC.",health_center,FQHC,3834 S Western Ave,Los Angeles,90062-1104,,-118.30887855,34.01616001,100.0,60.0,60.0,False,True,False,HRSA
+1,Community Medical Wellness Centers USA-Sylmar,health_center,FQHC,14117 Hubbard St UNIT M,Sylmar,91342-4765,,-118.44068457,34.29822191,100.0,60.0,60.0,False,True,False,HRSA
+1,"SFV Health Center, Inc. dba Elevate Health Center - 9375 San Fernando Rd STE 3A",health_center,FQHC,9375 North San Fernando Road,Sun Valley,91352,,-118.39400751,34.23950135,100.0,60.0,60.0,False,True,False,HRSA
+1,Venice Family Clinic - Simms/Mann Health and Wellness Center,health_center,FQHC,2509 Pico Boulevard,Santa Monica,90405-1899,,-118.46316877,34.02292903,100.0,60.0,60.0,False,True,False,HRSA
+1,San Fernando High School - Teen Health Center,health_center,FQHC,11051 Omelveny Ave,San Fernando,91340-4424,,-118.4406305,34.27105641,90.0,54.0,54.0,False,True,False,HRSA
+1,Santo Nino Burbank,health_center,FQHC,"191 S Buena Vista St, Suite 240",Burbank,91505-4559,,-118.32845985,34.15884624,100.0,60.0,60.0,False,True,False,HRSA
+5,Wesley Health Centers- Mobile Health Clinic I,health_center,FQHC,45104 10Th Street West,Lancaster,93534-2310,,-118.1481191,34.70292228,70.0,42.0,42.0,False,True,False,HRSA
+1,All-Inclusive Community Health Center,health_center,FQHC,1311 N San Fernando Blvd,Burbank,91504-4236,,-118.32061227,34.18950815,100.0,60.0,60.0,False,True,False,HRSA
+5,Venice Family Clinic - Mobile Clinic #4,health_center,FQHC,622 Rose Ave,Venice,90291-2767,,-118.47130877,33.99947361,70.0,42.0,42.0,False,True,False,HRSA
+1,"Center for Family Health & Education, Inc.",health_center,FQHC,"8727 Van Nuys Blvd, Ste 102",Panorama City,91402-2400,,-118.45029476,34.2281932,100.0,60.0,60.0,False,True,False,HRSA
+1,Kwang He Won Health Center,health_center,FQHC,815 S Ardmore Ave,Los Angeles,90005-2411,,-118.30201302,34.0571792,100.0,60.0,60.0,False,True,False,HRSA
+5,Community Medical Wellness Centers USA - Long Beach Mobile,health_center,FQHC,"1360 E Anaheim St, Ste 101",Long Beach,90813-5515,,-118.17444112,33.78257204,28.0,16.8,16.8,False,True,False,HRSA
+2,AltaMed Behavioral Health at Animo Ellen Ochoa Charter Middle School,health_center,FQHC,4360 Dozier St,Los Angeles,90022-1404,,-118.17175397,34.04110099,21.6,13.0,13.0,False,True,False,HRSA
+1,Mission CIty Community Network - Prairie,health_center,FQHC,"301 N Prairie Ave, Ste 311",Inglewood,90301-4510,,-118.34397836,33.96572061,100.0,60.0,60.0,False,True,False,HRSA
+1,Mission CIty Community Network- Fairfax,health_center,FQHC,359 N Fairfax Ave,Los Angeles,90036-2179,,-118.36147307,34.07778712,40.0,24.0,24.0,False,True,False,HRSA
+1,AltaMed Medical Group: Estrada Courts,health_center,FQHC,1305 S Concord St # 18,Los Angeles,90023-3503,,-118.20817929,34.02073188,95.0,57.0,57.0,False,True,False,HRSA
+1,Eisner Health - Student and Family Wellness Center at Santee,health_center,FQHC,1921 Maple Ave,Los Angeles,90011-1036,,-118.26220753,34.02863849,90.0,54.0,54.0,False,True,False,HRSA
+1,Wesley Health Centers- Palmdale East,health_center,FQHC,37926 47Th Street East,Palmdale,93552-3272,,-118.04492287,34.5714665,100.0,60.0,60.0,False,True,False,HRSA
+1,Venice Family Clinic - Torrance Administration Suite,health_center,FQHC,"23430 Hawthorne Blvd, Suite 210",Torrance,90505-4732,,-118.35099795,33.81313284,0.0,0.0,0.0,False,True,False,HRSA
+1,TCC Family Health,health_center,FQHC,1900 Atlantic Ave,Long Beach,90806-5502,,-118.18499838,33.79203044,100.0,60.0,60.0,False,True,False,HRSA
+1,Aghaby: Compton,health_center,FQHC,349 W Compton Blvd,Compton,90220-3110,,-118.22768079,33.89599738,100.0,60.0,60.0,False,True,False,HRSA
+1,TCC Family Heatlh,health_center,FQHC,540 E Artesia Blvd,Long Beach,90805-1476,,-118.18693309,33.87431197,100.0,60.0,60.0,False,True,False,HRSA
+1,Kedren Community Care Clinic,health_center,FQHC,4211 Avalon Blvd STE A,Los Angeles,90011-5622,,-118.26530749,34.00723999,100.0,60.0,60.0,False,True,False,HRSA
+1,"AltaMed Medical and Dental Group: Commerce, Goodrich",health_center,FQHC,972 Goodrich Blvd,Commerce,90022-4114,,-118.1545771,34.0179389,100.0,60.0,60.0,False,True,False,HRSA
+5,SJCH - Mobile 3,health_center,FQHC,808 West 58Th Street,Los Angeles,90037-3632,,-118.28724754,33.98968108,70.0,42.0,42.0,False,True,False,HRSA
+1,EVCHC - Villacorta School Based Clinic,health_center,FQHC,17840 Villa Corta St,La Puente,91744-5342,,-117.91198664,34.01807159,100.0,60.0,60.0,False,True,False,HRSA
+1,Eisner Health Intergenerational Health Center - Panorama City,health_center,FQHC,8640 Van Nuys Blvd,Panorama City,91402-2913,,-118.44979997,34.22716998,100.0,60.0,60.0,False,True,False,HRSA
+1,KHW Panorama City,health_center,FQHC,8781 Van Nuys Blvd,Panorama City,91402-2401,,-118.4502878,34.2296014,100.0,60.0,60.0,False,True,False,HRSA
+1,AltaMed Health Service Pharmacy - Westlake,health_center,FQHC,"2100 W 3rd St, Ste 190",Los Angeles,90057-1999,,-118.27339284,34.06307709,100.0,60.0,60.0,False,True,False,HRSA
+1,"Bellflower Health Center Suite 307, 309, 311",health_center,FQHC,"10230 Artesia Blvd, Suite 307",Bellflower,90706-6769,,-118.11615605,33.8728609,100.0,60.0,60.0,False,True,False,HRSA
+1,Northeast Community Clinic Community Medical Alliance,health_center,FQHC,4129 E Gage Ave,Bell Gardens,90201-1128,,-118.1927508,33.97868714,100.0,60.0,60.0,False,True,False,HRSA
+1,Venice Family Clinic - allcove,health_center,FQHC,514 Prospect Avenue,Redondo Beach,90277-3036,,-118.37956842,33.85252879,50.0,30.0,30.0,False,True,False,HRSA
+1,Via Care Beverly Admin Site,health_center,FQHC,5257 E Beverly Blvd,Los Angeles,90022-2020,,-118.15188811,34.03123126,0.0,0.0,0.0,False,True,False,HRSA
+1,Children's Hospital La Family Housing,health_center,FQHC,7817 Lankershim Blvd,North Hollywood,91605-2523,,-118.3878075,34.212792,40.0,24.0,24.0,False,True,False,HRSA
+1,"APLA Health - 1040 Elm, Suite 310",health_center,FQHC,1040 Elm Ave STE 310,Long Beach,90813-3267,,-118.1879525,33.77979898,0.0,0.0,0.0,False,True,False,HRSA
+1,St. Anthony Medical Center  -  Compton,health_center,FQHC,1145 E Compton Blvd,Compton,90221-3307,,-118.21061256,33.8961146,100.0,60.0,60.0,False,True,False,HRSA
+1,Northeast Community Clinic,health_center,FQHC,"4455 W 117th St, Ste 502",Hawthorne,90250-2261,,-118.35392625,33.92823867,100.0,60.0,60.0,False,True,False,HRSA
+1,SJCH East Compton Community Health Center,health_center,FQHC,15715 S Atlantic Ave,Compton,90221-4242,,-118.19302255,33.89013684,100.0,60.0,60.0,False,True,False,HRSA
+1,CNHF - Wilshire Clinic A,health_center,FQHC,1245 Wilshire Blvd STE 717,Los Angeles,90017-4813,,-118.26619044,34.05362372,100.0,60.0,60.0,False,True,False,HRSA
+1,ALTAMED PREVENTION SERVICES,health_center,FQHC,512 S Indiana St,Los Angeles,90063-3911,,-118.19223641,34.03001098,0.0,0.0,0.0,False,True,False,HRSA
+1,Holt Dental,health_center,FQHC,1448 E Holt Ave,Pomona,91767-5822,,-117.7221626,34.06299897,100.0,60.0,60.0,False,True,False,HRSA
+1,NECC - Morningside Health Center,health_center,FQHC,617 West Manchester Avenue,Los Angeles,90044-5718,,-118.28465636,33.96012519,100.0,60.0,60.0,False,True,False,HRSA
+1,Garfield Health Center Atlantic Administration,health_center,FQHC,701 S Atlantic Blvd STE 300,Monterey Park,91754-3846,,-118.13634839,34.05382447,0.0,0.0,0.0,False,True,False,HRSA
+1,"AltaMed Corporate Headquarters, North",health_center,FQHC,2035 Camfield Ave,Commerce,90040-1501,,-118.15589507,34.00869203,0.0,0.0,0.0,False,True,False,HRSA
+1,"All For Health, Health For All - South Central Avenue",health_center,FQHC,"800 S Central Ave, Ste 308",Glendale,91204-4644,,-118.25782807,34.13653873,100.0,60.0,60.0,False,True,False,HRSA
+5,CMWC Sylmar Mobile Clinic,health_center,FQHC,14117 Hubbard St UNIT M,Sylmar,91342-4765,,-118.44068457,34.29822191,35.0,21.0,21.0,False,True,False,HRSA
+1,Complete Care Community Health Center- Monterey Park suite 101,health_center,FQHC,"941 S Atlantic Blvd, Ste 101",Monterey Park,91754-4722,,-118.13915298,34.04914326,100.0,60.0,60.0,False,True,False,HRSA
+1,Gracelight Community Health - East 3rd,health_center,FQHC,4816 E 3rd St,Los Angeles,90022-1602,,-118.16037529,34.03324925,100.0,60.0,60.0,False,True,False,HRSA
+1,"SFV Health Center, Inc. dba Elevate Health Center - 9375 San Fernando Rd STE 2A",health_center,FQHC,9375 San Fernando Rd,Sun Valley,91352-1428,,-118.3936237,34.23909617,100.0,60.0,60.0,False,True,False,HRSA
+1,"Center for Family Health & Education, Inc. dba Priority Care Medical Group - Panorama City",health_center,FQHC,8727 Van Nuys Blvd STE 105,Panorama City,91402-2467,,-118.45029048,34.22816873,100.0,60.0,60.0,False,True,False,HRSA
+1,Wesley Health Centers- Palmdale Central,health_center,FQHC,2151 E Palmdale Blvd,Palmdale,93550-4037,,-118.08982849,34.58019701,100.0,60.0,60.0,False,True,False,HRSA
+1,Children's Hospital Los Angeles - Jovenes,health_center,FQHC,1208 Pleasant Ave,Los Angeles,90033-2356,,-118.22264252,34.05267619,40.0,24.0,24.0,False,True,False,HRSA
+1,Via Care Whittier Administration Site,health_center,FQHC,5009 Whittier Blvd,Los Angeles,90022-3116,,-118.1614361,34.02131861,0.0,0.0,0.0,False,True,False,HRSA
+1,Complete Care Community Health Center-Culver City,health_center,FQHC,3831 Hughes Ave STE 601,Culver City,90232-6844,,-118.39816175,34.02246765,100.0,60.0,60.0,False,True,False,HRSA
+1,VENICE HEALTH CENTER,health_center,FQHC,604 East Rose Avenue,Venice,90291,,-118.47171848,33.99925003,100.0,60.0,60.0,False,True,False,HRSA
+2,Westchester Enriched Sciences Magnets,health_center,FQHC,7400 W Manchester Ave,Los Angeles,90045-2322,,-118.42693976,33.95967374,21.6,13.0,13.0,False,True,False,HRSA
+5,Tri-State Community Healthcare Center,health_center,FQHC,4137 Verdugo Rd,Los Angeles,90065-3820,,-118.23197794,34.12616059,70.0,42.0,42.0,False,True,False,HRSA
+1,SJCH Manual Arts High School-based Clinic,health_center,FQHC,4085 S Vermont Ave,Los Angeles,90037-1942,,-118.29157587,34.00928899,90.0,54.0,54.0,False,True,False,HRSA
+1,Universal Community Health Center - Almaguer,health_center,FQHC,4527 E Cesar E Chavez Ave,Los Angeles,90022-1116,,-118.16829593,34.04061782,100.0,60.0,60.0,False,True,False,HRSA
+1,"Tzu Chi Health Center, Alhambra",health_center,FQHC,1000 South Garfield Avenue,Alhambra,91801-4709,,-118.12303215,34.08451963,100.0,60.0,60.0,False,True,False,HRSA
+1,AAA Victory Blvd,health_center,FQHC,11024 West Victory Boulevard,North Hollywood,91606,,-118.37131476,34.18665626,100.0,60.0,60.0,False,True,False,HRSA
+1,CNHF - Central Clinic,health_center,FQHC,2707 S Central Ave,Los Angeles,90011-5527,,-118.25549631,34.01745447,100.0,60.0,60.0,False,True,False,HRSA
+1,Via Care 1st Street Administrative Site,health_center,FQHC,3601 E 1st St,Los Angeles,90063-2325,,-118.18900192,34.0360431,0.0,0.0,0.0,False,True,False,HRSA
+1,Community Dental Center,health_center,FQHC,"8540 Alondra Boulevard, Suite B 4",Paramount,90723-5200,,-118.15012179,33.88915046,100.0,60.0,60.0,False,True,False,HRSA
+1,Mission City Community Network-Orange Grove,health_center,FQHC,"1818 N Orange Grove Ave, Ste 205",Pomona,91767-3028,,-117.74890112,34.07703048,60.0,36.0,36.0,False,True,False,HRSA
+1,All for Health - Alameda Blvd,health_center,FQHC,"2031 W Alameda Ave, Ste 330",Burbank,91506-2960,,-118.32374093,34.15971515,100.0,60.0,60.0,False,True,False,HRSA
+1,LACHC 9th Street Admin Office,health_center,FQHC,315 W 9th St STE 950,Los Angeles,90015-4213,,-118.25759413,34.04335552,0.0,0.0,0.0,False,True,False,HRSA
+5,"Comprehensive Community Health Centers, Inc. Mobile Van1",health_center,FQHC,5951 Firestone Blvd,South Gate,90280-3707,,-118.1580359,33.94846437,56.0,33.6,33.6,False,True,False,HRSA
+1,Tarzana Treatment Centers - Atlantic Ave,health_center,FQHC,5190 Atlantic Ave,Long Beach,90805-6510,,-118.18481306,33.85078033,100.0,60.0,60.0,False,True,False,HRSA
+1,"TCC Family Health, Healthy Aging at St. Mary",health_center,FQHC,1045 Atlantic Ave,Long Beach,90813-3408,,-118.18507583,33.78026493,100.0,60.0,60.0,False,True,False,HRSA
+1,East Valley CHC - Pomona/Garey,health_center,FQHC,1555 S Garey Ave,Pomona,91766-5222,,-117.75117002,34.0431274,100.0,60.0,60.0,False,True,False,HRSA
+1,AltaMed PACE - Huntington Park,health_center,FQHC,1900 E Slauson Ave STE B,Huntington Park,90255-2725,,-118.23745975,33.9891237,100.0,60.0,60.0,False,True,False,HRSA
+5,TCC Mobile,health_center,FQHC,2321 Abalone Ave,Torrance,90501-3714,,-118.31171382,33.82503477,28.0,16.8,16.8,False,True,False,HRSA
+1,AAA Comprehensive Healthcare,health_center,FQHC,7451 Lankershim Blvd,North Hollywood,91605-2803,,-118.38781462,34.20622298,100.0,60.0,60.0,False,True,False,HRSA
+1,Trans Wellness Center,health_center,FQHC,"3055 Wilshire Blvd, Ste 360",Los Angeles,90010-1129,,-118.28802907,34.06188941,87.5,52.5,52.5,False,True,False,HRSA
+1,Eisner Health at San Pedro Street Elementary School,health_center,FQHC,1635 S San Pedro St,Los Angeles,90015-3706,,-118.25738307,34.02777875,36.0,21.6,21.6,False,True,False,HRSA
+1,APHCV - El Monte/Rosemead Health Center,health_center,FQHC,9960 Baldwin Pl,El Monte,91731-2204,,-118.0515418,34.07147005,100.0,60.0,60.0,False,True,False,HRSA
+1,T.H.E. Clinic at Hawthorne,health_center,FQHC,10321 Hawthorne Blvd,Inglewood,90304-1500,,-118.35274918,33.94209379,100.0,60.0,60.0,False,True,False,HRSA
+1,SJCH Traynham Health Center,health_center,FQHC,326 W 23rd St,Los Angeles,90007-2612,,-118.27171889,34.02953912,100.0,60.0,60.0,False,True,False,HRSA
+1,Saban Community Clinic -Hollywood Wilshire Health Center,health_center,FQHC,5205 Melrose Ave,Los Angeles,90038-3144,,-118.3140005,34.08355867,100.0,60.0,60.0,False,True,False,HRSA
+5,Westside Family Health Center Mobile Medical Unit (MMU).,health_center,FQHC,3861 Sepulveda Blvd,Culver City,90230-4605,,-118.41601143,34.01137453,52.5,31.5,31.5,False,True,False,HRSA
+1,Noalab Community Healthcare - Coldwater Canyon,health_center,FQHC,6428 Coldwater Canyon Ave,North Hollywood,91606-1113,,-118.41376927,34.1875706,100.0,60.0,60.0,False,True,False,HRSA
+1,The Childrens Clinic - Long Beach Multiservice Center for the Homeless,health_center,FQHC,1301 West 12Th Street,Long Beach,90813-2720,,-118.20903802,33.78180565,95.0,57.0,57.0,False,True,False,HRSA
+1,Los Angeles Christian Health Centers at Joshua House Health Center,health_center,FQHC,325 East 7Th Street,Los Angeles,90014-2209,,-118.24860831,34.04207845,100.0,60.0,60.0,False,True,False,HRSA
+1,"T.H.E. Clinic, Inc. Administrative Office",health_center,FQHC,714 W Olympic Blvd,Los Angeles,90015-1425,,-118.26336373,34.04464909,0.0,0.0,0.0,False,True,False,HRSA
+1,AltaMed Health Services Corporation Headquarters,health_center,FQHC,2040 Camfield Ave,Commerce,90040-1502,,-118.15575686,34.00872757,0.0,0.0,0.0,False,True,False,HRSA
+1,SJCH at Lincoln High School,health_center,FQHC,2512 Alta St,Los Angeles,90031-2457,,-118.20394417,34.07602591,90.0,54.0,54.0,False,True,False,HRSA
+1,Complete Care Community Health Center- Monterey Park Suite 218,health_center,FQHC,"941 S Atlantic Blvd, Ste 218",Monterey Park,91754-4722,,-118.13915298,34.04914326,100.0,60.0,60.0,False,True,False,HRSA
+1,CMCC Santa Rosalia,health_center,FQHC,3762 Santa Rosalia Dr,Los Angeles,90008,,-118.33915334,34.00937475,100.0,60.0,60.0,False,True,False,HRSA
+1,AltaMed Pharmacy - Commerce,health_center,FQHC,5417 Whittier Blvd,Los Angeles,90022-4101,,-118.15369382,34.0196779,100.0,60.0,60.0,False,True,False,HRSA
+1,Northeast Community Clinic,health_center,FQHC,"4455 W 117th St, Ste 200",Hawthorne,90250-2240,,-118.35392625,33.92823867,100.0,60.0,60.0,False,True,False,HRSA
+1,Bell Gardens Community Health Center,health_center,FQHC,6912 Ajax Ave,Bell Gardens,90201-4057,,-118.16296605,33.96994739,100.0,60.0,60.0,False,True,False,HRSA
+1,Angeles Community Health Center - 7th Street - Fl 4,health_center,FQHC,1919 W 7th St,Los Angeles,90057-4103,,-118.27514232,34.05572419,0.0,0.0,0.0,False,True,False,HRSA

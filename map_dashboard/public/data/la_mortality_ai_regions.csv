@@ -1,0 +1,88 @@
+geography_id,geography_type,name,ai_mean,population_total,n_tracts,bc_mortality_2018_22,bc_mortality_lcl,bc_mortality_ucl
+csa_city_agoura_hills,Incorporated City,Agoura Hills,72.90583793348512,19336.0,3.0,,,
+csa_city_alhambra,Incorporated City,Alhambra,46.43310071770969,84647.0,20.0,14.9,10.8,19.1
+csa_city_arcadia,Incorporated City,Arcadia,61.62781646885038,55243.0,11.0,18.1,12.3,23.9
+csa_city_artesia,Incorporated City,Artesia,51.55580901837021,16758.0,3.0,,,
+csa_city_avalon,Incorporated City,Avalon,74.15172108658652,3684.0,1.0,,,
+csa_city_azusa,Incorporated City,Azusa,51.798924614850556,45497.0,11.0,15.0,8.4,21.6
+csa_city_baldwin_park,Incorporated City,Baldwin Park,36.05565293968954,74511.0,16.0,21.2,14.8,27.5
+csa_city_bell,Incorporated City,Bell,35.209528383161675,35104.0,7.0,,,
+csa_city_bell_gardens,Incorporated City,Bell Gardens,24.034905925876547,42421.0,9.0,,,
+csa_city_bellflower,Incorporated City,Bellflower,49.97801767538727,77195.0,18.0,19.2,13.4,25.1
+csa_city_beverly_hills,Incorporated City,Beverly Hills,57.351931265352526,34186.0,7.0,14.8,8.4,21.1
+csa_city_bradbury,Incorporated City,Bradbury,63.526926550825884,1026.0,1.0,,,
+csa_city_burbank,Incorporated City,Burbank,39.17509801167155,103703.0,24.0,24.3,19.3,29.4
+csa_city_calabasas,Incorporated City,Calabasas,69.66777484483096,10233.0,2.0,,,
+csa_city_carson,Incorporated City,Carson,38.65324909486208,91491.0,20.0,24.7,19.4,29.9
+csa_city_cerritos,Incorporated City,Cerritos,57.50661915924432,50143.0,11.0,18.0,12.5,23.5
+csa_city_claremont,Incorporated City,Claremont,51.60266950471762,38213.0,8.0,18.8,11.8,25.7
+csa_city_commerce,Incorporated City,Commerce,12.174189511547011,13493.0,3.0,,,
+csa_city_compton,Incorporated City,Compton,32.40495485299181,108348.0,23.0,29.1,21.9,36.2
+csa_city_covina,Incorporated City,Covina,55.37670852485373,60565.0,12.0,25.7,17.7,33.7
+csa_city_cudahy,Incorporated City,Cudahy,31.330147008438196,23890.0,6.0,,,
+csa_city_culver_city,Incorporated City,Culver City,43.61760331844122,39451.0,9.0,19.3,12.5,26.0
+csa_city_diamond_bar,Incorporated City,Diamond Bar,66.81547515264947,45645.0,9.0,15.3,9.8,20.8
+csa_city_downey,Incorporated City,Downey,42.1336061512701,112322.0,22.0,16.3,11.9,20.7
+csa_city_duarte,Incorporated City,Duarte,54.87664257844682,21559.0,4.0,,,
+csa_city_el_monte,Incorporated City,El Monte,28.817432107641217,116695.0,25.0,14.5,10.1,18.9
+csa_city_el_segundo,Incorporated City,El Segundo,51.82790846135004,16731.0,6.0,,,
+csa_city_gardena,Incorporated City,Gardena,37.06553914384104,59709.0,14.0,20.6,14.6,26.6
+csa_city_glendale,Incorporated City,Glendale,45.51071610691398,200232.0,40.0,21.3,18.0,24.5
+csa_city_glendora,Incorporated City,Glendora,64.16705141384415,55146.0,13.0,23.0,16.0,30.1
+csa_city_hawaiian_gardens,Incorporated City,Hawaiian Gardens,46.70939326793866,10762.0,2.0,,,
+csa_city_hawthorne,Incorporated City,Hawthorne,47.13125264855473,90880.0,18.0,21.2,15.2,27.2
+csa_city_hermosa_beach,Incorporated City,Hermosa Beach,69.7828039026492,19539.0,5.0,,,
+csa_city_hidden_hills,Incorporated City,Hidden Hills,63.44541423688072,5533.0,1.0,,,
+csa_city_huntington_park,Incorporated City,Huntington Park,42.46481301487682,58353.0,18.0,,,
+csa_city_industry,Incorporated City,Industry,30.984724722796724,26981.0,7.0,,,
+csa_city_inglewood,Incorporated City,Inglewood,51.30677149401977,109747.0,27.0,23.0,17.9,28.1
+csa_city_irwindale,Incorporated City,Irwindale,16.437426162582625,1394.0,1.0,,,
+csa_city_la_habra_heights,Incorporated City,La Habra Heights,73.18493107585789,12107.0,2.0,,,
+csa_city_la_mirada,Incorporated City,La Mirada,59.84208888439547,48764.0,10.0,16.6,10.7,22.6
+csa_city_la_puente,Incorporated City,La Puente,35.79895564008703,37751.0,7.0,24.4,14.8,34.0
+csa_city_la_verne,Incorporated City,La Verne,53.2298492837243,34225.0,7.0,24.1,15.4,32.7
+csa_city_lakewood,Incorporated City,Lakewood,56.573179089570914,83312.0,18.0,20.1,14.9,25.3
+csa_city_lancaster,Incorporated City,Lancaster,72.36438849180348,149452.0,28.0,21.6,17.1,26.1
+csa_city_lawndale,Incorporated City,Lawndale,45.577209295206835,32819.0,6.0,,,
+csa_city_lomita,Incorporated City,Lomita,55.49674956200956,19694.0,4.0,,,
+csa_city_long_beach,Incorporated City,Long Beach,49.56332293452303,468759.0,111.0,,,
+la_city,Incorporated City,Los Angeles,47.634871745547436,3953820.0,996.0,17.8,17.0,18.5
+csa_city_lynwood,Incorporated City,Lynwood,33.077935894472915,72025.0,12.0,19.4,11.8,27.0
+csa_city_malibu,Incorporated City,Malibu,85.320608110122,7274.0,1.0,,,
+csa_city_manhattan_beach,Incorporated City,Manhattan Beach,69.06785849573997,35500.0,8.0,,,
+csa_city_maywood,Incorporated City,Maywood,32.11639107771195,27332.0,7.0,,,
+csa_city_monrovia,Incorporated City,Monrovia,47.22358604120148,36306.0,7.0,21.7,14.2,29.2
+csa_city_montebello,Incorporated City,Montebello,37.0974494913364,65023.0,15.0,18.2,12.4,24.0
+csa_city_monterey_park,Incorporated City,Monterey Park,56.98741340244792,62542.0,15.0,19.8,14.6,25.0
+csa_city_norwalk,Incorporated City,Norwalk,42.66126068413855,105858.0,21.0,15.2,10.7,19.6
+csa_city_palmdale,Incorporated City,Palmdale,77.59821936018552,160306.0,32.0,23.7,18.8,28.7
+csa_city_palos_verdes_estates,Incorporated City,Palos Verdes Estates,78.65488855183857,13434.0,3.0,,,
+csa_city_paramount,Incorporated City,Paramount,33.46919316739202,54513.0,11.0,22.7,14.0,31.5
+csa_city_pasadena,Incorporated City,Pasadena,58.38615810230915,138651.0,33.0,,,
+csa_city_pico_rivera,Incorporated City,Pico Rivera,37.72370028336907,64247.0,13.0,24.6,17.5,31.8
+csa_city_pomona,Incorporated City,Pomona,41.16163049292645,152251.0,31.0,17.7,13.5,21.9
+csa_city_rancho_palos_verdes,Incorporated City,Rancho Palos Verdes,80.5012178889052,44864.0,9.0,19.4,13.6,25.2
+csa_city_redondo_beach,Incorporated City,Redondo Beach,68.62995067303598,67423.0,13.0,15.8,10.7,20.9
+csa_city_rolling_hills,Incorporated City,Rolling Hills,86.2075071251521,1513.0,1.0,,,
+csa_city_rolling_hills_estates,Incorporated City,Rolling Hills Estates,77.74882287338971,8216.0,3.0,,,
+csa_city_rosemead,Incorporated City,Rosemead,39.288356419510045,47907.0,12.0,20.9,14.0,27.8
+csa_city_san_dimas,Incorporated City,San Dimas,53.04220939070127,35444.0,7.0,,,
+csa_city_san_fernando,Incorporated City,San Fernando,49.022209055920875,24535.0,4.0,,,
+csa_city_san_gabriel,Incorporated City,San Gabriel,43.79130653778004,43773.0,9.0,17.0,10.5,23.5
+csa_city_san_marino,Incorporated City,San Marino,67.56351493586469,13194.0,2.0,,,
+csa_city_santa_clarita,Incorporated City,Santa Clarita,69.37123269036887,210593.0,45.0,23.4,19.5,27.3
+csa_city_santa_fe_springs,Incorporated City,Santa Fe Springs,27.608890741961954,20785.0,5.0,,,
+csa_city_santa_monica,Incorporated City,Santa Monica,57.13395104409311,91577.0,19.0,20.6,15.9,25.3
+csa_city_sierra_madre,Incorporated City,Sierra Madre,80.19916936143125,10932.0,2.0,,,
+csa_city_signal_hill,Incorporated City,Signal Hill,41.363714973994284,11545.0,3.0,,,
+csa_city_south_el_monte,Incorporated City,South El Monte,17.737941596973087,17885.0,5.0,,,
+csa_city_south_gate,Incorporated City,South Gate,38.764517533005154,94642.0,20.0,15.0,9.8,20.2
+csa_city_south_pasadena,Incorporated City,South Pasadena,57.149223575712554,25661.0,5.0,,,
+csa_city_temple_city,Incorporated City,Temple City,51.68110592574435,34176.0,7.0,,,
+csa_city_torrance,Incorporated City,Torrance,53.796553563599275,145492.0,31.0,15.4,12.2,18.6
+csa_city_vernon,Incorporated City,Vernon,25.331828196239794,45.0,1.0,,,
+csa_city_walnut,Incorporated City,Walnut,65.95135413187293,29903.0,8.0,,,
+csa_city_west_covina,Incorporated City,West Covina,54.85076311093496,98395.0,23.0,22.6,17.7,27.6
+csa_city_west_hollywood,Incorporated City,West Hollywood,52.06199471287371,36450.0,7.0,17.1,10.0,24.3
+csa_city_westlake_village,Incorporated City,Westlake Village,78.93066489898132,4305.0,2.0,,,
+csa_city_whittier,Incorporated City,Whittier,53.17623669210037,82772.0,19.0,19.2,13.9,24.6

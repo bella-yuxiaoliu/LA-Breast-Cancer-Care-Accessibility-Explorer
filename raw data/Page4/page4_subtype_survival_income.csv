@@ -1,0 +1,13 @@
+Income_Level,Subtype,5yr_Survival
+High income,HR+,92
+High income,HER2+,88
+High income,TNBC,78
+Upper middle income,HR+,80
+Upper middle income,HER2+,70
+Upper middle income,TNBC,55
+Lower middle income,HR+,65
+Lower middle income,HER2+,55
+Lower middle income,TNBC,40
+Low income,HR+,50
+Low income,HER2+,40
+Low income,TNBC,28

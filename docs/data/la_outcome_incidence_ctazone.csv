@@ -1,0 +1,291 @@
+area_id,counties,cities,bc_aair_5yr,bc_aair_lcl,bc_aair_ucl
+A0003,Los Angeles,,94.4,80.7,109.2
+A0007,Los Angeles,Cerritos,125.5,109.7,142.4
+A0023,Los Angeles,,113.1,97.0,130.4
+A0032,Los Angeles,Los Angeles,125.2,109.9,141.4
+A0080,Los Angeles,Long Beach,119.5,101.7,138.7
+A0100,Los Angeles,Baldwin Park,91.8,77.1,107.7
+A0106,Los Angeles,Los Angeles,118.7,104.3,134.0
+A0107,Los Angeles,Los Angeles,104.9,91.3,119.5
+A0124,Los Angeles,"Lancaster, Palmdale",97.6,82.6,113.9
+A0134,Los Angeles,Los Angeles,79.2,63.4,96.7
+A0144,Los Angeles,,108.1,92.6,124.6
+A0157,Los Angeles,Los Angeles,84.2,70.5,99.1
+A0164,Los Angeles,Glendora,128.4,112.7,145.2
+A0206,Los Angeles,,85.0,69.2,102.5
+A0272,Los Angeles,Burbank,137.7,121.6,154.8
+A0273,Los Angeles,Walnut,114.8,99.6,131.0
+A0313,Los Angeles,Pomona,113.0,96.6,130.7
+A0324,Los Angeles,Los Angeles,145.9,130.3,162.3
+A0355,Los Angeles,,116.9,101.1,133.7
+A0356,Los Angeles,,103.7,86.0,123.1
+A0360,Los Angeles,"Pomona, Diamond Bar",107.9,92.7,124.4
+A0368,Los Angeles,Long Beach,127.9,110.2,147.0
+A0385,Los Angeles,"La Cañada Flintridge, Glendale",128.0,113.8,143.0
+A0413,Los Angeles,Los Angeles,136.9,120.7,154.1
+A0417,Los Angeles,Los Angeles,137.9,122.2,154.5
+A0432,Los Angeles,Torrance,124.1,109.1,140.2
+A0450,Los Angeles,Los Angeles,117.1,101.1,134.3
+A0479,Los Angeles,,108.5,92.3,125.9
+A0486,Los Angeles,,96.3,80.3,113.6
+A0505,Los Angeles,Los Angeles,125.3,109.4,142.1
+A0510,Los Angeles,Los Angeles,125.8,110.5,142.1
+A0513,Los Angeles,Whittier,98.4,84.6,113.2
+A0539,Los Angeles,Carson,129.9,114.1,146.6
+A0545,Los Angeles,Los Angeles,124.9,108.9,142.0
+A0547,Los Angeles,Arcadia,98.3,85.6,111.8
+A0550,Los Angeles,"Pasadena, Los Angeles, Santa Clarita",127.5,112.1,143.8
+A0557,Los Angeles,"Malibu, Westlake Village, Agoura Hills, Calabasas",140.0,125.1,155.7
+A0563,Los Angeles,Santa Fe Springs,102.3,87.6,118.0
+A0576,Los Angeles,Los Angeles,144.4,128.6,161.1
+A0601,Los Angeles,Los Angeles,111.2,95.7,127.9
+A0604,Los Angeles,San Marino,142.3,127.2,158.3
+A0622,Los Angeles,"West Covina, Covina",105.9,92.2,120.4
+A0628,Los Angeles,Irwindale,116.0,101.0,132.0
+A0630,Los Angeles,Los Angeles,149.2,133.9,165.3
+A0633,Los Angeles,Los Angeles,131.5,114.5,149.7
+A0639,Los Angeles,El Monte,90.0,76.5,104.5
+A0643,Los Angeles,Long Beach,147.6,131.7,164.5
+A0667,Los Angeles,Bellflower,106.4,91.3,122.8
+A0670,Los Angeles,Los Angeles,126.4,110.3,143.6
+A0672,Los Angeles,Los Angeles,94.4,79.0,111.0
+A0678,Los Angeles,Los Angeles,100.0,86.0,115.1
+A0680,Los Angeles,Los Angeles,113.3,97.8,129.9
+A0688,Los Angeles,"Montebello, Pico Rivera",96.0,81.2,111.9
+A0693,Los Angeles,Glendale,126.3,111.7,141.8
+A0707,Los Angeles,Los Angeles,140.6,125.7,156.4
+A0708,Los Angeles,Torrance,117.7,102.8,133.7
+A0712,Los Angeles,Los Angeles,134.0,117.3,151.8
+A0716,Los Angeles,Santa Clarita,146.1,128.9,164.4
+A0727,Los Angeles,Los Angeles,120.2,104.9,136.6
+A0731,Los Angeles,Alhambra,96.7,83.3,111.0
+A0736,Los Angeles,Santa Clarita,125.9,109.7,143.1
+A0737,Los Angeles,Monterey Park,118.3,104.0,133.5
+A0742,Los Angeles,Los Angeles,143.8,126.2,162.5
+A0746,Los Angeles,Norwalk,111.6,95.7,128.6
+A0755,Los Angeles,,89.6,73.7,107.1
+A0758,Los Angeles,"Pasadena, Glendale",144.3,128.8,160.7
+A0761,Los Angeles,Los Angeles,99.9,86.3,114.4
+A0764,Los Angeles,Los Angeles,95.5,82.5,109.4
+A0774,Los Angeles,Inglewood,102.6,87.5,118.8
+A0776,Los Angeles,Downey,113.6,98.2,130.1
+A0779,Los Angeles,,111.7,93.6,131.4
+A0785,Los Angeles,Compton,120.1,103.4,137.9
+A0789,Los Angeles,La Habra Heights,122.6,107.6,138.6
+A0796,Los Angeles,,76.8,62.9,92.0
+A0806,Los Angeles,Vernon,95.8,78.9,114.2
+A0807,Los Angeles,Los Angeles,123.0,107.9,139.1
+A0809,Los Angeles,Los Angeles,135.3,119.3,152.3
+A0814,Los Angeles,Los Angeles,110.9,96.0,127.0
+A0816,Los Angeles,Long Beach,126.1,107.8,145.8
+A0819,Los Angeles,Palos Verdes Estates,124.6,110.8,139.2
+A0823,Los Angeles,Los Angeles,159.7,142.7,177.6
+A0825,Los Angeles,Industry,92.4,78.7,107.2
+A0829,Los Angeles,,80.0,67.0,94.1
+A0831,Los Angeles,,116.9,100.3,134.8
+A0836,Los Angeles,Los Angeles,116.2,100.8,132.8
+A0838,Los Angeles,,116.3,100.2,133.6
+A0839,Los Angeles,Whittier,116.3,101.1,132.6
+A0844,Los Angeles,Los Angeles,71.1,58.1,85.3
+A0846,Los Angeles,Los Angeles,107.5,91.7,124.7
+A0854,Los Angeles,,161.0,142.3,180.7
+A0855,Los Angeles,"Glendora, La Verne, San Dimas",127.7,112.8,143.6
+A0857,Los Angeles,Los Angeles,102.9,86.7,120.5
+A0860,Los Angeles,Palmdale,141.6,124.3,160.0
+A0862,Los Angeles,Los Angeles,93.5,76.4,112.3
+A0875,Los Angeles,Los Angeles,101.3,87.8,115.7
+A0885,Los Angeles,"Pomona, San Dimas, Claremont",127.8,112.7,143.7
+A0893,Los Angeles,"Los Angeles, Burbank, Glendale",133.6,118.7,149.4
+A0894,Los Angeles,"Los Angeles, Long Beach",94.8,79.4,111.6
+A0895,Los Angeles,Long Beach,119.5,104.1,136.0
+A0900,Los Angeles,Los Angeles,136.8,121.8,152.6
+A0908,Los Angeles,Los Angeles,108.2,95.1,122.1
+A0917,Los Angeles,Los Angeles,151.4,133.9,170.1
+A0933,Los Angeles,Diamond Bar,109.6,95.2,125.0
+A0940,Los Angeles,Los Angeles,91.6,76.5,108.2
+A0943,Los Angeles,Los Angeles,91.7,78.3,106.0
+A0951,Los Angeles,Los Angeles,163.3,144.1,183.8
+A0956,Los Angeles,"Malibu, Los Angeles",159.0,143.4,175.4
+A0958,Los Angeles,Pasadena,130.6,115.7,146.4
+A0961,Los Angeles,Culver City,145.2,128.8,162.7
+A0975,Los Angeles,,94.2,76.7,113.5
+A0978,Los Angeles,,104.0,88.0,121.3
+A0985,Los Angeles,"Glendora, Duarte, Azusa",111.4,95.1,128.9
+A0986,Los Angeles,,115.7,100.5,132.0
+A0989,Los Angeles,Los Angeles,82.0,68.5,96.8
+A0993,Los Angeles,Redondo Beach,139.5,124.0,155.9
+A0995,Los Angeles,"Carson, Torrance",116.9,102.3,132.5
+A0996,Los Angeles,Los Angeles,117.8,101.5,135.3
+A0999,Los Angeles,Lancaster,136.0,118.4,154.9
+A1008,Los Angeles,Lancaster,104.3,88.8,121.0
+A1009,Los Angeles,Pomona,97.0,80.2,115.5
+A1012,Los Angeles,Paramount,86.4,70.7,103.6
+A1016,Los Angeles,La Mirada,111.1,96.9,126.3
+A1018,Los Angeles,West Covina,96.2,82.5,111.0
+A1026,Los Angeles,"Lancaster, Palmdale",121.2,104.6,139.1
+A1030,Los Angeles,"Santa Clarita, Palmdale",173.2,153.4,194.2
+A1031,Los Angeles,"Los Angeles, Rancho Palos Verdes",132.4,118.0,147.7
+A1032,Los Angeles,Los Angeles,78.0,62.6,95.2
+A1038,Los Angeles,Los Angeles,126.6,111.6,142.6
+A1040,Los Angeles,"Los Angeles, Santa Clarita",138.1,121.6,155.6
+A1042,Los Angeles,Inglewood,119.3,104.0,135.6
+A1044,Los Angeles,Palmdale,118.1,101.1,136.4
+A1047,Los Angeles,Santa Monica,135.9,120.1,152.7
+A1049,Los Angeles,"Long Beach, Lakewood",134.8,118.9,151.7
+A1056,Los Angeles,,90.8,78.5,103.8
+A1072,Los Angeles,Cerritos,120.1,104.1,137.3
+A1082,Los Angeles,Long Beach,104.2,87.7,122.1
+A1086,Los Angeles,Downey,110.7,95.5,126.9
+A1087,Los Angeles,"Pasadena, Arcadia, Monrovia",136.2,121.5,151.7
+A1093,Los Angeles,,98.0,85.1,111.8
+A1103,Los Angeles,Los Angeles,102.6,87.5,118.9
+A1108,Los Angeles,,129.9,112.2,148.9
+A1109,Los Angeles,Los Angeles,108.9,94.2,124.6
+A1111,Los Angeles,Los Angeles,133.1,115.9,151.5
+A1116,Los Angeles,Santa Clarita,164.9,144.1,187.0
+A1120,Los Angeles,El Segundo,139.1,122.0,157.3
+A0003,Los Angeles,,93.0,83.1,103.4
+A0007,Los Angeles,Cerritos,115.9,105.0,127.4
+A0023,Los Angeles,,105.1,93.8,117.0
+A0032,Los Angeles,Los Angeles,123.4,112.6,134.8
+A0080,Los Angeles,Long Beach,115.9,103.2,129.3
+A0100,Los Angeles,Baldwin Park,94.1,83.3,105.5
+A0106,Los Angeles,Los Angeles,125.2,114.6,136.3
+A0107,Los Angeles,Los Angeles,112.4,102.2,123.0
+A0124,Los Angeles,"Lancaster, Palmdale",104.2,92.9,116.1
+A0134,Los Angeles,Los Angeles,81.7,70.1,94.3
+A0144,Los Angeles,,109.9,98.6,121.8
+A0157,Los Angeles,Los Angeles,79.8,70.1,90.1
+A0164,Los Angeles,Glendora,120.2,109.3,131.5
+A0206,Los Angeles,,81.4,70.2,93.5
+A0272,Los Angeles,Burbank,145.1,133.1,157.6
+A0273,Los Angeles,Walnut,113.9,103.1,125.3
+A0313,Los Angeles,Pomona,108.3,96.8,120.5
+A0324,Los Angeles,Los Angeles,151.1,139.7,162.9
+A0355,Los Angeles,,114.1,102.9,125.8
+A0356,Los Angeles,,91.8,79.6,104.9
+A0360,Los Angeles,"Pomona, Diamond Bar",108.6,97.3,120.4
+A0368,Los Angeles,Long Beach,131.2,118.3,144.8
+A0385,Los Angeles,"La Cañada Flintridge, Glendale",134.1,123.6,145.1
+A0413,Los Angeles,Los Angeles,133.6,122.2,145.6
+A0417,Los Angeles,Los Angeles,141.2,129.7,153.1
+A0432,Los Angeles,Torrance,133.5,122.1,145.3
+A0450,Los Angeles,Los Angeles,110.0,98.9,121.7
+A0479,Los Angeles,,112.8,100.8,125.4
+A0486,Los Angeles,,102.4,90.3,115.3
+A0505,Los Angeles,Los Angeles,127.9,116.5,139.9
+A0510,Los Angeles,Los Angeles,126.2,115.1,137.7
+A0513,Los Angeles,Whittier,108.8,98.3,119.9
+A0539,Los Angeles,Carson,132.0,120.5,144.0
+A0545,Los Angeles,Los Angeles,108.2,97.5,119.5
+A0547,Los Angeles,Arcadia,104.5,95.1,114.4
+A0550,Los Angeles,"Pasadena, Los Angeles, Santa Clarita",130.0,118.8,141.7
+A0557,Los Angeles,"Malibu, Westlake Village, Agoura Hills, Calabasas",139.4,128.7,150.6
+A0563,Los Angeles,Santa Fe Springs,106.4,95.7,117.7
+A0576,Los Angeles,Los Angeles,139.3,128.3,150.8
+A0601,Los Angeles,Los Angeles,110.4,99.1,122.2
+A0604,Los Angeles,San Marino,137.6,126.9,148.7
+A0622,Los Angeles,"West Covina, Covina",114.1,103.7,124.9
+A0628,Los Angeles,Irwindale,121.9,110.8,133.5
+A0630,Los Angeles,Los Angeles,157.5,146.3,169.2
+A0633,Los Angeles,Los Angeles,132.6,120.1,145.7
+A0639,Los Angeles,El Monte,86.6,77.2,96.6
+A0643,Los Angeles,Long Beach,147.0,135.5,159.0
+A0667,Los Angeles,Bellflower,110.6,99.4,122.4
+A0670,Los Angeles,Los Angeles,137.6,125.4,150.4
+A0672,Los Angeles,Los Angeles,98.5,87.4,110.3
+A0678,Los Angeles,Los Angeles,93.5,83.7,103.8
+A0680,Los Angeles,Los Angeles,109.3,98.4,120.8
+A0688,Los Angeles,"Montebello, Pico Rivera",93.0,82.7,103.8
+A0693,Los Angeles,Glendale,125.4,114.9,136.2
+A0707,Los Angeles,Los Angeles,147.1,136.2,158.6
+A0708,Los Angeles,Torrance,125.1,113.9,136.8
+A0712,Los Angeles,Los Angeles,125.4,113.6,137.7
+A0716,Los Angeles,Santa Clarita,139.9,127.6,152.7
+A0727,Los Angeles,Los Angeles,117.1,106.2,128.4
+A0731,Los Angeles,Alhambra,103.6,93.6,114.1
+A0736,Los Angeles,Santa Clarita,139.9,127.5,152.8
+A0737,Los Angeles,Monterey Park,102.5,93.0,112.3
+A0742,Los Angeles,Los Angeles,136.8,124.4,149.8
+A0746,Los Angeles,Norwalk,113.2,101.8,125.3
+A0755,Los Angeles,,85.3,74.0,97.3
+A0758,Los Angeles,"Pasadena, Glendale",142.4,131.5,153.8
+A0761,Los Angeles,Los Angeles,102.8,92.9,113.2
+A0764,Los Angeles,Los Angeles,92.6,83.4,102.3
+A0774,Los Angeles,Inglewood,105.2,94.0,117.1
+A0776,Los Angeles,Downey,115.0,103.7,126.9
+A0779,Los Angeles,,100.5,88.0,113.8
+A0785,Los Angeles,Compton,110.7,99.2,122.9
+A0789,Los Angeles,La Habra Heights,111.0,100.7,121.8
+A0796,Los Angeles,,79.7,69.4,90.7
+A0806,Los Angeles,Vernon,94.0,81.8,107.0
+A0807,Los Angeles,Los Angeles,125.4,114.5,136.7
+A0809,Los Angeles,Los Angeles,128.3,117.1,140.0
+A0814,Los Angeles,Los Angeles,107.3,96.7,118.4
+A0816,Los Angeles,Long Beach,118.0,105.2,131.6
+A0819,Los Angeles,Palos Verdes Estates,136.5,126.0,147.5
+A0823,Los Angeles,Los Angeles,151.5,139.5,163.9
+A0825,Los Angeles,Industry,95.0,85.0,105.7
+A0829,Los Angeles,,83.4,73.9,93.5
+A0831,Los Angeles,,111.1,99.3,123.5
+A0836,Los Angeles,Los Angeles,112.4,101.4,123.9
+A0838,Los Angeles,,114.9,103.3,127.2
+A0839,Los Angeles,Whittier,120.7,109.6,132.4
+A0844,Los Angeles,Los Angeles,78.2,68.3,88.7
+A0846,Los Angeles,Los Angeles,104.3,92.9,116.3
+A0854,Los Angeles,,171.3,157.3,185.7
+A0855,Los Angeles,"Glendora, La Verne, San Dimas",129.2,118.3,140.6
+A0857,Los Angeles,Los Angeles,86.5,75.9,97.8
+A0860,Los Angeles,Palmdale,133.7,121.4,146.5
+A0862,Los Angeles,Los Angeles,94.2,81.7,107.6
+A0875,Los Angeles,Los Angeles,100.9,91.3,111.0
+A0885,Los Angeles,"Pomona, San Dimas, Claremont",127.6,116.7,139.1
+A0893,Los Angeles,"Los Angeles, Burbank, Glendale",131.6,121.0,142.6
+A0894,Los Angeles,"Los Angeles, Long Beach",94.3,83.2,106.2
+A0895,Los Angeles,Long Beach,121.1,109.9,132.8
+A0900,Los Angeles,Los Angeles,136.2,125.5,147.3
+A0908,Los Angeles,Los Angeles,118.4,108.4,128.8
+A0917,Los Angeles,Los Angeles,156.5,143.8,169.7
+A0933,Los Angeles,Diamond Bar,107.4,97.0,118.3
+A0940,Los Angeles,Los Angeles,85.8,75.2,97.1
+A0943,Los Angeles,Los Angeles,100.8,90.7,111.4
+A0951,Los Angeles,Los Angeles,152.5,139.4,166.2
+A0956,Los Angeles,"Malibu, Los Angeles",160.8,149.5,172.4
+A0958,Los Angeles,Pasadena,131.5,120.7,142.7
+A0961,Los Angeles,Culver City,136.4,124.9,148.3
+A0975,Los Angeles,,92.8,80.2,106.3
+A0978,Los Angeles,,101.3,89.9,113.4
+A0985,Los Angeles,"Glendora, Duarte, Azusa",109.2,97.7,121.4
+A0986,Los Angeles,,110.3,99.7,121.6
+A0989,Los Angeles,Los Angeles,83.2,73.3,93.8
+A0993,Los Angeles,Redondo Beach,135.4,124.3,147.0
+A0995,Los Angeles,"Carson, Torrance",119.6,109.1,130.7
+A0996,Los Angeles,Los Angeles,124.8,112.6,137.7
+A0999,Los Angeles,Lancaster,124.5,112.3,137.4
+A1008,Los Angeles,Lancaster,112.3,100.6,124.7
+A1009,Los Angeles,Pomona,97.6,85.2,110.8
+A1012,Los Angeles,Paramount,100.5,87.7,114.1
+A1016,Los Angeles,La Mirada,120.0,109.2,131.3
+A1018,Los Angeles,West Covina,102.5,92.2,113.3
+A1026,Los Angeles,"Lancaster, Palmdale",122.0,110.0,134.6
+A1030,Los Angeles,"Santa Clarita, Palmdale",162.6,148.7,177.1
+A1031,Los Angeles,"Los Angeles, Rancho Palos Verdes",142.8,131.7,154.3
+A1032,Los Angeles,Los Angeles,67.2,56.6,78.6
+A1038,Los Angeles,Los Angeles,128.6,117.6,140.1
+A1040,Los Angeles,"Los Angeles, Santa Clarita",145.2,133.0,158.0
+A1042,Los Angeles,Inglewood,119.6,108.5,131.2
+A1044,Los Angeles,Palmdale,109.2,97.2,121.8
+A1047,Los Angeles,Santa Monica,133.1,121.8,144.8
+A1049,Los Angeles,"Long Beach, Lakewood",131.3,119.9,143.2
+A1056,Los Angeles,,87.0,78.3,96.0
+A1072,Los Angeles,Cerritos,111.8,100.9,123.3
+A1082,Los Angeles,Long Beach,108.9,96.5,121.9
+A1086,Los Angeles,Downey,114.0,102.9,125.7
+A1087,Los Angeles,"Pasadena, Arcadia, Monrovia",135.6,125.0,146.6
+A1093,Los Angeles,,102.5,92.9,112.5
+A1103,Los Angeles,Los Angeles,97.3,86.7,108.6
+A1108,Los Angeles,,133.9,121.0,147.5
+A1109,Los Angeles,Los Angeles,108.4,97.8,119.5
+A1111,Los Angeles,Los Angeles,133.9,121.6,146.8
+A1116,Los Angeles,Santa Clarita,151.1,136.7,166.2
+A1120,Los Angeles,El Segundo,130.2,118.3,142.7

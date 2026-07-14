@@ -1,0 +1,36 @@
+id,name,type,lat,lon,quality_score,open_hours,county
+r2,Downtown Pharmacy,pharmacy,34.620937,-118.736935,42,7月24日,Los Angeles
+r3,Healthy Bites Market,healthy_food,33.71278586,-118.2845572,94,8:00-18:00,Los Angeles
+r4,Hope Support Group,support_group,33.75136778,-118.4069663,61,9:00-21:00,Los Angeles
+r5,Echo Park,park,34.629936,-118.672314,89,8:00-18:00,Los Angeles
+r6,Sunset Pharmacy,pharmacy,33.77085853,-118.1030789,40,10:00-19:00,Los Angeles
+r9,Elysian Park,park,33.99417,-117.811061,56,7月24日,Los Angeles
+r10,Central LA Pharmacy,pharmacy,34.367767,-117.895544,61,7月24日,Los Angeles
+r11,Fresh Choice Foods,healthy_food,34.062039,-118.622663,73,10:00-19:00,Los Angeles
+r12,LA Survivors Circle,support_group,34.55123567,-118.7333679,81,7月24日,Los Angeles
+r13,MacArthur Park,park,34.118351,-118.071858,82,7月24日,Los Angeles
+r14,Community Pharmacy,pharmacy,33.71569558,-118.2875269,72,8:00-18:00,Los Angeles
+r15,Organic Life Store,healthy_food,34.131923,-117.884592,86,8:00-18:00,Los Angeles
+r16,Harborview Support Group,support_group,34.509151,-118.109911,69,9:00-21:00,Los Angeles
+r17,Exposition Park,park,33.645758,-118.472793,77,7月24日,Los Angeles
+r18,Neighborhood Pharmacy,pharmacy,34.24758,-118.096,55,7月24日,Los Angeles
+r19,Fresh Start Market,healthy_food,33.988753,-118.354329,59,8:00-18:00,Los Angeles
+r20,West LA Support Group,support_group,34.126457,-117.858231,68,10:00-19:00,Los Angeles
+r21,Park 21,park,34.598545,-118.061357,72,7月24日,Los Angeles
+r22,Pharmacy 22,pharmacy,34.050717,-118.803989,64,8:00-18:00,Los Angeles
+r23,Healthy_Food 23,healthy_food,34.544813,-118.213289,53,10:00-19:00,Los Angeles
+r24,Support_Group 24,support_group,33.14586103,-118.3725105,76,7月24日,Los Angeles
+r25,Park 25,park,34.723182,-118.071709,80,7月24日,Los Angeles
+r26,Pharmacy 26,pharmacy,34.07864,-118.860636,72,10:00-19:00,Los Angeles
+r28,Support_Group 28,support_group,34.15336614,-118.7802413,65,8:00-18:00,Los Angeles
+r29,Park 29,park,33.75639311,-118.112285,70,8:00-18:00,Los Angeles
+r30,Pharmacy 30,pharmacy,33.76038681,-118.1137007,62,8:00-18:00,Los Angeles
+r31,Healthy_Food 31,healthy_food,34.751891,-118.124532,66,8:00-18:00,Los Angeles
+r32,Support_Group 32,support_group,34.196171,-118.033967,63,9:00-21:00,Los Angeles
+r33,Park 33,park,34.474772,-118.003549,80,8:00-18:00,Los Angeles
+r34,Pharmacy 34,pharmacy,33.75032652,-118.1149839,59,9:00-21:00,Los Angeles
+r35,Healthy_Food 35,healthy_food,34.374759,-117.808097,58,7月24日,Los Angeles
+r36,Support_Group 36,support_group,33.93017186,-118.4129856,61,8:00-18:00,Los Angeles
+r37,Park 37,park,34.431788,-118.135491,64,7月24日,Los Angeles
+r39,Healthy_Food 39,healthy_food,34.563341,-118.458246,87,7月24日,Los Angeles
+r40,Support_Group 40,support_group,34.410435,-118.510948,41,9:00-21:00,Los Angeles
