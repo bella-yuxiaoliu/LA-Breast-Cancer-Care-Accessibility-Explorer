@@ -1,5 +1,9 @@
 # Project Startup Guide
 
+## Project Introduction
+
+The **LA Breast Cancer Care Accessibility Explorer** is an interactive dashboard that visualizes breast cancer care accessibility across LA County. It combines CalEnviroScreen 4.0 environmental data, census tract demographics, and medical/living resource datasets into a composite accessibility index, so users can explore a multi-layer accessibility map, validate the index against real screening/mortality/incidence outcomes, browse nearby facilities and patient resources for a selected tract, and interact with an embedded 3D tumor-placement viewer. Built as a DSCI 554 (USC) group project.
+
 This repo contains a Vite + Vue3 front-end app:
 
 - `map_dashboard`: LA Breast Cancer Care Accessibility Explorer (includes an embedded 3D tumor-placement viewer tab)
