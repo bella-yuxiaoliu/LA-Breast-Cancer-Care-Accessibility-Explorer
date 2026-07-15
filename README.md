@@ -36,7 +36,5 @@ The terminal will show the local URL. Data files already live in `map_dashboard/
 - `npm run dev`: start the dev server
 - `npm run build`: production build
 - `npm run preview`: preview the build output
-
-## Submission Reminder
-
-By Tue, Nov 25 at 5:00pm, consolidate your current progress in `ASSIGNMENT.md` and add relevant links, especially the Overleaf document link. A complete project is not required—this is for feedback. Reach out if you have questions.
+- `npm test`: run the Vitest test suite
+- `npm run deploy`: build and publish `docs/` to GitHub Pages

@@ -11,7 +11,7 @@ export default defineConfig(({ command }) => ({
     },
   },
   base: command === 'build'
-    ? '/project-team04/'   // 仓库名
+    ? '/LA-Breast-Cancer-Care-Accessibility-Explorer/'   // 仓库名
     : '/',
   build: {
     outDir: '../docs',     // ⭐ 直接输到仓库根目录的 docs
